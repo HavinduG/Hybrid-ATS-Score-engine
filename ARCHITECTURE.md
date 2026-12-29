@@ -155,7 +155,8 @@ Scoring (Phase 7) decides how those affect the ATS Compatibility Score.
   1.4.0 and scoring 2.6.0 together.
 * `extraction/jd_clauses.py` and `matching/clauses.py` read sentences clause by clause (flag `clauses` of extraction
   1.3.0 and matching 1.5.0). Older versions do not enter that code.
-* A third score, Resume Strength, is proposed for Phase 9.1 and not implemented
+* A third score, Resume Strength, has its foundation (step 9.1A): models, `config/resume_strength/v1.0.0.yaml` with its own version series, and
+  the shared arithmetic through `scoring/resume_strength.py`. It has no analysers, no endpoint and no value yet
   ([docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md)).
 * `calibration.status` is `uncalibrated` until the config has been fitted on the
   validation split. A `calibrated` config must record the dataset id, method and date.

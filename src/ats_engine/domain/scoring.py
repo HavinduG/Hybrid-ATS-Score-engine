@@ -30,6 +30,7 @@ SCORE_SUM_TOLERANCE = 0.05
 class ScoreType(StrEnum):
     ATS_COMPATIBILITY = "ats_compatibility"
     JOB_MATCH = "job_match"
+    RESUME_STRENGTH = "resume_strength"  # phase 9.1: no value is given yet
 
 
 class ScoreStatus(StrEnum):

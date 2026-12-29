@@ -1,0 +1,1017 @@
+# Resume Strength policy v1.0.0 (Phase 9.1A)
+#
+# IMMUTABLE once released. Any change of weights, rules or thresholds needs a NEW version file.
+#
+# Foundation only. No rule has an analyser yet, so this policy gives no value: which rules are
+# implemented is stated in the code (scoring/resume_strength.py), not here. "scoring" means that a rule
+# may count after its analyser has passed the test of docs/RESUME_STRENGTH_EVALUATION_PLAN.md.
+# Explanations: docs/RESUME_STRENGTH_SCORING_POLICY.md and docs/RESUME_STRENGTH_RULE_CATALOG.md.
+
+config_version: "1.0.0"
+algorithm_version: "3.0.0"        # the arithmetic of docs/SCORING_MATHEMATICS_V3.md
+released: 2026-12-29
+description: >-
+  Presentation and professional content of a CV, without any job description. Independent of the ATS
+  compatibility score and the job match score. There is no combined score.
+
+calibration:
+  status: uncalibrated
+  evaluation_dataset_version: null
+  human_reviewed: false
+  intended_use: Self-assessment and improvement of one's own CV.
+  limitations:
+    - Weights, thresholds and rules are design assumptions and were not fitted to any data.
+    - No rule has been compared with the judgement of a person.
+    - The score is about a document, not about a person, and says nothing about ability or fit.
+    - Statements of a CV are self-reported and were not verified.
+    - It is no probability of an interview or a job, and is not meant for selection or ranking.
+
+shared:
+  unresolved_criteria: lower_coverage
+  not_applicable_criteria: exclude_from_denominator
+  bounds: conditional_on_known_criteria
+  headline: documented_minimum
+  display_decimals: 1
+
+categories:
+  achievements_and_impact:
+    weight: 0.30
+    rationale: What a person did and what came of it is the core of a CV.
+  ats_compatibility:
+    weight: 0.25
+    rationale: Text that software cannot read is lost for many readers.
+  language_and_clarity:
+    weight: 0.20
+    rationale: Content has to be understood quickly.
+  content_completeness:
+    weight: 0.15
+    rationale: Missing basics raise questions, but what is basic depends on the career.
+  professional_evidence:
+    weight: 0.10
+    rationale: Shown use is stronger than a claim; little of it can be decided by software.
+
+# A rule is not worth more than another of its category: no data says so.
+criterion_weighting: equal_in_category
+# Not the 0.5 of the other scores: compatibility (0.25) and achievements (0.30) alone would reach it
+# while language and content were never looked at. Provisional.
+minimum_coverage: 0.75
+
+# Without these there is no value and there are no bounds.
+prerequisites:
+  readable_document: true
+  analysers_for_every_scored_rule: true
+  supported_language: true
+  minimum_described_entries: 1    # instead of a number of words: a short CV is not a weak one
+
+uncertainty:
+  unread_text: withhold
+  compatibility_without_bounds: withhold
+  unknown_career_profile: open    # a rule that depends on the profile may not apply
+  missing_decision: open          # never passed, never failed
+  cause_failed_in_compatibility: not_counted_again
+  cause_open_in_compatibility: open
+
+languages: [en]
+career_profiles: [student_graduate, early_career, mid_career, senior, career_changer, unspecified]
+compatibility_scoring_versions: ["3.0.0"]
+
+excluded_attributes: [age, date_of_birth, gender, sex, marital_status, family_status, pregnancy,
+                      nationality, ethnicity, race, religion, political_opinion, sexual_orientation,
+                      disability, health, photo, name, address, union_membership]
+
+rules:
+  - id: RS-ACH-001
+    version: 1
+    category: achievements_and_impact
+    objective: Each described job or project names at least one concrete completed activity.
+    rule_class: heuristic
+    eligibility: scoring
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: activity_not_specific
+    related: [RS-LNG-003, RS-CNT-008]
+    explanation: 'A reader can only picture work that is named: what was done, and to what.'
+    action: Say what you made, changed, ran or looked after, for example the kind of system, product or group of people.
+    limitations: Counted per entry, so ten weak lines beside one concrete line are not seen. Entries without any description
+      belong to RS-CNT-008.
+    calibration: uncalibrated
+
+  - id: RS-ACH-002
+    version: 1
+    category: achievements_and_impact
+    objective: At least one result of the person's own work is stated, with or without a number.
+    rule_class: heuristic
+    eligibility: scoring
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: no_outcome_stated
+    related: [RS-ACH-006, RS-ACH-008]
+    explanation: A result shows what the work was good for. Words are enough; a number is not needed.
+    action: If something was different afterwards, say what. If you do not know of a result, leave it out.
+    limitations: Whether the result is true, or was caused by the person, cannot be checked. One result is enough;
+      more earn nothing.
+    calibration: uncalibrated
+
+  - id: RS-ACH-003
+    version: 1
+    category: achievements_and_impact
+    objective: At least one described activity is clearly the person's own contribution.
+    rule_class: heuristic
+    eligibility: scoring
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the text speaks only of a team or company; that is not proof of no contribution.
+    root_cause: own_contribution_unclear
+    related: [RS-ACH-001]
+    explanation: Descriptions of a team or employer do not show what this person did.
+    action: Name your own part next to the result of the team.
+    limitations: Uses the clause reading of step 8.7A, which read 74% of new wordings correctly. English only.
+    calibration: uncalibrated
+
+  - id: RS-ACH-004
+    version: 1
+    category: achievements_and_impact
+    objective: A stated result has a number with a meaning.
+    rule_class: advisory
+    eligibility: advisory
+    method: deterministic
+    proves: presence
+    phase: 9.1B
+    applicability: A result is stated.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.achievements, eligible_text]
+    evidence_source: The number and its sentence.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the meaning of the number is unclear.
+    root_cause: no_quantified_result
+    related: [RS-ACH-002, RS-ACH-005]
+    explanation: Numbers can help a reader, but many good results have none.
+    action: Only if you know a figure, add it. Never estimate or invent one.
+    limitations: 'Never scored: jobs differ in how far results can be counted.'
+    calibration: uncalibrated
+
+  - id: RS-ACH-005
+    version: 1
+    category: achievements_and_impact
+    objective: Numbers taken as results are no dates, phone numbers, versions, addresses or room numbers.
+    rule_class: objective
+    eligibility: advisory
+    method: deterministic
+    proves: absence
+    phase: 9.1B
+    applicability: A number stands in a described activity.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.achievements, eligible_text]
+    evidence_source: The number.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: A number of unknown kind is not used at all.
+    root_cause: number_without_meaning
+    related: [RS-ACH-004]
+    explanation: 'A guard for the other rules: a number alone earns nothing.'
+    action: Say what the number counts, if it is not clear.
+    limitations: The kind of a number is recognised by form and neighbouring words.
+    calibration: uncalibrated
+
+  - id: RS-ACH-006
+    version: 1
+    category: achievements_and_impact
+    objective: A problem or an improvement is described with what was done about it.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: improvement_not_described
+    related: [RS-ACH-002]
+    explanation: Cause, action and effect together are easy to follow.
+    action: If you solved a problem, name the problem, your step and the effect.
+    limitations: Many jobs consist of steady work and not of improvements, so its absence is no fault.
+    calibration: uncalibrated
+
+  - id: RS-ACH-007
+    version: 1
+    category: achievements_and_impact
+    objective: The scope or setting of the work is given, such as users, size, kind of client or duration.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: scope_missing
+    related: [RS-ACH-001]
+    explanation: The same task means something else for five users than for a whole city.
+    action: Add the setting where it helps and is not confidential.
+    limitations: A large scope is no better than a small one; only that it is named counts.
+    calibration: uncalibrated
+
+  - id: RS-ACH-008
+    version: 1
+    category: achievements_and_impact
+    objective: A project states what became of it.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: presence
+    phase: 9.1B
+    applicability: A project is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: project_state_missing
+    related: [RS-ACH-002]
+    explanation: 'Finished, in use, handed in or stopped: readers ask for it.'
+    action: Add the state of the project in a few words.
+    limitations: A project that ended early can still be good work.
+    calibration: uncalibrated
+
+  - id: RS-ACH-009
+    version: 1
+    category: achievements_and_impact
+    objective: Large claims of success have a described activity behind them.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: absence
+    phase: 9.1B
+    applicability: A claim of success is made.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: The claim.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: unsupported_achievement_claim
+    related: [RS-EVD-005]
+    explanation: A claim without the work behind it gives a reader nothing to go by.
+    action: Describe the work that led to it, or leave the claim out.
+    limitations: Shows only that no description was found, not that the claim is wrong.
+    calibration: uncalibrated
+
+  - id: RS-ACH-010
+    version: 1
+    category: achievements_and_impact
+    objective: A stated result is true, and as important as it sounds.
+    rule_class: unsupported
+    eligibility: none
+    method: not_evaluable
+    proves: presence
+    phase: later
+    applicability: A result is stated.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: None in the document.
+    credit_states: []
+    uncertainty: Never decided.
+    root_cause: truth_of_result
+    explanation: A CV is self-reported.
+    action: None.
+    limitations: Would need sources outside the CV.
+    calibration: uncalibrated
+
+  - id: RS-CMP-001
+    version: 1
+    category: ats_compatibility
+    objective: Software can read the file, as measured by the ATS compatibility score.
+    rule_class: objective
+    eligibility: imported
+    method: imported
+    proves: presence
+    phase: 9.1E
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [compatibility.score]
+    evidence_source: The evidence of the compatibility score.
+    credit_states: []
+    uncertainty: Its minimum, bounds, coverage and missing prerequisites carry over.
+    root_cause: ats_compatibility
+    explanation: What cannot be read cannot convince.
+    action: See the findings of the compatibility score.
+    limitations: No second analysis. The limits are those of the compatibility score, such as unchecked page edges
+      in Word files.
+    calibration: uncalibrated
+
+  - id: RS-LNG-001
+    version: 1
+    category: language_and_clarity
+    objective: No statement appears twice word for word.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: The CV has at least two statements.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: Both places.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if parts of the text were read doubled by the parser.
+    root_cause: repeated_statement
+    defers_to: [duplicate_text]
+    related: [RS-LNG-005]
+    explanation: The same sentence under two jobs says nothing about either.
+    action: Keep it once and describe what was different in the other job.
+    limitations: Headings, employers and skills may repeat. Same meaning in other words is not found.
+    calibration: uncalibrated
+
+  - id: RS-LNG-002
+    version: 1
+    category: language_and_clarity
+    objective: No placeholder of a template was left in the text.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: The placeholder.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Unusual brackets stay open.
+    root_cause: placeholder_text
+    explanation: Text such as 'Your name here' shows that the CV was not finished.
+    action: Replace or delete it.
+    limitations: A fixed list of placeholders and patterns; others are not found.
+    calibration: uncalibrated
+
+  - id: RS-LNG-003
+    version: 1
+    category: language_and_clarity
+    objective: Descriptions avoid vague words where a concrete one is possible.
+    rule_class: heuristic
+    eligibility: experimental
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The wording.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: vague_wording
+    related: [RS-ACH-001]
+    explanation: '''Various tasks'' leaves the reader guessing.'
+    action: Name one or two of the tasks.
+    limitations: The same sentence usually fails RS-ACH-001. It must not cost twice, so it is not scored.
+    calibration: uncalibrated
+
+  - id: RS-LNG-004
+    version: 1
+    category: language_and_clarity
+    objective: No single statement is so long that it has to be read twice.
+    rule_class: heuristic
+    eligibility: scoring
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: The CV has at least one statement.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: The statement.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if line breaks were lost, so that several statements look like one.
+    root_cause: statement_too_long
+    explanation: Very long statements hide their main point.
+    action: Split it, one point each.
+    limitations: Only extreme lengths. The limit is set in 9.1C before the frozen test and is a convention, not a
+      law.
+    calibration: uncalibrated
+
+  - id: RS-LNG-005
+    version: 1
+    category: language_and_clarity
+    objective: Descriptions do not repeat the same content in other words.
+    rule_class: heuristic
+    eligibility: experimental
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: The CV has at least two statements.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: Both places.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open below a high similarity.
+    root_cause: redundant_description
+    related: [RS-LNG-001]
+    explanation: Repetition uses space that new information could use.
+    action: Merge the two.
+    limitations: Similar jobs have similar descriptions for good reason.
+    calibration: uncalibrated
+
+  - id: RS-LNG-006
+    version: 1
+    category: language_and_clarity
+    objective: Descriptions lead with the activity.
+    rule_class: advisory
+    eligibility: advisory
+    method: linguistic
+    proves: presence
+    phase: 9.1C
+    applicability: At least one job, project, study or voluntary activity is described.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: activity_not_leading
+    related: [RS-ACH-001]
+    explanation: Activity first is quick to read.
+    action: Start with what you did, if it fits.
+    limitations: Style. Passive voice, noun phrases and fragments are normal in CVs and are no fault.
+    calibration: uncalibrated
+
+  - id: RS-LNG-007
+    version: 1
+    category: language_and_clarity
+    objective: Verb forms within one entry are consistent.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: absence
+    phase: 9.1C
+    applicability: An entry has at least two sentences with a verb.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: Both sentences.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the tagger is unsure or the entry is current.
+    root_cause: mixed_tense
+    explanation: A change of tense makes it unclear what is finished.
+    action: Use past forms for finished work. A current job may mix both.
+    limitations: Needs the installed spaCy model; short fragments are often tagged wrongly.
+    calibration: uncalibrated
+
+  - id: RS-LNG-008
+    version: 1
+    category: language_and_clarity
+    objective: Set phrases about character are rare or have an example.
+    rule_class: advisory
+    eligibility: advisory
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: The phrase.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: cliche
+    explanation: '''Team player'' is in many CVs and tells little.'
+    action: Show it with an example or drop it.
+    limitations: A short own word list. Some job descriptions ask for exactly these words.
+    calibration: uncalibrated
+
+  - id: RS-LNG-009
+    version: 1
+    category: language_and_clarity
+    objective: Filler words that change nothing are rare.
+    rule_class: advisory
+    eligibility: advisory
+    method: deterministic
+    proves: absence
+    phase: 9.1C
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: The words.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: filler
+    explanation: Shorter is easier to scan.
+    action: Drop words that can go without loss.
+    limitations: Style, and different in every language variety.
+    calibration: uncalibrated
+
+  - id: RS-LNG-010
+    version: 1
+    category: language_and_clarity
+    objective: Words are spelled correctly.
+    rule_class: unsupported
+    eligibility: none
+    method: not_evaluable
+    proves: absence
+    phase: later
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: None yet.
+    credit_states: []
+    uncertainty: Not evaluated.
+    root_cause: spelling
+    explanation: Typing errors distract.
+    action: Use the spelling check of your word processor.
+    limitations: No offline dictionary is installed. Names, products and British or American forms would be reported
+      wrongly without one.
+    calibration: uncalibrated
+
+  - id: RS-LNG-011
+    version: 1
+    category: language_and_clarity
+    objective: Sentences are grammatical.
+    rule_class: unsupported
+    eligibility: none
+    method: not_evaluable
+    proves: absence
+    phase: later
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: None yet.
+    credit_states: []
+    uncertainty: Not evaluated.
+    root_cause: grammar
+    explanation: Unclear grammar can change the meaning.
+    action: Ask someone to read it.
+    limitations: No offline grammar checker is installed. The spaCy model finds word classes, not errors, and understandable
+      non-native English is no fault.
+    calibration: uncalibrated
+
+  - id: RS-LNG-012
+    version: 1
+    category: language_and_clarity
+    objective: A person outside the field understands the descriptions.
+    rule_class: advisory
+    eligibility: advisory
+    method: human
+    proves: absence
+    phase: later
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: Judged by a reader.
+    credit_states: [unknown]
+    uncertainty: Always open for software.
+    root_cause: hard_to_understand
+    explanation: Only a reader can say so.
+    action: Let someone outside your field read it.
+    limitations: Readability formulas count syllables and are misleading for lists and technical words. None is used.
+    calibration: uncalibrated
+
+  - id: RS-CNT-001
+    version: 1
+    category: content_completeness
+    objective: The CV gives at least one way to reach the person.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [contact.presence]
+    evidence_source: Place of the detail; its content is not stored.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if contact details may be in a part that software cannot read.
+    root_cause: no_contact
+    defers_to: [contact_details]
+    explanation: Without it nobody can answer.
+    action: Add an e-mail address or a phone number. A postal address or photo is not needed.
+    limitations: One channel is enough. Whether it works is not tested.
+    calibration: uncalibrated
+
+  - id: RS-CNT-002
+    version: 1
+    category: content_completeness
+    objective: At least one job, project, internship or voluntary activity is present.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, profile.sections]
+    evidence_source: The entry.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if a section could not be assigned.
+    root_cause: no_experience_or_project
+    defers_to: [section_headings]
+    explanation: Readers look for something the person has done.
+    action: Add a job or a study, private or voluntary project.
+    limitations: All kinds count the same. No minimum number or length.
+    calibration: uncalibrated
+
+  - id: RS-CNT-003
+    version: 1
+    category: content_completeness
+    objective: Education or training is present.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: For students, graduates and people early in their career.
+    profiles: [student_graduate, early_career]
+    required_input: [profile.education]
+    evidence_source: The entry.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open without a career profile, because later it matters less.
+    root_cause: no_education
+    defers_to: [section_headings]
+    explanation: Early in a career it is often the main qualification.
+    action: Add your school, study or training with its dates.
+    limitations: Neither the level nor the institution is judged.
+    calibration: uncalibrated
+
+  - id: RS-CNT-004
+    version: 1
+    category: content_completeness
+    objective: Skills are named, in a list or in the descriptions.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.skills]
+    evidence_source: One mention.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the CV has a skills section with only unknown names.
+    root_cause: no_skills
+    explanation: Readers and software look for them.
+    action: Name the skills you use, where they fit.
+    limitations: Depends on the skills list of this engine; rare skills may be unknown to it.
+    calibration: uncalibrated
+
+  - id: RS-CNT-005
+    version: 1
+    category: content_completeness
+    objective: Each job names a role and an employer or client.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: The CV has jobs.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment]
+    evidence_source: The entry.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open for entries marked as uncertain by extraction.
+    root_cause: role_or_employer_missing
+    defers_to: [section_headings]
+    explanation: Both are needed to understand an entry.
+    action: Add the missing one. 'Confidential client' or 'self-employed' is fine.
+    limitations: Unusual layouts can hide a title from extraction.
+    calibration: uncalibrated
+
+  - id: RS-CNT-006
+    version: 1
+    category: content_completeness
+    objective: Each job has a period.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: The CV has jobs.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment]
+    evidence_source: The entry.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if a date was found but not assigned.
+    root_cause: period_missing
+    defers_to: [date_format, detached_dates]
+    explanation: Without a period the order of the jobs is unclear.
+    action: Add at least the years.
+    limitations: Length and gaps are not judged.
+    calibration: uncalibrated
+
+  - id: RS-CNT-007
+    version: 1
+    category: content_completeness
+    objective: No period contradicts itself.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: absence
+    phase: 9.1D
+    applicability: The CV has at least one period.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.education]
+    evidence_source: The period.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open for dates that can be read in two ways.
+    root_cause: contradictory_period
+    defers_to: [date_format, detached_dates]
+    explanation: An end before its start is nearly always a typing error.
+    action: Correct the date.
+    limitations: Overlapping jobs are normal and are not reported.
+    calibration: uncalibrated
+
+  - id: RS-CNT-008
+    version: 1
+    category: content_completeness
+    objective: The two latest jobs or projects have a description.
+    rule_class: heuristic
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: The CV has jobs or projects.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The entry.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if a description may belong to another entry.
+    root_cause: description_missing
+    defers_to: [section_headings]
+    related: [RS-ACH-001]
+    explanation: A title alone does not say what the work was.
+    action: Add one or two lines on what you did there.
+    limitations: '''Two'' is a convention. Older entries may stay short.'
+    calibration: uncalibrated
+
+  - id: RS-CNT-009
+    version: 1
+    category: content_completeness
+    objective: A short summary, where it helps.
+    rule_class: advisory
+    eligibility: advisory
+    method: advice
+    proves: presence
+    phase: 9.1D
+    applicability: Useful for career changers and long careers.
+    profiles: [senior, career_changer]
+    required_input: [profile.sections]
+    evidence_source: The section.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: no_summary
+    explanation: It can explain a change of direction in two lines.
+    action: Consider two or three lines on what you do and look for.
+    limitations: Many good CVs have none.
+    calibration: uncalibrated
+
+  - id: RS-CNT-010
+    version: 1
+    category: content_completeness
+    objective: Certificates that matter in the field are named.
+    rule_class: advisory
+    eligibility: advisory
+    method: human
+    proves: presence
+    phase: later
+    applicability: Only in fields with usual certificates.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.certifications]
+    evidence_source: The entry.
+    credit_states: [unknown]
+    uncertainty: Always open for software.
+    root_cause: certificates_unclear
+    explanation: In some fields they are required, in others unusual.
+    action: Name current certificates that matter for your field.
+    limitations: This engine does not know the customs of a field.
+    calibration: uncalibrated
+
+  - id: RS-CNT-011
+    version: 1
+    category: content_completeness
+    objective: Details of early studies do not take the place of later work.
+    rule_class: advisory
+    eligibility: advisory
+    method: advice
+    proves: absence
+    phase: 9.1D
+    applicability: For long careers.
+    profiles: [mid_career, senior]
+    required_input: [profile.education, profile.employment]
+    evidence_source: The section.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: early_detail_dominates
+    explanation: Later work is usually more informative.
+    action: Shorten course lists if later work needs the space.
+    limitations: A matter of taste.
+    calibration: uncalibrated
+
+  - id: RS-CNT-012
+    version: 1
+    category: content_completeness
+    objective: Experience that carries over to the new field is pointed out.
+    rule_class: advisory
+    eligibility: advisory
+    method: advice
+    proves: presence
+    phase: 9.1D
+    applicability: For career changers.
+    profiles: [career_changer]
+    required_input: [profile.employment, profile.projects, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: transfer_not_explained
+    explanation: A reader may not see the connection.
+    action: Say which part of the earlier work helps in the new field.
+    limitations: Which field is meant is known only to the person.
+    calibration: uncalibrated
+
+  - id: RS-EVD-001
+    version: 1
+    category: professional_evidence
+    objective: At least one named skill also appears in described work, a project or studies.
+    rule_class: objective
+    eligibility: scoring
+    method: deterministic
+    proves: presence
+    phase: 9.1D
+    applicability: The CV names skills.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.skills, profile.employment, profile.projects]
+    evidence_source: The skill in the description.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the only place may be hidden or a list of keywords.
+    root_cause: skills_not_shown_in_use
+    related: [RS-EVD-002, RS-EVD-006]
+    explanation: A skill in use says more than its name in a list.
+    action: Mention one of your main skills where you used it.
+    limitations: One is enough. A plain skills list is legitimate, and nobody has to show every skill.
+    calibration: uncalibrated
+
+  - id: RS-EVD-002
+    version: 1
+    category: professional_evidence
+    objective: Technologies stand with the activity they were used for.
+    rule_class: heuristic
+    eligibility: experimental
+    method: linguistic
+    proves: presence
+    phase: 9.1D
+    applicability: Descriptions name technologies.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.skills, eligible_text]
+    evidence_source: The sentence that shows it.
+    credit_states: [met, measured, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: technology_without_activity
+    related: [RS-EVD-001]
+    explanation: '''Python'' under a job may mean anything from a course to a product.'
+    action: Say what you used it for.
+    limitations: 'A line ''Technologies: ...'' under a job is common and fine.'
+    calibration: uncalibrated
+
+  - id: RS-EVD-003
+    version: 1
+    category: professional_evidence
+    objective: A stated total of years does not exceed what the dates of the CV can cover.
+    rule_class: heuristic
+    eligibility: scoring
+    method: deterministic
+    proves: absence
+    phase: 9.1D
+    applicability: The CV states years of experience.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.experience_durations, profile.employment]
+    evidence_source: The statement.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if dates are missing or some jobs may have been left out.
+    root_cause: stated_years_not_covered
+    explanation: A reader will compare the two.
+    action: Correct the figure, or add the missing jobs in a line.
+    limitations: 'Says nothing about honesty: older jobs are often left out on purpose. Then the rule stays open.'
+    calibration: uncalibrated
+
+  - id: RS-EVD-004
+    version: 1
+    category: professional_evidence
+    objective: Two places do not contradict each other.
+    rule_class: heuristic
+    eligibility: experimental
+    method: deterministic
+    proves: absence
+    phase: 9.1D
+    applicability: A fact is stated twice.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.employment, profile.education, eligible_text]
+    evidence_source: Both places.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open unless both places speak of the same thing.
+    root_cause: contradictory_statements
+    related: [RS-CNT-007]
+    explanation: Contradictions make a reader doubt both places.
+    action: Check which one is right.
+    limitations: Whether two entries mean the same job is often unclear.
+    calibration: uncalibrated
+
+  - id: RS-EVD-005
+    version: 1
+    category: professional_evidence
+    objective: Statements about high expertise have some described use.
+    rule_class: heuristic
+    eligibility: experimental
+    method: deterministic
+    proves: absence
+    phase: 9.1D
+    applicability: The CV claims a high level.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [profile.skills, eligible_text]
+    evidence_source: The claim.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Open if the sentence cannot be read safely; never counted as a fault.
+    root_cause: level_without_use
+    related: [RS-ACH-009, RS-EVD-001]
+    explanation: '''Expert'' alone cannot be judged.'
+    action: Describe where you used it, or name the skill without a level.
+    limitations: The level itself cannot be verified.
+    calibration: uncalibrated
+
+  - id: RS-EVD-006
+    version: 1
+    category: professional_evidence
+    objective: Skills are not repeated in piles of keywords.
+    rule_class: objective
+    eligibility: advisory
+    method: deterministic
+    proves: absence
+    phase: 9.1D
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligibility.regions]
+    evidence_source: The region.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Uncertain regions earn nothing and cost nothing.
+    root_cause: keyword_collection
+    related: [RS-EVD-001]
+    explanation: Repetition earns nothing here and reads badly.
+    action: Name each skill once in the list.
+    limitations: Uses step 8.3. A normal skills list is not a pile.
+    calibration: uncalibrated
+
+  - id: RS-EVD-007
+    version: 1
+    category: professional_evidence
+    objective: Work that can be shown is linked.
+    rule_class: advisory
+    eligibility: advisory
+    method: advice
+    proves: presence
+    phase: 9.1D
+    applicability: Useful in fields with public work.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [contact.presence, profile.projects]
+    evidence_source: Place of the link.
+    credit_states: [met, unmet, unknown, not_applicable]
+    uncertainty: Counted as advice only.
+    root_cause: no_link
+    explanation: A link lets a reader look for themselves.
+    action: Add a link if the work is public and yours to show.
+    limitations: Links are never opened. Much good work cannot be shown.
+    calibration: uncalibrated
+
+  - id: RS-EVD-008
+    version: 1
+    category: professional_evidence
+    objective: Statements of the CV are true.
+    rule_class: unsupported
+    eligibility: none
+    method: not_evaluable
+    proves: presence
+    phase: later
+    applicability: Always.
+    profiles: [student_graduate, early_career, mid_career, senior, career_changer]
+    required_input: [eligible_text]
+    evidence_source: None in the document.
+    credit_states: []
+    uncertainty: Never decided.
+    root_cause: truth_of_statements
+    explanation: A CV is self-reported.
+    action: None.
+    limitations: Would need sources outside the CV. Nothing here may be called verified.
+    calibration: uncalibrated

@@ -40,6 +40,7 @@ from ats_engine.domain.scoring import (
 )
 from ats_engine.scoring.config import check_weight_sum
 from ats_engine.scoring.policy import ScoringPolicy
+from ats_engine.scoring.resume_policy import ResumeStrengthPolicy
 
 MAX_CRITERIA: Final = 10_000
 _ROUNDING: Final = 1e-9  # 0.7 + 0.1 is a little less than 0.8
@@ -83,7 +84,7 @@ def applied_weights(
 def calculate_score(
     score_type: ScoreType,
     criteria: Iterable[ScoreCriterion],
-    policy: ScoringPolicy,
+    policy: ScoringPolicy | ResumeStrengthPolicy,
     *,
     category_weights: Mapping[str, float] | None = None,
     uncertain_categories: Collection[str] = (),
@@ -106,13 +107,7 @@ def calculate_score(
     ``withheld``: status and reasons if a prerequisite is missing. Then there is no value, whatever
     the coverage is, and no bounds, because the criteria do not describe such a document.
     """
-    weights: dict[str, float]
-    if score_type is ScoreType.ATS_COMPATIBILITY:
-        weights = {k.value: c.weight for k, c in policy.compatibility.categories.items()}
-        minimum = policy.compatibility.minimum_coverage
-    else:
-        weights = {k.value: c.weight for k, c in policy.job_match.categories.items()}
-        minimum = policy.job_match.minimum_coverage
+    weights, minimum = _part(score_type, policy)
     if category_weights is not None:
         weights = dict(category_weights)
     place = {name: i for i, name in enumerate(weights)}
@@ -240,6 +235,21 @@ def empty_score(
         algorithm_version=policy.algorithm_version,
         config_version=policy.config_version,
     )
+
+
+def _part(
+    score_type: ScoreType, policy: ScoringPolicy | ResumeStrengthPolicy
+) -> tuple[dict[str, float], float]:
+    """Category weights and minimum coverage of one kind of score."""
+    if isinstance(policy, ResumeStrengthPolicy) != (score_type is ScoreType.RESUME_STRENGTH):
+        raise ValueError(f"this policy has no rules for {score_type}")
+    if isinstance(policy, ResumeStrengthPolicy):
+        return {k.value: c.weight for k, c in policy.categories.items()}, policy.minimum_coverage
+    if score_type is ScoreType.ATS_COMPATIBILITY:
+        file = policy.compatibility
+        return {k.value: c.weight for k, c in file.categories.items()}, file.minimum_coverage
+    job = policy.job_match
+    return {k.value: c.weight for k, c in job.categories.items()}, job.minimum_coverage
 
 
 def _has_weight(name: str, items: Sequence[ScoreCriterion], share: Mapping[str, float]) -> bool:

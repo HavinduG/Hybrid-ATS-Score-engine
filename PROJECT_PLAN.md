@@ -214,19 +214,24 @@ Open items:
   [states](docs/SCORE_UNCERTAINTY_POLICY.md), [comparison](docs/SCORING_AGGREGATION_COMPARISON.md)). Scoring 3.0.0 is active in `.env`:
   an incomplete score is a documented minimum with bounds, and an incomplete list of requirements gets no number. Weights are unchanged and
   uncalibrated. On job descriptions in free wording 34 of 76 pairs get a number (before: 66). Nothing here is a claim about accuracy.
-* Next: Phase 9.1A, not started ([handover](docs/PHASE9_1A_HANDOVER.md)).
+* Phase 9.1A done: foundation of Resume Strength ([report](docs/PHASE9_1A_REPORT.md)). No value is given: none of its rules has an analyser.
+* Next: Phase 9.1B, not started ([handover](docs/PHASE9_1B_HANDOVER.md)).
 * Human review (8.2B) moves behind Phase 9.1 (see "Human validation and calibration").
 
-## Phase 9.1: Resume Strength engine (proposed, not started)
+## Phase 9.1: Resume Strength engine (foundation done, no analysers)
 
-A third score next to ATS Compatibility and Job Match, never merged with them. The proposal, its provisional weights and
-its rules: [docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md).
+A third score next to ATS Compatibility and Job Match, never merged with them. Architecture and
+rules: [docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md).
 
-* 9.1A: definitions, rubric, category policy and labelled examples.
-* 9.1B: statement analysis (own contribution, results, vague and repeated wording).
-* 9.1C: language, clarity and completeness by career stage.
-* 9.1D: scoring policy, explanations, suggestions without invented content, API.
-* 9.1E: evaluation, fairness and robustness of all three scores; preparation for calibration.
+* 9.1A **done**: foundation and rule catalogue ([report](docs/PHASE9_1A_REPORT.md)).
+* 9.1B: achievements and impact ([handover](docs/PHASE9_1B_HANDOVER.md)).
+* 9.1C: language, clarity and brevity.
+* 9.1D: content completeness and professional evidence.
+* 9.1E: scoring integration and API.
+* 8.2B: independent human assessments.
+* 8.8B: empirical calibration.
+* 8.9 to 8.10: independent evaluation and release assessment.
+* 9.2: intelligent recommendations.
 
 ## Later: Human validation and calibration (after all three scoring engines exist)
 

@@ -1,110 +1,98 @@
-# Resume Strength engine: architecture proposal
+# Resume Strength: architecture
 
-**Proposal only. Nothing here is implemented, measured or calibrated.** Planned as Phase 9.1.
+**Phase 9.1A: foundation only.** Models, policy, rule catalogue and arithmetic exist. No rule has an analyser, so no CV gets a value. Nothing is calibrated.
 
-## Three separate scores
+## Three separate assessments
 
-| Score | Question | State |
-|---|---|---|
-| ATS Compatibility | Can software read this file correctly? | exists |
-| Job Match | How much of this job's stated needs does the CV give evidence for? | exists |
-| Resume Strength | How clearly does the CV present the person's own work? | proposed |
-
-They are never merged into one number, and none of them ranks or rejects people.
-
-## What was looked at
-
-Three public pages of Resume Worded were read on 24 December 2026, only for the kind of function
-offered: [score](https://resumeworded.com/score),
-[targeted resume](https://resumeworded.com/targeted-resume) and
-[score help](https://help.resumeworded.com/article/33-how-is-my-score-calculated) (dated 2020, no
-weights published). In general terms they describe a review of the CV without a job description
-(impact, wording, structure, readability), a comparison with one job description, and a weighted
-total. This project uses none of their wording, checks, bands, thresholds, interface or methods. The
-categories, weights and rules below are this project's own.
-
-## Categories and provisional weights
-
-The weights are design assumptions. They are not taken from any product or study, and need
-calibration (9.1D, 9.1E) before anyone relies on them.
-
-| Category | Weight | Looks at | Reuses |
+| Score | Question | Needs a job description | State |
 |---|---|---|---|
-| Achievements and impact | 30% | own contributions, results, qualitative achievements, figures where they exist | ownership and interpretation (8.4) |
-| ATS compatibility | 25% | the existing compatibility result, not recalculated | scoring engine |
-| Language and clarity | 20% | action-oriented descriptions, vague or repeated wording, grammar, spelling, length | parser text; local rules |
-| Content completeness | 15% | sections and dates that suit the career stage | extraction |
-| Professional evidence | 10% | whether listed skills appear in described work | eligibility (8.3), experience (8.6) |
+| ATS Compatibility | Can software read this file correctly? | no | active |
+| Job Match | How much of this job's stated needs does the CV give evidence for? | yes | active |
+| Resume Strength | How clearly does the CV present the person's own work? | no | foundation |
+
+They are never merged into one number. None is a probability of an interview or a job, and none ranks or rejects people. Compatibility has its own score **and** is a quarter of
+Resume Strength, so the two must never be added up.
+
+Resume Strength cannot depend on a job description: neither `assess()` nor its context and decision models have a place for one, and a test checks that.
+
+## Functional reference
+
+Public pages of Resume Worded were read on 24 December 2026 for the kind of function offered: [score](https://resumeworded.com/score),
+[targeted resume](https://resumeworded.com/targeted-resume), [score help](https://help.resumeworded.com/article/33-how-is-my-score-calculated) (dated 2020, no weights published).
+They describe a general review of a CV, a separate comparison with one job, and a weighted total. No wording, check, band, threshold, interface or method was taken.
+Categories, rules and texts here are this project's own; the weights were set by the project owner.
+
+## Parts
+
+| Part | File | Content |
+|---|---|---|
+| Domain models | [resume_strength.py](../src/ats_engine/domain/resume_strength.py) | categories, career profiles, rule classes, decisions, findings, assessment |
+| Policy schema | [resume_policy.py](../src/ats_engine/scoring/resume_policy.py) | strict validation of the catalogue |
+| Policy | [v1.0.0.yaml](../config/resume_strength/v1.0.0.yaml) | weights, prerequisites, 43 rules |
+| Calculation | [resume_strength.py](../src/ats_engine/scoring/resume_strength.py) | from decisions to a score |
+| Shared arithmetic | [aggregation.py](../src/ats_engine/scoring/aggregation.py) | unchanged formulas; it now also takes this policy |
 
 ## Flow
 
 ```
-parsed CV ─► extraction ─► eligibility + interpretation ─► statement analysis ─► category results
-                                                                                      │
-compatibility result ─────────────────────────────────────────────────────► Resume Strength
-                                                                                      │
-                                                                           findings and suggestions
+parsed CV ─► extraction ─► eligibility (8.3) ─► clause reading (8.7A) ─► analysers (9.1B–9.1D) ─► RuleDecision
+                                                                                                      │
+compatibility score ──► its criteria, unchanged ─────────────────────────────────────► assess() ─► calculate_score
+                                                                                                      │
+                                                                     ResumeStrengthAssessment (score, findings, advice)
 ```
 
-One parse and one extraction serve all three scores. The engine takes no job description. Every
-finding names the text it is about, the rule, and why it matters.
+One parse and one extraction serve all three scores.
 
-## Rules it must follow
+## Reused, not built again
 
-1. **No invented content.** A suggestion may ask "Do you know how many users this served?" It never
-   supplies a figure, an achievement or a qualification.
-2. **Figures are optional.** "Introduced the first automated tests in the team" is a full achievement.
-   A missing number is never a fault by itself.
-3. **No penalty for having no employment.** For graduates and career changers, projects, study,
-   volunteering and internships fill the same categories. A category that cannot apply is left out
-   and the rest is rescaled, with the reason shown.
-4. **Length depends on career stage**, and is advice, not a hard limit.
-5. **No judgement** of name, age, gender, nationality, gaps, employer or university.
-6. **Unsure means open.** Grammar and vagueness checks that are not certain are shown as hints and do
-   not lower the score. Below a coverage threshold no score is given.
-7. **Protected against manipulation.** Hidden, copied and repeated text earns nothing.
-8. Local, free, CPU only, deterministic, versioned policy files. No text generation.
+| Requested model | Used here |
+|---|---|
+| ResumeStrengthCategory, CareerProfile, ResumeStrengthFinding, ResumeStrengthAssessment | new, because nothing similar existed |
+| ResumeStrengthCriterion | `ScoreCriterion` |
+| ResumeStrengthEvidence | `EvidenceReference` (a place in the document, never CV text) |
+| ResumeStrengthRecommendation | `ScoreRecommendation` |
+| Rule applicability | `ResumeRule.applies_to()` and the criterion states |
+| Evaluation completeness | `ScoreCoverage`, `ScoreBounds`, `ScoreInventory`, `Prerequisite` |
+| Rule eligibility | `RuleClass`, `RuleEligibility`, `EvaluationMethod` |
 
-## What step 8.8A provides for it
+## How compatibility enters
 
-The arithmetic in `scoring/aggregation.py` knows no document and no requirement, only criteria with a category, a weight, a state and a credit.
-It can carry a third score without a new formula. **Nothing of Resume Strength was implemented.**
+The category takes over the **criteria** of the finished compatibility score with the weight each had there. So its minimum, bounds, coverage and causes carry over exactly, and a
+part that is open stays open. The value is never copied: 75 with a quarter unknown is not "75".
 
-| Need | Available | Still to decide in 9.1 |
-|---|---|---|
-| Weighted contributions that add up to the value | `calculate_score`, `ScoreComponent`, `CriterionContribution` | the criteria, and weights 30, 25, 20, 15, 10 in a policy file |
-| Eligible evidence only | eligibility (8.3) and interpretation (8.4, 8.7A) | which kinds of text count for an achievement |
-| Unsure means open | states `unknown`, `not_evaluated`, `unsupported`; value as documented minimum with bounds | how to word a minimum for a style question |
-| Coverage | `ScoreCoverage`, 50% rule | whether 50% suits text checks |
-| Category that cannot apply (no employment) | state `not_applicable` rescales the rest; `applicability_uncertain` if nobody knows | rule per career stage |
-| Unread page | `ScoreInventory`: no value | |
-| One cause counts once | `identity`; a repeated one is an error | which findings share a cause (a repeated phrase is one, not ten) |
-| Calibration state | `calibration` in every result | people's ratings |
-| Suggestions | `ScoreRecommendation` points to criteria and evidence | wording that never invents a figure |
+| Compatibility score | Effect |
+|---|---|
+| complete | the category is complete |
+| incomplete, with bounds | same minimum, bounds and coverage in the category |
+| no value because of low coverage, but with bounds | bounds carry over; whether Resume Strength has a value depends on its own coverage |
+| page unread, or prerequisite missing (no bounds) | Resume Strength has no value and no bounds |
+| unavailable | Resume Strength is unavailable |
 
-Two points need care:
+`ResumeStrengthAssessment.compatibility` keeps the status, value, meaning, coverage, bounds and version of the original.
 
-* **ATS Compatibility as a category (25%).** Its value may be a minimum, above all for Word files. The category must then take over its *bounds*
-  as `min_credit` and `max_credit` of an open criterion, not the value as if it were complete. A criterion with such a range must not be
-  `applicability_uncertain`.
-* `ScoreType` and the policy schema know two scores. A third needs a new type, a new policy part and a new `config_version`; algorithm 3.0.0 can stay.
+A content rule may name compatibility causes in `defers_to`. If one failed there, the rule is not counted again; if one is open there, a missing thing stays open here, because the file may
+hold it in a form that could not be read.
 
-## Open questions
+## Rules of the engine
 
-- Grammar and spelling: an offline checker is a new dependency (licence, size, languages). Not chosen.
-- Career stage: derived only from documented dates (8.6) and shown to the user, who can correct it.
-- Compatibility counts inside Resume Strength and has its own score. Both must say so, so that nobody
-  adds them up.
+1. **No invented content.** Advice may ask for a figure "only if you know it". It never supplies one.
+2. **Figures are optional.** No scored rule asks for a number.
+3. **No penalty for having no employment.** Projects, studies and voluntary work fill the same rules.
+4. **Career profile is chosen by the person.** It is never derived. Unknown: rules that depend on it stay open.
+5. **No judgement** of name, age, gender, nationality, photo, gaps, length of employment, employer or university.
+6. **Unsure means open.** Neither passed nor failed.
+7. **Hidden text and piles of keywords earn nothing.** A scored decision that rests on such text is refused with an error.
+8. **Unimplemented is not passed.** A decision about a rule without analyser is refused.
+9. Local, free, CPU only, deterministic, versioned. No text generation.
 
-## Phases
+## Versions
 
-| Step | Content | Done when |
-|---|---|---|
-| 9.1A | Definitions, rubric, category policy, labelled examples | rubric reviewed; no code |
-| 9.1B | Statement analysis: contribution, result, vague and repeated wording | frozen synthetic test, evidence for each finding |
-| 9.1C | Language, clarity, completeness by career stage | fairness pairs show no penalty for graduates |
-| 9.1D | Scoring policy, explanations, suggestions, API | versioned policy, no invented content in any suggestion |
-| 9.1E | Evaluation, fairness and robustness of all three scores; preparation for calibration | results published, misses included |
+`config_version` 1.0.0 is its own series; `algorithm_version` 3.0.0 is the shared arithmetic. Only compatibility scores of scoring policy 3.0.0 are accepted: older values are averages of what
+was evaluated and no minimum. No `.env` setting exists yet, because nothing can be activated (9.1E).
 
-Human validation and calibration of all three engines follow 9.1E. That is something else than step 8.8, which
-checked the arithmetic of the two existing scores without people's ratings ([report](PHASE8_8A_REPORT.md)).
+## Related documents
+
+[Rule catalogue](RESUME_STRENGTH_RULE_CATALOG.md) · [scoring policy](RESUME_STRENGTH_SCORING_POLICY.md) · [human rubric](RESUME_STRENGTH_HUMAN_RUBRIC.md) ·
+[evaluation plan](RESUME_STRENGTH_EVALUATION_PLAN.md) · [API contract](RESUME_STRENGTH_API_CONTRACT.md) · [external comparison](EXTERNAL_SCORE_COMPARISON_PROTOCOL.md) ·
+[report](PHASE9_1A_REPORT.md) · [handover to 9.1B](PHASE9_1B_HANDOVER.md)

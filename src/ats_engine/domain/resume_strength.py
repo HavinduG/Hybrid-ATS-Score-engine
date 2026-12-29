@@ -13,12 +13,13 @@ from typing import Annotated
 
 from pydantic import Field, model_validator
 
-from ats_engine.domain.common import DomainModel, NonEmptyStr
+from ats_engine.domain.common import DomainModel, NonEmptyStr, UnitInterval
 from ats_engine.domain.evidence import TextSpan
 from ats_engine.domain.scoring import (
     Credit,
     EvidenceReference,
     ScoreBounds,
+    ScoreCriterion,
     ScoreResult,
     ScoreStatus,
     ScoreType,
@@ -90,6 +91,9 @@ class RuleDecision(DomainModel):
     rule_id: NonEmptyStr
     state: RuleState
     share: Credit | None = None  # only if measured
+    # Only if unknown: what is already certain and what is still possible, such as 2 to 3 of 4.
+    least: Credit = 0.0
+    most: Credit = 1.0
     reason: NonEmptyStr
     evidence: list[EvidenceReference] = Field(default_factory=list)
     requires: list[str] = Field(default_factory=list)  # what would decide an open rule
@@ -101,6 +105,10 @@ class RuleDecision(DomainModel):
             raise ValueError("a share belongs to a measured decision, and only to it")
         if self.share in {0.0, 1.0}:
             raise ValueError("a share of 0 or 1 is unmet or met")
+        if (self.least, self.most) != (0.0, 1.0) and self.state is not RuleState.UNKNOWN:
+            raise ValueError("a range belongs to an unknown decision")
+        if self.least > self.most:
+            raise ValueError("least is above most")
         return self
 
 
@@ -125,6 +133,7 @@ class ResumeStrengthFinding(DomainModel):
     reason: NonEmptyStr
     evidence: list[EvidenceReference] = Field(default_factory=list)
     action: NonEmptyStr
+    limitation: NonEmptyStr | None = None
 
 
 class CompatibilitySource(DomainModel):
@@ -156,3 +165,91 @@ class ResumeStrengthAssessment(DomainModel):
         if self.rules_without_analyser and (self.score.value, self.score.bounds) != (None, None):
             raise ValueError("no value and no bounds before every scored rule has an analyser")
         return self
+
+
+class CategoryAssessment(DomainModel):
+    """One category alone, for diagnosis. It is no score of the CV, and no endpoint returns it."""
+
+    category: ResumeStrengthCategory
+    weight: UnitInterval  # in the complete score, which does not exist yet
+    config_version: NonEmptyStr
+    # 0 to 100 within the category: what is certain, and what is possible. None: not assessed.
+    bounds: ScoreBounds | None = None
+    coverage: UnitInterval | None = None  # share of the weight that was decided
+    criteria: list[ScoreCriterion] = Field(default_factory=list)
+    findings: list[ResumeStrengthFinding] = Field(default_factory=list)
+    not_assessed: list[str] = Field(default_factory=list)  # reasons
+    note: str = (
+        "Experimental and uncalibrated: tested with synthetic text only. One category of five, "
+        "about the wording of the CV and not about the person. Statements are self-reported "
+        "and were not verified."
+    )
+
+
+# ------------------------------------------------------------------ described work (phase 9.1B)
+
+
+class ActivityReading(StrEnum):
+    CONCRETE = "concrete"  # says what was done, and to what
+    VAGUE = "vague"
+    NONE = "none"  # no activity of the person
+    UNCLEAR = "unclear"  # not understood: neither credit nor fault
+
+
+class ContributionReading(StrEnum):
+    OWN = "own"
+    ASSISTED = "assisted"  # helped somebody: a contribution of its own
+    TEAM = "team"  # "we", or a passive without a person: the own part is not stated
+    OTHERS = "others"  # a company, a colleague, a supplier
+    NOT_DONE = "not_done"  # planned, denied, being learned, or only attended
+    NONE = "none"
+    UNCLEAR = "unclear"
+
+
+class OutcomeReading(StrEnum):
+    QUALITATIVE = "qualitative"
+    QUANTIFIED = "quantified"
+    INTENDED = "intended"  # a purpose, a plan or an expected effect
+    NONE = "none"
+    UNCLEAR = "unclear"
+
+
+class QuantityKind(StrEnum):
+    BEFORE_AFTER = "before_after"
+    PERCENTAGE = "percentage"
+    MONEY = "money"
+    TIME = "time"
+    COUNT = "count"
+
+
+class StatedQuantity(DomainModel):
+    """A figure exactly as written. Units and baselines that are not written stay unknown."""
+
+    kind: QuantityKind
+    values: Annotated[list[float], Field(min_length=1, max_length=2)]
+    unit: str | None = None
+    span: TextSpan  # in the text of the CV
+    # False: scope, such as the size of a team. True: belongs to a stated result.
+    result: bool = False
+
+
+class DescribedStatement(DomainModel):
+    """One statement of a CV about work. Positions only, no text of the CV."""
+
+    span: TextSpan
+    record_id: str | None = None
+    section: str | None = None
+    activity: ActivityReading
+    contribution: ContributionReading
+    outcome: OutcomeReading
+    action: TextSpan | None = None
+    object: TextSpan | None = None  # where a specific object is named
+    outcome_at: TextSpan | None = None  # the words that state the result
+    quantities: list[StatedQuantity] = Field(default_factory=list)
+    reasons: list[str] = Field(default_factory=list)  # codes, see docs/ACHIEVEMENT_ANALYSIS.md
+    # Hidden, a pile of keywords, a repetition or a template: shown here, never evidence.
+    excluded: str | None = None
+
+    @property
+    def is_own(self) -> bool:
+        return self.contribution in {ContributionReading.OWN, ContributionReading.ASSISTED}

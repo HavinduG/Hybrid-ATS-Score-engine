@@ -26,6 +26,7 @@ its two evaluation tools and the tests of the corrected reading.
 ``--profile phase8_7a`` (clause reading) adds reliability_v2, its tools and its tests.
 ``--profile phase8_8a`` (scoring mathematics) adds scoring_math_v1, its tool and its tests.
 ``--profile phase9_1a`` (Resume Strength foundation) adds its policy, reference cases and tests.
+``--profile phase9_1b`` (achievements) adds the statements, CVs, evaluation and tests of that phase.
 
 Usage::
 
@@ -179,6 +180,12 @@ PHASE8_8A_TOOLS = (
 PHASE8_8A_DATASETS = (*PHASE8_7A_DATASETS, "evaluation/datasets/scoring_math_v1")
 PHASE9_1A_TOOLS = (*PHASE8_8A_TOOLS, "tests/unit/test_resume_strength.py")
 PHASE9_1A_DATASETS = (*PHASE8_8A_DATASETS, "evaluation/datasets/resume_strength_math_v1")
+PHASE9_1B_TOOLS = (
+    *PHASE9_1A_TOOLS,
+    "evaluation/tools/run_achievement_evaluation.py",
+    "tests/unit/test_achievements.py",
+)
+PHASE9_1B_DATASETS = (*PHASE9_1A_DATASETS, "evaluation/datasets/achievements_v1")
 PHASE3_PACKAGES = ("spacy", "en_core_web_sm")
 EXTRACTION_CONFIG = "1.0.0"
 MATCHING_CONFIG = "1.0.0"
@@ -199,6 +206,7 @@ TAXONOMY_VERSIONS = {
     "phase8_7a": "1.1.0",
     "phase8_8a": "1.1.0",
     "phase9_1a": "1.1.0",
+    "phase9_1b": "1.1.0",
 }
 
 
@@ -260,6 +268,7 @@ def snapshot(config_version: str, profile: str = "parsing") -> dict[str, str]:
         "phase8_7a",
         "phase8_8a",
         "phase9_1a",
+        "phase9_1b",
     }:
         folders = ("compatibility", "matching", "scoring")
         if profile in {
@@ -273,6 +282,7 @@ def snapshot(config_version: str, profile: str = "parsing") -> dict[str, str]:
             "phase8_7a",
             "phase8_8a",
             "phase9_1a",
+            "phase9_1b",
         }:
             folders += ("semantic",)
             tools = {
@@ -285,15 +295,24 @@ def snapshot(config_version: str, profile: str = "parsing") -> dict[str, str]:
                 "phase8_7a": PHASE8_7A_TOOLS,
                 "phase8_8a": PHASE8_8A_TOOLS,
                 "phase9_1a": PHASE9_1A_TOOLS,
+                "phase9_1b": PHASE9_1B_TOOLS,
             }
             files += [ROOT / t for t in tools.get(profile, PHASE7_4_TOOLS)]
             files += sorted(p for p in (ROOT / "examples" / "scoring").rglob("*") if p.is_file())
         else:
             files += [ROOT / t for t in PHASE7_3_TOOLS]
         datasets = PHASE7_3_DATASETS
-        if profile in {"phase8_5", "phase8_6", "phase8_7", "phase8_7a", "phase8_8a", "phase9_1a"}:
+        if profile in {
+            "phase8_5",
+            "phase8_6",
+            "phase8_7",
+            "phase8_7a",
+            "phase8_8a",
+            "phase9_1a",
+            "phase9_1b",
+        }:
             folders += ("extraction",)
-            folders += ("resume_strength",) if profile == "phase9_1a" else ()
+            folders += ("resume_strength",) if profile in {"phase9_1a", "phase9_1b"} else ()
             datasets += {
                 "phase8_5": PHASE8_5_DATASETS,
                 "phase8_6": PHASE8_6_DATASETS,
@@ -301,6 +320,7 @@ def snapshot(config_version: str, profile: str = "parsing") -> dict[str, str]:
                 "phase8_7a": PHASE8_7A_DATASETS,
                 "phase8_8a": PHASE8_8A_DATASETS,
                 "phase9_1a": PHASE9_1A_DATASETS,
+                "phase9_1b": PHASE9_1B_DATASETS,
             }[profile]
         for folder in folders:
             files += sorted((ROOT / "config" / folder).glob("v*.yaml"))
@@ -334,6 +354,7 @@ def main() -> None:
             "phase8_7a",
             "phase8_8a",
             "phase9_1a",
+            "phase9_1b",
         ),
         default="parsing",
     )

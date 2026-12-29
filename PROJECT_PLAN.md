@@ -215,17 +215,20 @@ Open items:
   an incomplete score is a documented minimum with bounds, and an incomplete list of requirements gets no number. Weights are unchanged and
   uncalibrated. On job descriptions in free wording 34 of 76 pairs get a number (before: 66). Nothing here is a claim about accuracy.
 * Phase 9.1A done: foundation of Resume Strength ([report](docs/PHASE9_1A_REPORT.md)). No value is given: none of its rules has an analyser.
-* Next: Phase 9.1B, not started ([handover](docs/PHASE9_1B_HANDOVER.md)).
+* Phase 9.1B done: achievements and impact ([report](docs/PHASE9_1B_REPORT.md), [evaluation](docs/IMPACT_EVALUATION.md)). On a frozen synthetic test two
+  of three rules reached 95% precision and recall and may count as an experiment. The rule for stated results missed it (recall 93.9%) and stays
+  open. Still no Resume Strength value and no endpoint.
+* Next: Phase 9.1C, not started ([handover](docs/PHASE9_1C_HANDOVER.md)).
 * Human review (8.2B) moves behind Phase 9.1 (see "Human validation and calibration").
 
-## Phase 9.1: Resume Strength engine (foundation done, no analysers)
+## Phase 9.1: Resume Strength engine (foundation and achievements done, no value yet)
 
 A third score next to ATS Compatibility and Job Match, never merged with them. Architecture and
 rules: [docs/RESUME_STRENGTH_ARCHITECTURE.md](docs/RESUME_STRENGTH_ARCHITECTURE.md).
 
 * 9.1A **done**: foundation and rule catalogue ([report](docs/PHASE9_1A_REPORT.md)).
-* 9.1B: achievements and impact ([handover](docs/PHASE9_1B_HANDOVER.md)).
-* 9.1C: language, clarity and brevity.
+* 9.1B **done**: achievements and impact ([report](docs/PHASE9_1B_REPORT.md)); policy 1.1.0.
+* 9.1C: language, clarity and brevity ([handover](docs/PHASE9_1C_HANDOVER.md)).
 * 9.1D: content completeness and professional evidence.
 * 9.1E: scoring integration and API.
 * 8.2B: independent human assessments.

@@ -1,6 +1,7 @@
 # Resume Strength: architecture
 
-**Phase 9.1A: foundation only.** Models, policy, rule catalogue and arithmetic exist. No rule has an analyser, so no CV gets a value. Nothing is calibrated.
+**State: phase 9.1B.** Foundation (9.1A) and the achievements category (9.1B) exist. Two of 16 scored rules may count as an experiment. 14 are open, so **no CV gets a Resume Strength value** and no endpoint exists.
+Nothing is calibrated.
 
 ## Three separate assessments
 
@@ -8,7 +9,7 @@
 |---|---|---|---|
 | ATS Compatibility | Can software read this file correctly? | no | active |
 | Job Match | How much of this job's stated needs does the CV give evidence for? | yes | active |
-| Resume Strength | How clearly does the CV present the person's own work? | no | foundation |
+| Resume Strength | How clearly does the CV present the person's own work? | no | one category, internal |
 
 They are never merged into one number. None is a probability of an interview or a job, and none ranks or rejects people. Compatibility has its own score **and** is a quarter of
 Resume Strength, so the two must never be added up.
@@ -28,8 +29,9 @@ Categories, rules and texts here are this project's own; the weights were set by
 |---|---|---|
 | Domain models | [resume_strength.py](../src/ats_engine/domain/resume_strength.py) | categories, career profiles, rule classes, decisions, findings, assessment |
 | Policy schema | [resume_policy.py](../src/ats_engine/scoring/resume_policy.py) | strict validation of the catalogue |
-| Policy | [v1.0.0.yaml](../config/resume_strength/v1.0.0.yaml) | weights, prerequisites, 43 rules |
-| Calculation | [resume_strength.py](../src/ats_engine/scoring/resume_strength.py) | from decisions to a score |
+| Policy | [v1.1.0.yaml](../config/resume_strength/v1.1.0.yaml) | weights, prerequisites, 43 rules, list of rules that may count ([v1.0.0](../config/resume_strength/v1.0.0.yaml) is kept) |
+| Achievements | [achievements/](../src/ats_engine/achievements/) | statements of a CV → decisions about the ACH rules ([how](ACHIEVEMENT_ANALYSIS.md)) |
+| Calculation | [resume_strength.py](../src/ats_engine/scoring/resume_strength.py) | `assess`: from decisions to a score; `assess_category`: one category alone, for diagnosis |
 | Shared arithmetic | [aggregation.py](../src/ats_engine/scoring/aggregation.py) | unchanged formulas; it now also takes this policy |
 
 ## Flow
@@ -43,6 +45,8 @@ compatibility score ──► its criteria, unchanged ────────�
 ```
 
 One parse and one extraction serve all three scores.
+
+`assess_category` is internal. It returns bounds and coverage within one category, never a score of the CV. Nothing in the service or the API calls it yet (9.1E).
 
 ## Reused, not built again
 
@@ -83,16 +87,16 @@ hold it in a form that could not be read.
 5. **No judgement** of name, age, gender, nationality, photo, gaps, length of employment, employer or university.
 6. **Unsure means open.** Neither passed nor failed.
 7. **Hidden text and piles of keywords earn nothing.** A scored decision that rests on such text is refused with an error.
-8. **Unimplemented is not passed.** A decision about a rule without analyser is refused.
+8. **Unimplemented is not passed.** A decision about a scored rule that is not in `experimental_scoring` of the policy is refused by `assess` and stays open in `assess_category`.
 9. Local, free, CPU only, deterministic, versioned. No text generation.
 
 ## Versions
 
-`config_version` 1.0.0 is its own series; `algorithm_version` 3.0.0 is the shared arithmetic. Only compatibility scores of scoring policy 3.0.0 are accepted: older values are averages of what
+`config_version` (1.0.0, 1.1.0) is its own series; `algorithm_version` 3.0.0 is the shared arithmetic. Only compatibility scores of scoring policy 3.0.0 are accepted: older values are averages of what
 was evaluated and no minimum. No `.env` setting exists yet, because nothing can be activated (9.1E).
 
 ## Related documents
 
 [Rule catalogue](RESUME_STRENGTH_RULE_CATALOG.md) · [scoring policy](RESUME_STRENGTH_SCORING_POLICY.md) · [human rubric](RESUME_STRENGTH_HUMAN_RUBRIC.md) ·
 [evaluation plan](RESUME_STRENGTH_EVALUATION_PLAN.md) · [API contract](RESUME_STRENGTH_API_CONTRACT.md) · [external comparison](EXTERNAL_SCORE_COMPARISON_PROTOCOL.md) ·
-[report](PHASE9_1A_REPORT.md) · [handover to 9.1B](PHASE9_1B_HANDOVER.md)
+[achievements](ACHIEVEMENT_ANALYSIS.md), [their evaluation](IMPACT_EVALUATION.md) and [activation](ACHIEVEMENT_RULE_ACTIVATION.md) · reports [9.1A](PHASE9_1A_REPORT.md), [9.1B](PHASE9_1B_REPORT.md) · [handover to 9.1C](PHASE9_1C_HANDOVER.md)

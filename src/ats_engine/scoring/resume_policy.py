@@ -1,7 +1,7 @@
 """Resume Strength policy: category weights and the rule catalogue (``config/resume_strength``).
 
-Which rules have an analyser is no matter of configuration: see ``IMPLEMENTED_RULES`` in
-``scoring/resume_strength.py``.
+``experimental_scoring`` lists the scored rules whose analyser has passed its frozen test.
+Policy 1.0.0 has none.
 """
 
 from __future__ import annotations
@@ -129,6 +129,7 @@ class ResumeStrengthPolicy(_Strict):
     categories: dict[ResumeStrengthCategory, CategoryWeight]
     criterion_weighting: Literal["equal_in_category"]
     minimum_coverage: PositiveUnit
+    experimental_scoring: list[str] = Field(default_factory=list)
     prerequisites: ResumePrerequisites
     uncertainty: ResumeUncertaintyPolicy
     languages: Annotated[list[Literal["en"]], Field(min_length=1)]
@@ -156,6 +157,8 @@ class ResumeStrengthPolicy(_Strict):
                 raise ValueError(f"{label} used more than once: {twice}")
         if unknown := {i for r in self.rules for i in r.related} - {*ids}:
             raise ValueError(f"related: no such rules: {sorted(unknown)}")
+        if wrong := {*self.experimental_scoring} - {r.id for r in scored}:
+            raise ValueError(f"experimental_scoring: no scored rules: {sorted(wrong)}")
         counted = {r.category for r in self.rules if r.eligibility in {_E.SCORING, _E.IMPORTED}}
         _complete(counted, _C, "categories without a scored rule")
         if any(r.calibration is not self.calibration.status for r in self.rules):

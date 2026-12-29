@@ -47,7 +47,7 @@ from ats_engine.scoring.aggregation import calculate_score, empty_score
 from ats_engine.scoring.compatibility import CompatibilityScorer
 from ats_engine.scoring.policy import load_scoring_policy
 from ats_engine.scoring.resume_policy import ResumeStrengthPolicy, load_resume_policy
-from ats_engine.scoring.resume_strength import IMPLEMENTED_RULES, assess
+from ats_engine.scoring.resume_strength import assess
 
 ROOT = Path(__file__).resolve().parents[2]
 DIR = ROOT / "config" / "resume_strength"
@@ -117,7 +117,7 @@ def run(case: dict[str, Any]) -> ResumeStrengthAssessment:
             unread=case.get("unread", []),
         ),
         POLICY,
-        analysers=IMPLEMENTED_RULES if case.get("analysers") == "none" else SCORED,
+        analysers=None if case.get("analysers") == "none" else SCORED,
     )
 
 
@@ -187,7 +187,7 @@ def test_losing_information_never_raises_the_minimum(seed: int) -> None:
 
 # ------------------------------------------------------------------ no number before 9.1E
 def test_nothing_is_implemented_and_nothing_has_a_number() -> None:
-    assert not IMPLEMENTED_RULES
+    assert not POLICY.experimental_scoring  # and so it stays in policy 1.0.0
     result = run({"analysers": "none", "all": "missing"})
     score = result.score
     assert (score.value, score.bounds, score.evaluated_only_value) == (None, None, None)
@@ -424,12 +424,13 @@ def test_rules_of_one_text_are_not_scored_twice() -> None:
 
 def test_the_document_lists_every_rule_as_the_policy_has_it() -> None:
     text = (ROOT / "docs" / "RESUME_STRENGTH_RULE_CATALOG.md").read_text(encoding="utf-8")
-    for r in POLICY.rules:
+    current = load_resume_policy(DIR, "1.1.0")
+    for r in current.rules:
         row = next(line for line in text.splitlines() if line.startswith(f"| {r.id} |"))
         cells = [c.strip() for c in row.split("|")]
         assert cells[2] == r.objective and r.eligibility.value in cells and r.phase in cells
         assert r.explanation in text and r.action in text and r.limitations in text
-    assert text.count("\n| RS-") == len(POLICY.rules)
+    assert text.count("\n| RS-") == len(current.rules)
 
 
 def test_advice_never_asks_for_invented_numbers() -> None:

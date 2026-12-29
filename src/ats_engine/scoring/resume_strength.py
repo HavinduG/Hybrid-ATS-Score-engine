@@ -1,7 +1,7 @@
 """Resume Strength: from decisions about rules to a score, with the shared arithmetic.
 
-Phase 9.1A: the calculation exists, the analysers do not. ``IMPLEMENTED_RULES`` is empty, so every
-call without the test argument ``analysers`` ends without a value and without bounds.
+``assess`` is the complete score. It has no value and no bounds until every scored rule is listed in
+``experimental_scoring`` of the policy. ``assess_category`` shows one category alone (phase 9.1B).
 """
 
 from __future__ import annotations
@@ -10,6 +10,7 @@ from collections.abc import Collection, Iterable
 from typing import Final
 
 from ats_engine.domain.resume_strength import (
+    CategoryAssessment,
     CompatibilitySource,
     ResumeStrengthAssessment,
     ResumeStrengthCategory,
@@ -35,9 +36,6 @@ from ats_engine.domain.scoring import (
 from ats_engine.scoring.aggregation import calculate_score
 from ats_engine.scoring.resume_policy import ResumeRule, ResumeStrengthPolicy
 
-# Scored rules whose analyser exists and has passed its test (RESUME_STRENGTH_EVALUATION_PLAN.md).
-IMPLEMENTED_RULES: Final[frozenset[str]] = frozenset()
-
 _COMPATIBILITY: Final = ResumeStrengthCategory.ATS_COMPATIBILITY.value
 _STATES: Final = {
     RuleState.MET: CriterionState.EVALUATED,
@@ -56,12 +54,14 @@ def assess(
     context: ResumeStrengthContext,
     policy: ResumeStrengthPolicy,
     *,
-    analysers: Collection[str] = IMPLEMENTED_RULES,
+    analysers: Collection[str] | None = None,
 ) -> ResumeStrengthAssessment:
     """``compatibility`` is the finished score of the same file. No job description is involved.
 
     ``analysers``: only tests of the arithmetic pass it.
     """
+    if analysers is None:
+        analysers = policy.experimental_scoring
     _check_source(compatibility, policy)
     given = _checked(decisions, context, policy, analysers)
     absent = sorted(r.id for r in policy.scored if r.id not in analysers)
@@ -95,21 +95,85 @@ def assess(
         score=score,
         career_profile=context.career_profile,
         findings=[
-            ResumeStrengthFinding(
-                rule_id=rule.id,
-                category=rule.category,
-                state=found.state,
-                scored=rule.eligibility is RuleEligibility.SCORING,
-                explanation=rule.explanation,
-                reason=found.reason,
-                evidence=found.evidence,
-                action=rule.action,
-            )
+            _finding(rule, found, scored=rule.eligibility is RuleEligibility.SCORING)
             for rule in policy.rules
             if (found := given.get(rule.id)) and found.state in _SHORT
         ],
         compatibility=_source(compatibility),
         rules_without_analyser=absent,
+    )
+
+
+def assess_category(
+    category: ResumeStrengthCategory,
+    decisions: Iterable[RuleDecision],
+    context: ResumeStrengthContext,
+    policy: ResumeStrengthPolicy,
+) -> CategoryAssessment:
+    """One category with the shared arithmetic, for diagnosis: no complete score comes from it.
+
+    A scored rule that has not passed its test keeps its weight and stays open, whatever its
+    analyser says, so its weight does not move to the rules that passed.
+    """
+    if category is ResumeStrengthCategory.ATS_COMPATIBILITY:
+        raise ValueError("this category is imported from the compatibility score")
+    active = policy.experimental_scoring
+    rules = {r.id: r for r in policy.rules if r.category is category}
+    found = {d.rule_id: d for d in decisions}
+    if strange := found.keys() - rules.keys():
+        raise ValueError(f"decisions of another category: {sorted(strange)}")
+    waiting = {r.id for r in policy.scored if r.id not in active}
+    given = _checked((d for i, d in found.items() if i not in waiting), context, policy, active)
+    criteria = [
+        _criterion(rule, given.get(i), context, {}, [], ready=i in active)
+        for i, rule in rules.items()
+        if rule.eligibility is RuleEligibility.SCORING
+    ]
+    criteria = [
+        c.model_copy(update={"reason": "Open: the analyser of this rule missed its test target."})
+        if c.criterion_id in found and c.criterion_id in waiting
+        else c
+        for c in criteria
+    ]
+    missing = [
+        p.reason for p in _prerequisites(context, policy, readable=True, absent=[]) if not p.met
+    ]
+    score = calculate_score(
+        ScoreType.RESUME_STRENGTH,
+        criteria,
+        policy,
+        category_weights={category.value: 1.0},
+        gaps=[f"Not read: {part}." for part in context.unread],
+        withheld=(ScoreStatus.INSUFFICIENT_INFORMATION, missing) if missing else None,
+    )
+    return CategoryAssessment(
+        category=category,
+        weight=policy.categories[category].weight,
+        config_version=policy.config_version,
+        bounds=score.bounds,
+        coverage=score.coverage.ratio if score.coverage and not missing else None,
+        criteria=criteria,
+        findings=[
+            _finding(rules[i], d, scored=i in active)
+            for i, d in found.items()
+            if d.state in _SHORT
+            or (d.state is RuleState.UNKNOWN and rules[i].eligibility is RuleEligibility.SCORING)
+        ],
+        not_assessed=[*missing, *(f"Not read: {part}." for part in context.unread)],
+    )
+
+
+def _finding(rule: ResumeRule, found: RuleDecision, *, scored: bool) -> ResumeStrengthFinding:
+    return ResumeStrengthFinding(
+        rule_id=rule.id,
+        category=rule.category,
+        state=found.state,
+        scored=scored,
+        explanation=rule.explanation,
+        reason=found.reason,
+        evidence=found.evidence,
+        action=rule.action,
+        limitation=rule.limitations,
     )
 
 
@@ -270,6 +334,9 @@ def _criterion(
         category=rule.category.value,
         state=state,
         credit=credit,
+        # A range is only known if the rule certainly applies.
+        min_credit=found.least if found and state is CriterionState.UNKNOWN and not unsure else 0.0,
+        max_credit=found.most if found and state is CriterionState.UNKNOWN and not unsure else 1.0,
         applicability_uncertain=unsure,
         reason=reason,
         root_cause_id=rule.root_cause,

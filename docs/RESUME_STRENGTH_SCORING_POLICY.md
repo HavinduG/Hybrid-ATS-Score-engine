@@ -1,4 +1,7 @@
-# Resume Strength: scoring policy 1.0.0
+# Resume Strength: scoring policy 1.1.0
+
+**What changed from 1.0.0** (phase 9.1B): the list `experimental_scoring` names the scored rules that passed their frozen test, RS-ACH-001 and RS-ACH-003. Texts of four achievements rules were made more precise.
+Weights, prerequisites, limits and formulas are the same, and 1.0.0 is kept.
 
 **Uncalibrated.** Weights and limits are design assumptions. The formulas are those of [SCORING_MATHEMATICS_V3.md](SCORING_MATHEMATICS_V3.md); nothing was added to them.
 
@@ -16,6 +19,9 @@ They must add up to 1.0; the loader refuses anything else. Rules of one category
 
 **Known weakness:** a single achievements rule weighs 0.10, more than five times a completeness rule. If a rule turns out unreliable in 9.1B, the choice is to make it
 experimental and accept fewer rules, never to move its weight quietly.
+
+**Decided in 9.1B:** RS-ACH-002 missed its target. It stays a scored rule without activation, keeps its 0.10 and is always open. So the achievements category can prove at most 20 of its 30 points for now
+([details](ACHIEVEMENT_RULE_ACTIVATION.md)).
 
 ## Formulas
 
@@ -37,6 +43,7 @@ Rules that do not apply leave their category; the category keeps its weight. If 
 | met | credit 1 |
 | measured | a counted share, such as 2 of 3 jobs |
 | unmet | credit 0; **known** shortfall, with its place or the reason |
+| unknown with a known range, such as 1 to 3 of 3 entries | open; the bounds use that range |
 | unknown, unsupported, no decision | open: lowers coverage, widens the bounds, never credit and never proof of a fault |
 | not applicable | removed |
 | applies only to some profiles, and the profile is unknown | open, and may not apply; the bounds include both |
@@ -50,7 +57,7 @@ Without these there is no value **and there are no bounds**:
 | Prerequisite | Reason |
 |---|---|
 | Document can be read | nothing to assess |
-| Every scored rule has an analyser | today none has; this withholds every value until 9.1E |
+| Every scored rule has an analyser | today 2 of 16 have a tested one; this withholds every value until 9.1E |
 | Supported language (`en`) | the reading rules are English. An unknown language counts as unsupported |
 | At least one described job, project, study or activity | an empty CV cannot be judged for its descriptions |
 | All text extracted (`unread` is empty) | a missing page may hold what seems to be missing |
@@ -91,10 +98,10 @@ A minimum must be worded as one ("at least 75, up to 100; 25% not checked"), nev
 | R05 compatibility 75 with a quarter open | 75 + 0.25 × 75, and not 100 | at least 93.75, up to 100 |
 | R10 no career profile | education may not apply | at least 98.125, up to 100 |
 | R13 evidence does not apply, one achievement rule unmet | 80 / 90 | 88.9 |
-| R15 today: no analysers | – | none, no bounds |
+| R15 policy 1.0.0: no analysers | – | none, no bounds |
 | R16 contact missing in both | 75 + 0.25 × 90 | 97.5, not 95.6 |
 | R21 coverage 70% | – | none, bounds 70 to 100 |
 
 ## Changing it
 
-Released versions are immutable. New weights, rules or limits need `v1.1.0.yaml` or higher. Changing a limit after seeing a frozen test makes that test a development set.
+Released versions are immutable. New weights, rules, limits or activations need a new file. Changing a limit after seeing a frozen test makes that test a development set.

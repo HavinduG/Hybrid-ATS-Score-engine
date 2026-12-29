@@ -1,0 +1,25 @@
+- {id: R01 everything met, value: 100, status: computed, bounds: [100, 100], coverage: 1, sum: "30+25+20+15+10"}
+- {id: R02 everything unmet, all: unmet, compatibility: {a: unmet}, value: 0, status: computed, bounds: [0, 0], coverage: 1, sum: "0"}
+- {id: R03 compatibility 80, compatibility: {a: unmet, others: 4}, value: 95, status: computed, bounds: [95, 95], coverage: 1, sum: "75 + 0.25x80"}
+- {id: R04 one incomplete category, decisions: {RS-LNG-004: unknown}, value: 93.33333333, status: incomplete, bounds: [93.33333333, 100], coverage: 0.93333333, sum: "100 - 20/3"}
+- {id: R05 incomplete compatibility, compatibility: {a: unknown, others: 3}, value: 93.75, status: incomplete, bounds: [93.75, 100], coverage: 0.9375, sum: "75 + 0.25x75, not 75 + 25"}
+- {id: R06 compatibility prerequisite missing, compatibility: prerequisite, value: null, status: insufficient_information, bounds: null, coverage: 0.75, known: [100, 100], sum: "known part: 75/75"}
+- {id: R07 page not read, compatibility: unread_page, value: null, status: insufficient_information, bounds: null, coverage: 1, known: [92.5, 92.5], sum: "known part: 75 + 0.25x70"}
+- {id: R08 unsupported language, language: de, value: null, status: insufficient_information, bounds: null, coverage: 1, sum: withheld}
+- {id: R09 language not known, language: null, value: null, status: insufficient_information, bounds: null, coverage: 1, sum: withheld}
+- {id: R10 no career profile, profile: unspecified, value: 98.125, status: incomplete, bounds: [98.125, 100], coverage: 0.98125, sum: "CNT-003 may not apply: 100 - 15/8"}
+- {id: R11 rule not for this profile, profile: mid_career, decisions: {RS-CNT-001: unmet}, value: 97.85714286, status: computed, bounds: [97.85714286, 97.85714286], coverage: 1, sum: "100 - 15/7"}
+- {id: R12 rule does not apply, decisions: {RS-EVD-001: na, RS-EVD-003: unmet}, value: 90, status: computed, bounds: [90, 90], coverage: 1, sum: "100 - 10, the category keeps its weight"}
+- {id: R13 whole category does not apply, decisions: {RS-EVD-001: na, RS-EVD-003: na, RS-ACH-001: unmet}, value: 88.88888889, status: computed, bounds: [88.88888889, 88.88888889], coverage: 1, sum: "80/90"}
+- {id: R14 no rule evaluated, all: missing, value: null, status: insufficient_information, bounds: [25, 100], coverage: 0.25, sum: "only compatibility is known"}
+- {id: R15 analysers not written, analysers: none, all: missing, value: null, status: unavailable, bounds: null, coverage: 0.25, sum: "the real state of phase 9.1A"}
+- {id: R16 same cause in compatibility, compatibility: {contact_details: unmet, others: 9}, decisions: {RS-CNT-001: unmet}, value: 97.5, status: computed, bounds: [97.5, 97.5], coverage: 1, sum: "75 + 0.25x90; CNT-001 is not counted again"}
+- {id: R17 same cause open in compatibility, compatibility: {contact_details: unknown, others: 9}, decisions: {RS-CNT-001: unmet}, value: 95.625, status: incomplete, bounds: [95.625, 100], coverage: 0.95625, sum: "100 - 2.5 - 15/8"}
+- {id: R18 unreadable document, compatibility: unavailable, all: missing, value: null, status: unavailable, bounds: null, coverage: null, sum: none}
+- {id: R19 measured share, decisions: {RS-ACH-001: 0.5, RS-ACH-002: unmet}, value: 85, status: computed, bounds: [85, 85], coverage: 1, sum: "100 - 5 - 10"}
+- {id: R20 coverage at the limit, decisions: {RS-LNG-001: unknown, RS-LNG-002: unknown, RS-LNG-004: unknown, RS-EVD-001: unknown}, value: 75, status: incomplete, bounds: [75, 100], coverage: 0.75, sum: "100 - 20 - 5"}
+- {id: R21 coverage below the limit, decisions: {RS-LNG-001: unknown, RS-LNG-002: unknown, RS-LNG-004: unknown, RS-EVD-001: unknown, RS-EVD-003: unknown}, value: null, status: insufficient_information, bounds: [70, 100], coverage: 0.7, sum: "100 - 30 to 100"}
+- {id: R22 compatibility below its own coverage limit, compatibility: {a: unknown, b: unknown, c: unknown, others: 2}, value: 85, status: incomplete, bounds: [85, 100], coverage: 0.85, sum: "75 + 0.25x40; its bounds are known although it shows no value"}
+- {id: R23 text not extracted, unread: [part of page 2], value: null, status: insufficient_information, bounds: null, coverage: 1, known: [100, 100], sum: withheld}
+- {id: R24 advice and experiments cost nothing, decisions: {RS-ACH-004: unmet, RS-LNG-003: unmet}, value: 100, status: computed, bounds: [100, 100], coverage: 1, sum: "100"}
+- {id: R25 nothing described, described_entries: 0, value: null, status: insufficient_information, bounds: null, coverage: 1, sum: withheld}

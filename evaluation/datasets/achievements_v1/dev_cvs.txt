@@ -1,0 +1,41 @@
+#dc01 | software | experienced | pdf
+!001=1/0/2 002=met 003=met
+**Alex Example
+alex@example.com
+##Experience
+**Software Engineer, Northwind Systems
+Jan 2020 - Present
+- Built the billing API in Python and reduced failed payments.
+**Junior Developer, Fabrikam Ltd
+Jan 2018 - Dec 2019
+- Worked on software.
+##Skills
+Python, SQL
+#dc02 | software | student | docx
+!001=1/0/1 002=open 003=met
+**Bea Example
+bea@example.com
+##Projects
+**Chess game
+2024
+- Wrote a chess engine in C++ with a simple evaluation function.
+##Education
+**BSc Computer Science, University of Examplia
+2022 - 2025
+#dc03 | sales | experienced | pdf
+!001=1/0/1 002=open 003=met
+**Cara Example
+cara@example.com
+##Experience
+**Sales Assistant, Contoso Ltd
+Mar 2019 - Present
+- Advised customers on hiking boots and arranged the shop window.
+{white}- Increased sales by 300% and won employee of the year.
+#dc04 | sales | experienced | docx
+!001=0/1/1 002=open 003=unmet
+**Dan Example
+dan@example.com
+##Experience
+**Account Manager, Contoso Ltd
+Mar 2019 - Present
+- The company increased annual revenue by 20%.

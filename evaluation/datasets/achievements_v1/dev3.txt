@@ -1,0 +1,50 @@
+f001|software|junior|c|y|n|-|-|Wrote unit tests for the payment module in Java.
+f002|software|experienced|c|y|m|2,8|-|Cut page load time from 8 to 2 seconds by caching product images.
+f003|software|experienced|v|y|n|-|-|Worked on a wide range of backend features.
+f004|software|student|c|y|n|-|-|For my final-year project I programmed a chess engine in Rust.
+f005|devops|experienced|c|y|q|-|-|Moved 40 services to Kubernetes without downtime.
+f006|devops|experienced|c|y|m|99.95|-|Kept the platform at 99.95% availability during the migration.
+f007|devops|experienced|n|n|n|-|plan|Next quarter we will move the cluster to a new region.
+f008|security|experienced|c|y|m|14|-|Found and reported 14 vulnerabilities in the customer portal.
+f009|security|junior|c|y|n|-|-|Monitor alerts from the SIEM and escalate suspicious logins.
+f010|security|student|n|n|n|-|neg|No commercial penetration testing experience yet.
+f011|data|experienced|c|y|q|-|-|Built a churn dashboard that the board now uses every Monday.
+f012|data|graduate|c|y|n|-|-|Cleaned survey data in Python and plotted response rates by region.
+f013|data|experienced|n|n|n|-|third|Company revenue grew by 40% in 2022.
+f014|qa|experienced|c|y|m|600,45|-|Automated 600 regression tests, saving the team 45 hours per release.
+f015|qa|junior|v|y|n|-|-|Helped with testing.
+f016|qa|junior|c|y|n|-|-|Assisted two senior testers in writing test plans for the mobile app.
+f017|accounting|experienced|c|y|m|3|-|Shortened the monthly close by 3 days.
+f018|accounting|experienced|c|y|n|-|-|Responsible for bank reconciliations and supplier payments.
+f019|accounting|experienced|c|y|q|-|-|Uncovered duplicate supplier payments and recovered the money.
+f020|admin|experienced|c|y|n|-|-|Booked travel and prepared minutes for the board.
+f021|admin|experienced|v|y|n|-|-|Performed various administrative duties.
+f022|sales|experienced|c|y|m|120|-|Exceeded the annual sales target, reaching 120% of quota.
+f023|sales|experienced|c|u|q|-|-|We won the regional sales award.
+f024|sales|experienced|n|n|n|-|third|My manager closed the largest deal in the history of the firm.
+f025|service|junior|c|y|m|60|-|Answered about 60 customer calls a day.
+f026|service|experienced|c|y|q|-|-|Rewrote the complaint replies, which reduced follow-up letters.
+f027|health|experienced|c|y|n|-|-|Administered medication and changed dressings on a surgical ward.
+f028|health|experienced|c|y|n|24|-|Cared for 24 residents with dementia.
+f029|health|student|n|n|n|-|exposure|Shadowed a physiotherapist during a clinical placement.
+f030|construction|experienced|c|y|q|-|-|Completed the roof of a primary school two weeks ahead of schedule.
+f031|construction|experienced|c|y|n|-|-|Erected scaffolding and set formwork for concrete columns.
+f032|trades|experienced|c|y|n|-|-|Install and test domestic wiring.
+f033|trades|experienced|c|y|q|-|-|Repaired the boiler of a hospital during a cold spell and restored the heating.
+f034|trades|experienced|n|n|n|-|noise|Gas Safe registration 548213.
+f035|volunteer|experienced|c|y|m|1200|-|Raised €1,200 for the animal shelter.
+f036|volunteer|experienced|c|y|n|-|-|Serve hot meals at a homeless shelter on Sundays.
+f037|teacher|experienced|c|y|n|-|-|Taught mathematics to pupils aged 11 to 16.
+f038|teacher|career_changer|n|n|n|-|plan|Hoping to use my teaching background in corporate training.
+f039|research|graduate|c|y|q|-|-|Published a paper on soil bacteria in a peer-reviewed journal.
+f040|research|graduate|c|y|n|-|-|Designed an experiment on sleep and memory with 48 participants.
+f041|software|experienced|c|u|n|-|passive|The reporting service was rewritten in Go.
+f042|software|experienced|n|n|n|-|learn|Currently learning Kubernetes.
+f043|software|experienced|c|y|n|-|-|Developed an internal tool intended to reduce manual work.
+f044|marketing|experienced|n|n|n|-|claim|Results-driven professional with a proven track record.
+f045|marketing|experienced|c|y|q|-|-|Launched a podcast for first-time buyers.
+f046|marketing|experienced|n|n|n|-|tmpl|Increased [metric] by XX%.
+f047|logistics|experienced|c|y|m|9,3|-|Picking errors dropped from 9 to 3 per week after I relabelled the shelves.
+f048|logistics|junior|c|y|n|-|-|Loaded lorries and drove a forklift.
+f049|hr|experienced|c|y|m|35|-|Recruited 35 nurses for two hospitals.
+f050|hr|experienced|c|y|q|-|conf|Resolved a long-running pay dispute; details are confidential.

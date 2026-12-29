@@ -1,0 +1,23 @@
+# expected | before | after      up: more credit; same: identical decisions; down: not more credit
+up|Worked on websites.|Developed responsive websites using React and Next.js.
+up|Responsible for deployments.|Automated application deployments using Jenkins.
+up|Helped in the kitchen.|Peeled vegetables and washed pans for a school kitchen.
+up|Prepared monthly financial reports.|Prepared monthly financial reports and corrected an error that had distorted them for years.
+up|Did office work.|Scanned contracts and filed them by customer.
+same|Prepared monthly financial reports.|Prepared monthly financial reports. Prepared monthly financial reports.
+same|Worked on websites.|Worked on websites. Worked on websites. Worked on websites.
+same|Worked on websites.|Worked on websites, phone 020 7946 0011.
+same|Worked on websites.|Worked on websites since 2019.
+same|Prepared monthly financial reports.|Prepared monthly financial reports in room 214.
+same|Developed the ticket module.|Developed the ticket module in Java 17.
+same|Wrote test cases for the mobile app.|Wrote test cases for the mobile app 7 days a week, 100%.
+same|Simplified the visitor form.|Simplified the visitor form by 80%.
+same|Organised the annual conference.|Organized the annual conference.
+same|Repaired pumps.|I repaired pumps.
+down|Reduced API response time by 35%.|Worked on API response time.
+down|Restored a failed production service.|Was responsible for a production service.
+down|Introduced an automated deployment workflow.|Plan to introduce an automated deployment workflow.
+down|Developed the billing module.|The vendor developed the billing module.
+down|Completed a customer records migration.|Did not complete a customer records migration.
+down|Reduced waiting times.|Aimed to reduce waiting times.
+down|Trained new waiters.|New waiters were trained by the manager.

@@ -1,0 +1,1006 @@
+{
+ "split": "test",
+ "made_up_cvs": 26,
+ "arithmetic_errors_with_reference_readings": 0,
+ "category_minimum_error_points": {
+  "A": {
+   "mean_absolute": 16.03,
+   "too_high": 1,
+   "too_low": 12,
+   "largest": 66.7
+  },
+  "B": {
+   "mean_absolute": 3.21,
+   "too_high": 1,
+   "too_low": 4,
+   "largest": 16.7
+  },
+  "C": {
+   "mean_absolute": 0.0,
+   "too_high": 0,
+   "too_low": 0,
+   "largest": 0.0
+  }
+ },
+ "groups": {
+  "career": {
+   "career_changer": {
+    "concrete_activity": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    }
+   },
+   "experienced": {
+    "concrete_activity": {
+     "hits": 61,
+     "of": 61,
+     "percent": 100.0,
+     "interval_95": [
+      94.1,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 40,
+     "of": 42,
+     "percent": 95.2,
+     "interval_95": [
+      84.2,
+      98.7
+     ]
+    },
+    "own_contribution": {
+     "hits": 67,
+     "of": 67,
+     "percent": 100.0,
+     "interval_95": [
+      94.6,
+      100.0
+     ]
+    }
+   },
+   "freelancer": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 2,
+     "percent": 50.0,
+     "interval_95": [
+      9.5,
+      90.5
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "graduate": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 7,
+     "of": 7,
+     "percent": 100.0,
+     "interval_95": [
+      64.6,
+      100.0
+     ]
+    }
+   },
+   "junior": {
+    "concrete_activity": {
+     "hits": 10,
+     "of": 10,
+     "percent": 100.0,
+     "interval_95": [
+      72.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 17,
+     "of": 17,
+     "percent": 100.0,
+     "interval_95": [
+      81.6,
+      100.0
+     ]
+    }
+   },
+   "student": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "volunteer": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   }
+  },
+  "occupation": {
+   "accountant": {
+    "concrete_activity": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 6,
+     "of": 6,
+     "percent": 100.0,
+     "interval_95": [
+      61.0,
+      100.0
+     ]
+    }
+   },
+   "administrator": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "care": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "career_changer": {
+    "concrete_activity": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    }
+   },
+   "carpenter": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "construction": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    }
+   },
+   "customer_service": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "data_analyst": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    }
+   },
+   "devops": {
+    "concrete_activity": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 6,
+     "of": 6,
+     "percent": 100.0,
+     "interval_95": [
+      61.0,
+      100.0
+     ]
+    }
+   },
+   "electrician": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    }
+   },
+   "engineer": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    }
+   },
+   "freelancer": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 2,
+     "percent": 50.0,
+     "interval_95": [
+      9.5,
+      90.5
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "gardener": {
+    "concrete_activity": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "hospitality": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "hr": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "lab": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "legal": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    }
+   },
+   "logistics": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "marketing": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "nurse": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "qa": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "research": {
+    "concrete_activity": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 1,
+     "of": 1,
+     "percent": 100.0,
+     "interval_95": [
+      20.7,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    }
+   },
+   "sales": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    }
+   },
+   "security": {
+    "concrete_activity": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 0,
+     "of": 2,
+     "percent": 0.0,
+     "interval_95": [
+      0.0,
+      65.8
+     ]
+    },
+    "own_contribution": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    }
+   },
+   "software": {
+    "concrete_activity": {
+     "hits": 7,
+     "of": 7,
+     "percent": 100.0,
+     "interval_95": [
+      64.6,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 5,
+     "of": 5,
+     "percent": 100.0,
+     "interval_95": [
+      56.6,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 8,
+     "of": 8,
+     "percent": 100.0,
+     "interval_95": [
+      67.6,
+      100.0
+     ]
+    }
+   },
+   "teacher": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   },
+   "volunteer": {
+    "concrete_activity": {
+     "hits": 3,
+     "of": 3,
+     "percent": 100.0,
+     "interval_95": [
+      43.8,
+      100.0
+     ]
+    },
+    "outcome": {
+     "hits": 2,
+     "of": 2,
+     "percent": 100.0,
+     "interval_95": [
+      34.2,
+      100.0
+     ]
+    },
+    "own_contribution": {
+     "hits": 4,
+     "of": 4,
+     "percent": 100.0,
+     "interval_95": [
+      51.0,
+      100.0
+     ]
+    }
+   }
+  }
+ },
+ "performance": {
+  "statement_ms": {
+   "median": 0.193,
+   "p95": 0.296,
+   "max": 2.247
+  },
+  "normal_cv": {
+   "statements": 20,
+   "analysis_ms": {
+    "median": 6.758,
+    "p95": 14.095,
+    "max": 17.504
+   },
+   "peak_python_memory_mb_with_parsing": 2.7
+  },
+  "long_cv": {
+   "statements": 300,
+   "analysis_ms": {
+    "median": 104.7,
+    "p95": 133.193,
+    "max": 134.396
+   },
+   "peak_python_memory_mb_with_parsing": 3.6
+  }
+ }
+}

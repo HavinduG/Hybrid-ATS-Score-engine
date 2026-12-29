@@ -1,0 +1,50 @@
+e001|baker|experienced|c|y|n|-|-|Shape sourdough loaves by hand and mind the ovens from three in the morning.
+e002|baker|experienced|c|y|q|-|-|Came up with a rye recipe that is now the shop's best seller.
+e003|baker|junior|v|y|n|-|-|Lent a hand wherever I could.
+e004|librarian|experienced|c|y|n|-|-|Catalogued maps and answered readers' questions at the desk.
+e005|librarian|experienced|c|y|m|900|-|Digitised 900 glass negatives.
+e006|librarian|experienced|c|y|q|-|-|Talked the city into keeping the branch open.
+e007|pharmacist|experienced|c|y|n|-|-|I check prescriptions for interactions and advise patients on side effects.
+e008|pharmacist|experienced|c|y|m|4|-|Dispensing errors halved to 4 a year once we scanned every box, a step I had proposed.
+e009|pharmacist|experienced|n|n|n|-|third|The chain opened 30 stores while I was employed there.
+e010|welder|experienced|c|y|n|-|-|MIG and TIG welding of stainless steel tanks for dairies.
+e011|welder|experienced|n|n|n|-|noise|Weld test EN ISO 9606-1, passed 14 March 2023.
+e012|welder|experienced|c|y|q|-|-|No tank of mine has ever come back with a leak.
+e013|recruiter|experienced|c|y|m|80,45|-|Time to fill a post is now 45 days instead of 80, thanks to my shortlist template.
+e014|recruiter|junior|v|y|n|-|-|Recruitment support.
+e015|driver|experienced|c|y|n|-|-|Took children with disabilities to school and secured their wheelchairs.
+e016|driver|experienced|c|y|m|0|-|0 accidents in eleven years of driving coaches through the Alps.
+e017|driver|experienced|n|n|n|-|noise|Clean licence, categories C1 and D.
+e018|biologist|student|c|y|n|-|-|My thesis compares three ways of counting eels.
+e019|biologist|graduate|n|n|n|-|plan|A paper on this is planned for next spring.
+e020|biologist|graduate|c|y|q|-|-|Bred a line of fruit flies that other labs have since asked for.
+e021|cleaner|experienced|c|y|n|-|-|Strip and wax floors, empty bins and restock soap.
+e022|cleaner|experienced|v|y|n|-|-|Kept everything in order.
+e023|designer|freelancer|c|y|q|-|-|Drew the poster series that made the festival sell out.
+e024|designer|freelancer|c|y|n|-|-|Illustrations for children's books and a card game.
+e025|designer|experienced|v|y|n|-|-|Creative work for exciting brands.
+e026|netadmin|experienced|c|y|q|-|-|Tracked the weekly network freeze to a faulty switch and ended it.
+e027|netadmin|experienced|c|y|n|-|-|Ran cable, crimped plugs and labelled every socket in the new wing.
+e028|netadmin|experienced|c|y|m|1.5,0.2|-|Latency between the two sites: 1.5 s before, 0.2 s after my change to the routing.
+e029|netadmin|junior|n|n|n|-|neg|I have only read about firewalls.
+e030|bookkeeper|experienced|c|y|n|-|-|Post purchase invoices, run payroll and prepare VAT.
+e031|bookkeeper|experienced|c|y|q|-|-|The tax office accepted every return I filed.
+e032|bookkeeper|experienced|n|n|n|-|third|The software paid for itself within a year.
+e033|bookkeeper|career_changer|n|n|n|-|plan|I want to put this experience to use in an accounting firm.
+e034|physio|experienced|c|y|m|12|-|Treated 12 patients a day after knee surgery.
+e035|physio|experienced|c|y|q|-|-|Runners I treated for shin pain were back in training within weeks.
+e036|physio|experienced|v|y|n|-|claim|Ensured the highest standards at all times.
+e037|gamedev|student|c|y|n|-|-|Our course project was a racing game, for which I wrote the collision code.
+e038|gamedev|student|?|u|n|-|-|The game was made by a team of four.
+e039|gamedev|student|c|y|q|-|-|Got the frame rate stable on phones that are eight years old.
+e040|farmer|experienced|c|y|n|-|-|Milked cows, mended fences and drove the combine at harvest.
+e041|farmer|experienced|c|y|m|3|-|Sowing clover between rows spared us 3 tonnes of fertiliser a season.
+e042|farmer|experienced|n|n|n|-|third|Milk prices recovered in 2019.
+e043|translator|freelancer|c|y|n|-|-|Subtitling of documentaries, mostly from Portuguese.
+e044|translator|freelancer|c|y|q|-|-|A novel in my translation was shortlisted for a prize.
+e045|translator|freelancer|n|n|n|-|noise|Rates from 0.12 per word, invoices payable within 30 days.
+e046|admin|experienced|c|y|n|-|-|Being the only secretary, I ran the diary of four partners.
+e047|admin|experienced|c|y|q|-|-|Since I colour-coded the diary nobody has missed a hearing.
+e048|admin|junior|v|y|n|-|-|Assisting with ad hoc requests.
+e049|sysadmin|experienced|c|y|q|-|-|Weaned the company off fax.
+e050|sysadmin|experienced|c|y|n|-|-|Have been looking after the mail servers and their certificates.

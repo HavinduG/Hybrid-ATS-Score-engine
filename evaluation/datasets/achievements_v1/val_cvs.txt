@@ -1,0 +1,38 @@
+#vc01 | hospitality | experienced | docx
+!001=2/0/2 002=met 003=met
+**Ria Example
+ria@example.com
+##Experience
+**Head Waiter, Harbour Hotel
+May 2017 - Present
+- Trained new waiters and planned the seating of weddings.
+- Introduced a wine card that guests still ask for.
+**Waiter, Cafe Central
+May 2014 - Apr 2017
+- Served breakfast and cleaned the coffee machine.
+#vc02 | devops | experienced | pdf
+!001=1/0/1 002=met 003=met
+**Sam Example
+sam@example.com
+##Experience
+**Platform Engineer, Tailspin Toys
+May 2019 - Present
+- Moved the build servers into containers, which cut the waiting time for developers, and
+  documented the new setup for the support desk.
+#vc03 | administrator | junior | pdf
+!001=0/0/1 002=open 003=met
+**Uma Example
+uma@example.com
+##Internships
+**Office Intern, Wingtip Ltd
+May 2023 - Aug 2023
+- Worked on various projects.
+#vc04 | volunteer | volunteer | docx
+!001=1/0/1 002=met 003=met
+**Vic Example
+vic@example.com
+##Volunteering
+**Driver, Meals for All
+May 2020 - Present
+- Deliver hot meals to people who cannot leave their flats.
+- Repaired the old van so that a second route became possible.

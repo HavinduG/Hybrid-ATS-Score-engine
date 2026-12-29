@@ -1,0 +1,60 @@
+v001|nurse|experienced|c|y|n|-|-|Took blood, inserted cannulas and explained results to relatives.
+v002|nurse|experienced|c|y|q|-|-|Started a pain diary with patients; night calls became fewer.
+v003|nurse|experienced|v|y|n|-|-|Performed nursing duties.
+v004|plumber|experienced|c|y|n|-|-|Fitted bathrooms and serviced gas boilers for a housing association.
+v005|plumber|experienced|c|y|q|-|-|Found the hidden leak that had soaked two floors.
+v006|plumber|experienced|c|y|m|85|-|Serviced 85 boilers last winter.
+v007|plumber|experienced|n|n|n|-|noise|Gas Safe number 602118.
+v008|accountant|experienced|c|y|n|-|-|Reconciled bank statements and chased unpaid invoices.
+v009|accountant|experienced|c|y|m|40|-|Unpaid invoices are down 40% since I took over credit control.
+v010|accountant|experienced|n|n|n|-|third|Our auditors praised the finance director.
+v011|administrator|experienced|c|y|n|-|-|Organised the annual conference of a trade union.
+v012|administrator|junior|v|y|n|-|-|Supported the team with day-to-day tasks.
+v013|administrator|experienced|c|y|q|-|-|Replaced a shared spreadsheet with a booking calendar, and double bookings disappeared.
+v014|sales|experienced|c|y|m|9|-|Opened nine new accounts with hospitals.
+v015|sales|experienced|c|y|m|1.2|-|Brought in £1.2 million of repeat orders.
+v016|sales|experienced|n|n|n|-|plan|Plan to double my client base.
+v017|sales|experienced|v|y|n|-|claim|Consistently exceeded expectations.
+v018|customer_service|experienced|c|y|n|-|-|Replied to complaints by letter and arranged replacements.
+v019|customer_service|experienced|c|y|q|-|-|Drafted answers to common questions, and as a result new staff settle in faster.
+v020|customer_service|junior|n|n|n|-|neg|Have never worked in a call centre.
+v021|data_analyst|experienced|c|y|n|-|-|Merged ticket data from two systems and mapped delays by station.
+v022|data_analyst|experienced|c|y|q|-|-|Proved that the discount lost money, and it was dropped.
+v023|data_analyst|junior|v|y|n|-|-|Did analysis.
+v024|devops|experienced|c|y|m|7|-|Halted 7 idle clusters to bring the bill down.
+v025|devops|experienced|c|y|n|-|-|On call for the message broker and its alerts.
+v026|devops|experienced|n|n|n|-|third|The vendor fixed the outage within an hour.
+v027|security|experienced|c|y|q|-|-|Got two-factor login adopted by every department.
+v028|security|junior|c|y|n|-|-|Checked access lists and removed leavers.
+v029|qa|experienced|c|y|m|600,80|-|Trimmed the test suite from 600 cases to 80 that matter.
+v030|qa|experienced|c|y|n|-|-|Reproduced customer bugs and filed them with screenshots.
+v031|software|experienced|c|y|n|-|-|Ported a DOS inventory program to the web.
+v032|software|experienced|c|y|q|-|-|Fixed the crash that kept pilots from printing their briefings.
+v033|software|experienced|?|u|q|-|-|Together we got the release out on time.
+v034|software|student|c|y|n|-|-|Programmed a robot arm to stack cups for my final-year project.
+v035|software|experienced|v|y|n|-|-|Contributed to several projects.
+v036|software|experienced|c|u|n|-|passive|Unit tests were added to the invoice module.
+v037|software|graduate|n|n|n|-|plan|The app is intended to help diabetics count carbohydrates.
+v038|software|experienced|n|n|n|-|noise|Java 17, Spring Boot 3, ISO 27001.
+v039|teacher|experienced|c|y|n|-|-|Plan lessons, mark essays and run the school radio.
+v040|teacher|experienced|c|y|m|14,19|-|Attendance at my evening course climbed from 14 to 19 learners.
+v041|logistics|experienced|c|y|n|-|-|Plan delivery routes and brief the drivers.
+v042|logistics|experienced|c|y|m|98|-|Reached 98% on-time deliveries.
+v043|logistics|junior|v|y|n|-|-|Worked in the warehouse on different things.
+v044|hospitality|experienced|c|y|q|-|-|Turned an unpopular lunch buffet into a fully booked brunch.
+v045|hospitality|junior|c|y|n|-|-|Made beds and cleaned rooms.
+v046|construction|experienced|c|y|m|32|-|Tiled 32 bathrooms in a new hotel.
+v047|construction|experienced|n|n|n|-|third|The architect received an award for the building.
+v048|volunteer|volunteer|c|y|n|-|-|Walk shelter dogs and clean their kennels.
+v049|volunteer|volunteer|c|y|q|-|-|Convinced local shops to donate unsold bread every evening.
+v050|research|student|c|y|n|-|-|Transcribed letters from the 1840s and tagged place names.
+v051|research|student|n|n|n|-|-|Took a course in statistics.
+v052|freelancer|freelancer|c|y|q|-|-|Rebuilt a dentist's booking page; missed appointments have dropped.
+v053|freelancer|freelancer|v|y|n|-|-|Offering a range of services to clients.
+v054|career_changer|career_changer|n|n|n|-|plan|Seeking to move from retail into bookkeeping.
+v055|career_changer|career_changer|c|y|n|-|-|Ran the till, trained weekend staff and counted the safe.
+v056|marketing|experienced|c|y|m|?|-|Tripled newsletter sign-ups in three months.
+v057|marketing|experienced|n|n|n|-|tmpl|Lorem ipsum dolor sit amet.
+v058|engineer|experienced|c|y|q|-|-|Redrew the gearbox housing, saving the client a new mould.
+v059|legal|experienced|c|y|n|-|-|Reviewed supplier contracts and flagged unfair clauses.
+v060|gardener|experienced|c|y|n|-|-|Planted hedges and laid turf in public parks.

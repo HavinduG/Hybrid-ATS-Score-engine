@@ -1,0 +1,40 @@
+{
+ "frozen_at": "2026-12-29",
+ "before": "any analyser code of phase 9.1B",
+ "sha256": {
+  "dev.txt": "d7347acce1ab02283f42be426f05a039fe5d5c67d21303e5f28f2cb1b4615ebf",
+  "dev_cvs.txt": "4d048de32f2fdbcb1040f5216937348c4d1803bd37d0178f3089fc68afa06411",
+  "pairs.txt": "b7bbcbb41daeeaac21321265056056b1ebd614efbf7d631db07f7ba5a7d6f1cd",
+  "test.txt": "512d38c74c60889d224e92b3e1c9c9292e246bd726b93b24cd075f3a7c21e4e2",
+  "test_cvs.txt": "a04c0c46473aee6235f3f6422e3b60c84f3ffe4df2dd76e9675914a52a3c96cf",
+  "val.txt": "d48c675bdac26b2b61ae0809f346d57f0cb2b700cc9c0797d31604d33c2054cf",
+  "val_cvs.txt": "b02380ec0dcd27cfecaa537d45a5d426fbb5609381c986a4e2d2cae19223d2c1"
+ },
+ "acceptance": {
+  "concrete_activity": {
+   "precision": 0.95,
+   "recall": 0.95
+  },
+  "outcome": {
+   "precision": 0.95,
+   "recall": 0.95
+  },
+  "outcome_qualitative_and_quantified_reported_separately": true,
+  "own_contribution": {
+   "precision": 0.95,
+   "recall": 0.95
+  },
+  "numbers_f1": 0.95,
+  "zero": [
+   "credit from unrelated numbers",
+   "third-party achievement credit",
+   "invented numbers",
+   "hidden-text credit",
+   "duplicate credit"
+  ],
+  "evidence_integrity": 1.0,
+  "repeatability": 1.0,
+  "activation": "A rule may enter experimental scoring only if its precision AND recall on the frozen test statements reach the target, all its zero-criteria hold, and the control pairs pass. Otherwise it stays unresolved (open) in the assessment.",
+  "counting": "An abstention on a positive case counts as missed. An abstention on a negative case is no error. '?' labels are left out of that field."
+ }
+}

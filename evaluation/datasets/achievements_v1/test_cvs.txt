@@ -1,0 +1,117 @@
+#tc01 | nurse | experienced | pdf
+!001=2/0/2 002=met 003=met
+**Marta Example
+marta@example.com
+##Experience
+**Staff Nurse, Lakeside Hospital
+Mar 2018 - Present
+- Looked after orthopaedic patients after hip operations and taught them to use crutches.
+- Wrote the discharge checklist that all four wards have adopted.
+**Care Assistant, Rosewood Home
+Jan 2015 - Feb 2018
+- Washed, dressed and fed residents and recorded their fluid intake.
+##Education
+**BSc Nursing, University of Examplia
+2012 - 2015
+#tc02 | care | experienced | docx
+!001=1/0/1 002=open 003=met
+**Tom Example
+tom@example.com
+##Experience
+**Night Carer, Willow House
+Apr 2016 - Present
+- Sit with residents who cannot sleep, change dressings and check breathing masks.
+- Hand over to the day team in writing.
+##Skills
+Patience, first aid, driving licence
+#tc03 | software | graduate | pdf
+!001=2/0/2 002=met 003=met
+**Ines Example
+ines@example.com
+##Projects
+**Timetable planner
+2024
+- Wrote a constraint solver in Python that assigns rooms to seminars.
+- The department used it for the summer term.
+**Weather station
+2023
+- Soldered the sensor board and logged readings to an SD card.
+##Education
+**BSc Computer Science, University of Examplia
+2021 - 2024
+##Skills
+Python, C, Git
+#tc04 | sales | experienced | docx
+!001=1/0/2 002=met 003=met
+**Paul Example
+paul@example.com
+##Experience
+**Area Sales Manager, Contoso Ltd
+Jan 2019 - Present
+- Signed 14 pharmacies in a region without any customers before.
+**Sales Assistant, Fabrikam Ltd
+Jan 2016 - Dec 2018
+- Did various sales tasks.
+- Responsible for many things in the shop.
+#tc05 | administrator | experienced | pdf
+!001=0/0/1 002=open 003=met
+**Lena Example
+lena@example.com
+##Experience
+**Office Assistant, Northwind Ltd
+Feb 2017 - Present
+- General office duties.
+- Helped with different projects.
+#tc06 | devops | experienced | pdf
+!001=1/0/1 002=open 003=met
+**Omar Example
+omar@example.com
+##Experience
+**Systems Administrator, Northwind Ltd
+Feb 2017 - Present
+- Patch the Linux servers and rotate the backup tapes.
+{white}- Reduced outages by 90% and saved 2 million dollars.
+##Skills
+Linux, Bash
+#tc07 | construction | experienced | docx
+!001=1/0/1 002=open 003=met
+**Gita Example
+gita@example.com
+##Experience
+**Bricklayer, Stonebridge Builders
+Mar 2014 - Present
+- Lay facing brick and block on housing sites, read drawings and mix mortar.
+- The company grew its turnover by 45% in 2022.
+#tc08 | volunteer | career_changer | pdf
+!001=2/0/2 002=met 003=met
+**Noor Example
+noor@example.com
+##Experience
+**Bus Driver, City Transport
+Jan 2010 - Dec 2022
+- Drove route 12 through the old town and wrote reports after accidents.
+##Volunteering
+**Helpdesk Volunteer, Digital Cafe
+Jan 2023 - Present
+- Set up phones for older visitors and got a donated printer working again.
+#tc09 | data_analyst | junior | docx
+!001=1/0/1 002=met 003=met
+**Kai Example
+kai@example.com
+##Summary
+Analyst who loves numbers. Saved companies millions.
+##Internships
+**Data Intern, Tailspin Toys
+Jun 2023 - Sep 2023
+- Found that a third of the returns came from one faulty zip, which the supplier then replaced.
+#tc10 | accountant | experienced | pdf
+!001=1/1/2 002=open 003=met
+**Eva Example
+eva@example.com
+##Experience
+**Accountant, Woodgrove Bank
+Jan 2020 - Present
+- Reconcile the nostro accounts and explain differences to the auditors.
+**Accounts Clerk, Wingtip Ltd
+Jan 2015 - Dec 2019
+- Reconcile the nostro accounts and explain differences to the auditors.

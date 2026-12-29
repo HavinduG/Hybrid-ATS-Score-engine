@@ -1,0 +1,65 @@
+## dev-pair-1
+[job]
+Junior Accountant
+
+You will join a small finance team in Leeds. A degree in accounting is needed, and you must be comfortable with Excel. Whenever a client keeps its books in Xero, you will also need Xero. SAP would give you a head start.
+[reference]
+Bachelor's degree in accounting is required => confirmed
+Excel is required => confirmed
+Xero is required if a client keeps its books in Xero => not_evidenced
+SAP is preferred => insufficient_information
+[cv]
+Mei Example
+Summary
+Junior accountant. I close the month in Excel.
+Experience
+Accounts Assistant, Orchard Foods Ltd, 2021 - present
+- Matched supplier statements with the ledger in Excel
+- Received SAP reports from head office
+Education
+BSc Accounting, Redhill University, 2018 - 2021
+## dev-pair-2
+[job]
+Systems Engineer
+
+What we need
+- Linux and Docker
+- Kubernetes
+Extras
+- Terraform or Ansible
+[reference]
+Linux and Docker are required => confirmed, confirmed
+Kubernetes is required => insufficient_information
+Terraform or Ansible is preferred => related, confirmed
+[cv]
+Tomas Example
+Summary
+Systems engineer in charge of about eighty Linux hosts.
+Experience
+Systems Engineer
+Maple Systems Ltd
+2019 - present
+- Rebuilt our Docker images and halved the build time
+- Kubernetes was looked after by the platform group
+- Wrote the Ansible playbooks for all branch offices
+## dev-pair-3
+[job]
+Office Administrator
+
+Requirements
+- Word, Excel and Outlook
+- QuickBooks, subject to customer requirements
+Would be helpful
+- Photoshop
+[reference]
+Microsoft Word, Excel and Outlook are required => confirmed, confirmed, confirmed
+QuickBooks is required if the customer requires it => not_evidenced
+Photoshop is preferred => not_evidenced
+[cv]
+Omar Example
+Skills
+Word, Excel, Outlook
+Experience
+Office Administrator, Hill Insurance Ltd, 2017 - 2023
+- Typed letters in Word and kept the diary in Outlook
+- Ordered supplies and tracked them in Excel

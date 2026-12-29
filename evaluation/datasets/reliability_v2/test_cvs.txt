@@ -1,0 +1,112 @@
+@@ CV-T201 | administration | text
+Lena Example
+
+Career history
+Office Manager
+=J Office Manager | Finch Travel Ltd | 2019-05 | now
+Finch Travel Ltd | Galle
+05/2019 - today
+- Ran the front office
+Receptionist
+=J Receptionist | Harbour Hotels Ltd | 2015 | 2019
+Harbour Hotels Ltd | Colombo
+2015 - 2019
+
+Training and education
+Higher National Diploma in Business Management, Lakeside College, 2013 - 2015
+=E diploma | Business Management | Lakeside College | completed
+
+Skills
+Excel; Outlook; PowerPoint
+=K Microsoft Excel; Microsoft Outlook; Microsoft PowerPoint
+@@ CV-T202 | data | pdf
+Ravi Example
+Skills
+Python (March 2018 until now), SQL, Tableau
+=K SQL; Tableau
+Snowflake, Apache Airflow
+=K Snowflake; Apache Airflow
+Professional experience
+Wren Foods Ltd
+Senior Data Analyst, Jan 2021 - present
+=J Senior Data Analyst | Wren Foods Ltd | 2021-01 | now
+Data Analyst, Mar 2018 - Dec 2020
+=J Data Analyst | Wren Foods Ltd | 2018-03 | 2020-12
+Education
+MSc in Statistics, Greystone University, thesis still to be handed in
+=E master | Statistics | Greystone University | ongoing
+BSc in Mathematics, Greystone University, 2014 - 2017
+=E bachelor | Mathematics | Greystone University | completed
+@@ CV-T203 | accounting | text
+Amal Example
+
+About me
+Accountant who finished a BSc in Accounting at Redhill University in 2012.
+=E bachelor | Accounting | Redhill University | completed
+
+Work
+Accountant, Orchard Foods Ltd, 2016 to date
+=J Accountant | Orchard Foods Ltd | 2016 | now
+Before that: Accounts Clerk, Mill Paper Ltd, 2012 to 2016
+=J Accounts Clerk | Mill Paper Ltd | 2012 | 2016
+
+Certifications
+ACCA (member since 2017)
+=C ACCA | completed
+CIMA: two papers to go
+=C CIMA | in_progress
+@@ CV-T204 | devops/cloud | docx
+Sofia Example
+Experience
+February 2022 - present
+Cloud Engineer
+=J Cloud Engineer | Maple Systems Ltd | 2022-02 | now
+Maple Systems Ltd
+June 2018 - January 2022
+Systems Administrator
+=J Systems Administrator | Cedar Networks Ltd | 2018-06 | 2022-01
+Cedar Networks Ltd
+Skills
+Linux, Terraform, Ansible
+=K Linux; Terraform; Ansible
+Certifications
+CKA - lapsed in 2024
+=C CKA | expired
+AWS Certified Solutions Architect, 2023
+=C AWS Certified Solutions Architect | completed
+@@ CV-T205 | graduate | text
+Noah Example
+
+Education
+2022 - 2026 BSc Computer Science, Southmere University, final results in July 2026
+=E bachelor | Computer Science | Southmere University | expected
+
+Projects
+Timetable app
+Built in Kotlin for a course.
+
+Work experience
+Shop Assistant, Oak Stores Ltd, summer 2023
+=J Shop Assistant | Oak Stores Ltd | 2023 | 2023
+
+Skills
+Java | Kotlin | Git
+=K Java; Kotlin; Git
+@@ CV-T206 | engineering | text
+Ines Example
+
+Employment
+Design Engineer - Alder Pumps Ltd - March 2017 to now
+=J Design Engineer | Alder Pumps Ltd | 2017-03 | now
+Trainee Engineer - Birch Tools Ltd - 2015 to 2017
+=J Trainee Engineer | Birch Tools Ltd | 2015 | 2017
+
+Education
+Bachelor of Engineering, Mechanical Engineering, Hillcrest University, awarded 2015
+=E bachelor | Mechanical Engineering | Hillcrest University | completed
+MSc Mechanical Engineering, Hillcrest University: abandoned after one semester
+=E master | Mechanical Engineering | Hillcrest University | incomplete
+
+Licences and certificates
+Six Sigma Green Belt (expired December 2022)
+=C Six Sigma Green Belt | expired

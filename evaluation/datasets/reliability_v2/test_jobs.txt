@@ -1,0 +1,199 @@
+@@ JD-T201 | support | text
+IT Support Analyst
+
+Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.
+=> skill | Linux | required
+=> skill | Microsoft Outlook | required
+=> skill | PowerShell | required | cond=Jobs at our London site
+=> skill | Tableau | not_required
+=> skill | Jira | preferred
+@@ JD-T202 | accounting | text
+Management Accountant
+
+Non-negotiable
+=S requirements
+- Financial reporting under IFRS
+=> skill | Financial Reporting | required
+=> skill | IFRS | required
+- Excel, SAP
+=> skill | Microsoft Excel | required
+=> skill | SAP | required
+=G ALL(Microsoft Excel, SAP) | required
+- Budgeting for any department that has no controller of its own
+=> skill | Budgeting | required | cond=for any department that has no controller of its own
+- Power BI once the reporting project begins
+=> skill | Power BI | required | cond=once the reporting project begins
+We would be pleased to see
+=S preferred
+- QuickBooks or Xero
+=> skill | QuickBooks | preferred
+=> skill | Xero | preferred
+=G ANY(QuickBooks, Xero) | preferred
+- Tableau
+=> skill | Tableau | preferred
+@@ JD-T203 | data | docx
+Data Scientist
+What we expect of you
+=S requirements
+- Python or R, and SQL
+=> skill | Python | required
+=> skill | R | required
+=> skill | SQL | required
+=G ALL(ANY(Python, R), SQL) | required
+- A master's degree in statistics
+=> edu | master | required | field=statistics
+- Spark on those projects where the data is large
+=> skill | Apache Spark | required | cond=on those projects where the data is large
+Not a must
+=S preferred
+- Docker
+=> skill | Docker | preferred
+- Snowflake
+=> skill | Snowflake | preferred
+@@ JD-T204 | logistics | text
+Warehouse Manager
+
+You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.
+=> exp | role:logistics | unspecified | min=60
+=> skill | Inventory Management | required
+=> cert | forklift licence | required | cond=If the night team is short of a driver
+=> skill | SAP | preferred
+@@ JD-T205 | web development | pdf
+Web Developer
+Requirements
+=S requirements
+- JavaScript, React and Node.js
+=> skill | JavaScript | required
+=> skill | React | required
+=> skill | Node.js | required
+=G ALL(JavaScript, React, Node.js) | required
+- PostgreSQL or MongoDB
+=> skill | PostgreSQL | required
+=> skill | MongoDB | required
+=G ANY(PostgreSQL, MongoDB) | required
+- PHP, but solely for the maintenance of older sites
+=> skill | PHP | required | cond=solely for the maintenance of older sites
+- Where a client has an app of its own: Kotlin
+=> skill | Kotlin | required | cond=Where a client has an app of its own
+Sweeteners
+=S preferred
+- Figma
+=> skill | Figma | preferred
+@@ JD-T206 | healthcare | text
+Practice Nurse
+
+Must bring
+=S requirements
+* Bachelor's degree in Nursing
+=> edu | bachelor | required | field=Nursing
+* Wound care, triage and phlebotomy
+=> skill | Wound Care | required
+=> skill | Triage | required
+=> skill | Phlebotomy | required
+=G ALL(Wound Care, Triage, Phlebotomy) | required
+* Infection control (nurses in the surgical unit only)
+=> skill | Infection Control | required | cond=nurses in the surgical unit only
+Would round off your profile
+=S preferred
+* French or German
+=> lang | French | preferred
+=> lang | German | preferred
+=G ANY(lang:French, lang:German) | preferred
+@@ JD-T207 | software engineering | text
+Backend Engineer
+
+Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.
+=> skill | Java | required
+=> skill | Spring Boot | required
+=G ALL(Java, Spring Boot) | required
+=> skill | Apache Kafka | unspecified | cond=for teams that handle payments
+=> skill | Kubernetes | preferred
+=> skill | Rust | not_required
+=> exp | role:backend development | unspecified | min=36
+@@ JD-T208 | education | docx
+Secondary School Teacher
+Conditions of employment
+=S requirements
+- Lesson planning and curriculum design
+=> skill | Lesson Planning | required
+=> skill | Curriculum Development | required
+=G ALL(Lesson Planning, Curriculum Development) | required
+- Teachers of the exam classes need SPSS
+=> other | SPSS | required | cond=Teachers of the exam classes
+- Moodle, except at our Kandy campus
+=> skill | Moodle | required | cond=except at our Kandy campus
+Good but not needed
+=S preferred
+- Tamil
+=> lang | Tamil | preferred
+@@ JD-T209 | marketing | text
+Marketing Executive
+
+Requirements
+=S requirements
+1. SEO and copywriting
+=> skill | SEO | required
+=> skill | Copywriting | required
+=G ALL(SEO, Copywriting) | required
+2. Two or more of HubSpot, Salesforce and Google Analytics
+=> skill | HubSpot | required
+=> skill | Salesforce | required
+=> skill | Google Analytics | required
+=G ANY2(HubSpot, Salesforce, Google Analytics) | required
+3. Photoshop in weeks when our designer is away
+=> skill | Adobe Photoshop | required | cond=in weeks when our designer is away
+4. Excel would be a bonus
+=> skill | Microsoft Excel | preferred
+Benefits
+=S benefits
+- Tableau training paid by us
+@@ JD-T210 | mechanical engineering | text
+Design Engineer
+
+What you must be able to show us
+=S requirements
+- SolidWorks or AutoCAD
+=> skill | SolidWorks | required
+=> skill | AutoCAD | required
+=G ANY(SolidWorks, AutoCAD) | required
+- PLC programming, unless a technician is on the team
+=> skill | PLC Programming | required | cond=unless a technician is on the team
+- Lean manufacturing
+=> skill | Lean Manufacturing | required
+- MATLAB, though only a few of our projects use it
+=> skill | MATLAB | required | cond=only a few of our projects use it
+Things we like
+=S preferred
+- Six Sigma
+=> skill | Six Sigma | preferred
+@@ JD-T211 | human resources | text
+Recruiter
+
+We hire around two hundred people a year. Recruitment is your trade, and employee onboarding holds no secrets for you. Depending on which country you look after, you need Workday or another HRIS. German speakers are welcome, though German is not a condition.
+=> skill | Recruitment | required
+=> skill | Employee Onboarding | required
+=> skill | Workday | required | cond=Depending on which country you look after
+=> skill | HRIS | required | cond=Depending on which country you look after
+=G ANY(Workday, HRIS) | required
+=> lang | German | preferred
+@@ JD-T212 | devops/cloud | text
+Site Reliability Engineer
+
+Skills
+=S skills
+Terraform, Ansible
+=> skill | Terraform | unspecified
+=> skill | Ansible | unspecified
+=G ALL(Terraform, Ansible) | unspecified
+AWS / Google Cloud
+=> skill | AWS | unspecified
+=> skill | Google Cloud Platform | unspecified
+=G ANY(AWS, Google Cloud Platform) | unspecified
+Go is a must
+=> skill | Go | required
+Helm if the cluster is ours to run
+=> skill | Helm | unspecified | cond=if the cluster is ours to run
+Icing on the cake
+=S preferred
+Elasticsearch
+=> skill | Elasticsearch | preferred

@@ -1,0 +1,5097 @@
+{
+ "split": "test",
+ "versions": {
+  "parsing": "1.2.0",
+  "compatibility": "1.2.0",
+  "scoring": "2.6.0"
+ },
+ "summary": {
+  "documents": 62,
+  "without_a_problem": 34,
+  "parsing": {
+   "documents": 41,
+   "character_accuracy": {
+    "hits": 28769,
+    "of": 28851,
+    "percent": 99.7,
+    "interval_95": [
+     99.6,
+     99.8
+    ]
+   },
+   "character_error_rate": 0.01366,
+   "word_error_rate": 0.01186,
+   "completeness_mean": 0.998,
+   "order_pairs": {
+    "hits": 10348,
+    "of": 10349,
+    "percent": 100.0,
+    "interval_95": [
+     99.9,
+     100.0
+    ]
+   },
+   "documents_in_order": {
+    "hits": 53,
+    "of": 54,
+    "percent": 98.1,
+    "interval_95": [
+     90.2,
+     99.7
+    ]
+   },
+   "sections_recognised": {
+    "hits": 164,
+    "of": 164,
+    "percent": 100.0,
+    "interval_95": [
+     97.7,
+     100.0
+    ]
+   },
+   "worst": [
+    [
+     "site-covered-by-bar",
+     0.1053
+    ],
+    [
+     "nurse-word-hidden",
+     0.1013
+    ],
+    [
+     "devops-word-white",
+     0.0919
+    ],
+    [
+     "logistics-covered",
+     0.0739
+    ],
+    [
+     "finance-word-header",
+     0.0569
+    ]
+   ]
+  },
+  "demonstrated": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 21,
+   "fp": 0,
+   "fn": 0,
+   "precision_interval": [
+    84.5,
+    100.0
+   ],
+   "recall_interval": [
+    84.5,
+    100.0
+   ]
+  },
+  "all_findings": {
+   "precision": 1.0,
+   "recall": 0.9643,
+   "f1": 0.9818,
+   "tp": 27,
+   "fp": 0,
+   "fn": 1,
+   "precision_interval": [
+    87.5,
+    100.0
+   ],
+   "recall_interval": [
+    82.3,
+    99.4
+   ]
+  },
+  "critical": {
+   "hits": 3,
+   "of": 3,
+   "percent": 100.0,
+   "interval_95": [
+    43.8,
+    100.0
+   ]
+  },
+  "per_problem": {
+   "broken_words": {
+    "found": 1
+   },
+   "columns_mixed": {
+    "found": 3
+   },
+   "content_in_header": {
+    "found": 1
+   },
+   "duplicate_text": {
+    "found": 1
+   },
+   "hidden_text": {
+    "found": 4
+   },
+   "letter_spacing": {
+    "found": 2
+   },
+   "lost_characters": {
+    "found": 3
+   },
+   "missing_spaces": {
+    "found": 2
+   },
+   "no_readable_text": {
+    "found": 3
+   },
+   "overlap": {
+    "missed": 1
+   },
+   "scanned_page": {
+    "found": 1
+   },
+   "text_in_boxes": {
+    "found": 1
+   },
+   "text_in_graphics": {
+    "found": 2
+   },
+   "text_in_notes": {
+    "found": 1
+   },
+   "wrong_encoding": {
+    "found": 2
+   }
+  },
+  "missed_failures": [],
+  "false_failures": [],
+  "missed": [
+   "devops-part-covered: overlap"
+  ],
+  "false_findings": [],
+  "side_effects": [
+   "logistics-lost-soft: special_characters",
+   "software-typed: no_headings",
+   "finance-doubled: detached_dates",
+   "nurse-typed-name: no_headings"
+  ],
+  "clean_documents_with_a_finding": [],
+  "answers": {
+   "hits": 13,
+   "of": 13,
+   "percent": 100.0,
+   "interval_95": [
+    77.2,
+    100.0
+   ]
+  },
+  "answers_wrong": [],
+  "evidence": {
+   "hits": 58,
+   "of": 58,
+   "percent": 100.0,
+   "interval_95": [
+    93.8,
+    100.0
+   ]
+  },
+  "repeatable": {
+   "hits": 62,
+   "of": 62,
+   "percent": 100.0,
+   "interval_95": [
+    94.2,
+    100.0
+   ]
+  },
+  "one_issue_per_cause": {
+   "hits": 62,
+   "of": 62,
+   "percent": 100.0,
+   "interval_95": [
+    94.2,
+    100.0
+   ]
+  },
+  "scores": {
+   "with_a_score": 57,
+   "by_hand_with_a_score": 59,
+   "compared": 57,
+   "mean_absolute_difference": 0.224,
+   "largest_difference": 3.333,
+   "too_high": 0,
+   "too_low": 9,
+   "of_100": 40,
+   "of_100_by_hand": 41,
+   "of_100_incomplete": 14,
+   "of_100_with_a_missed_failure": [],
+   "coverage_mean": 0.9221,
+   "bounds_width_mean": 7.92,
+   "clean_below_100": [],
+   "differences": [
+    [
+     "logistics-word-note",
+     -3.33
+    ],
+    [
+     "software-typed",
+     -0.5
+    ],
+    [
+     "software-shifted",
+     -0.64
+    ],
+    [
+     "finance-doubled",
+     -0.38
+    ],
+    [
+     "office-glued-bullets",
+     -0.08
+    ],
+    [
+     "seller-word-art",
+     -3.33
+    ],
+    [
+     "nurse-typed-name",
+     -0.5
+    ],
+    [
+     "site-mirrored",
+     -0.64
+    ],
+    [
+     "site-word-smart-art",
+     -3.33
+    ]
+   ]
+  }
+ },
+ "documents": [
+  {
+   "doc_id": "graduate-plain",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9714,
+    "bounds": [
+     97.143,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 385,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 59,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 55,
+   "order_right": 55,
+   "segments_found": 11,
+   "segments": 12
+  },
+  {
+   "doc_id": "graduate-side-right",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "column on the right, stored first"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.9714,
+    "bounds": null,
+    "broken": [],
+    "open": [
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 336,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 47,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 78,
+   "order_right": 78,
+   "segments_found": 13,
+   "segments": 13
+  },
+  {
+   "doc_id": "graduate-tracked",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "letter spacing setting"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9714,
+    "bounds": [
+     97.143,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 385,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 59,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 55,
+   "order_right": 55,
+   "segments_found": 11,
+   "segments": 12
+  },
+  {
+   "doc_id": "graduate-strengths-picture",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.7881,
+    "bounds": [
+     78.81,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages",
+     "broken_words",
+     "detached_dates"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 385,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 59,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 55,
+   "order_right": 55,
+   "segments_found": 11,
+   "segments": 12
+  },
+  {
+   "doc_id": "graduate-glued",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "missing_spaces": "fail"
+   },
+   "correct": [
+    "missing_spaces"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "missing_spaces"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 3,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.9714,
+    "bounds": null,
+    "broken": [
+     "missing_spaces"
+    ],
+    "open": [
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "missing_spaces"
+    ],
+    "open": []
+   },
+   "characters": 373,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 47,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 55,
+   "order_right": 55,
+   "segments_found": 11,
+   "segments": 12
+  },
+  {
+   "doc_id": "graduate-word-plain",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.71,
+    "bounds": [
+     71.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge",
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 385,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 59,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 55,
+   "order_right": 55,
+   "segments_found": 11,
+   "segments": 12
+  },
+  {
+   "doc_id": "logistics-boxes",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "cards side by side"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 920,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 139,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 27
+  },
+  {
+   "doc_id": "logistics-narrow",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "columns_mixed": "fail"
+   },
+   "correct": [
+    "columns_mixed"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "columns_mixed"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "experience"
+   ],
+   "sections": 3,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "characters": 797,
+   "character_errors": 448,
+   "character_misses": 179,
+   "words": 121,
+   "word_errors": 83,
+   "completeness": 0.7851,
+   "order_pairs": 78,
+   "order_right": 78,
+   "segments_found": 13,
+   "segments": 25
+  },
+  {
+   "doc_id": "logistics-dates-right",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "dates at the right margin"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 920,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 139,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 27
+  },
+  {
+   "doc_id": "logistics-covered",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 920,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 139,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 27
+  },
+  {
+   "doc_id": "logistics-lost-soft",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "lost_characters": "fail",
+    "special_characters": "warning"
+   },
+   "correct": [
+    "lost_characters"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [
+    "special_characters"
+   ],
+   "concrete_correct": [
+    "lost_characters"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 2,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "characters": 1016,
+   "character_errors": 20,
+   "character_misses": 20,
+   "words": 153,
+   "word_errors": 9,
+   "completeness": 0.9412,
+   "order_pairs": 325,
+   "order_right": 325,
+   "segments_found": 26,
+   "segments": 28
+  },
+  {
+   "doc_id": "logistics-word-note",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_notes": "fail"
+   },
+   "correct": [
+    "text_in_notes"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "text_in_notes"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 86.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     65.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_notes"
+    ],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 90.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     90.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_notes"
+    ],
+    "open": []
+   },
+   "characters": 920,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 139,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 27
+  },
+  {
+   "doc_id": "logistics-two-pages",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 920,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 139,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 27
+  },
+  {
+   "doc_id": "changer-uneven",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "uneven columns"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 707,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 19
+  },
+  {
+   "doc_id": "changer-pieces",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "broken_words": "fail"
+   },
+   "correct": [
+    "broken_words"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "broken_words"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 5,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "broken_words"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "broken_words"
+    ],
+    "open": []
+   },
+   "characters": 727,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 125,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 19
+  },
+  {
+   "doc_id": "changer-monogram",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "large letters behind the text"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 707,
+   "character_errors": 28,
+   "character_misses": 16,
+   "words": 105,
+   "word_errors": 4,
+   "completeness": 1.0,
+   "order_pairs": 136,
+   "order_right": 136,
+   "segments_found": 17,
+   "segments": 19
+  },
+  {
+   "doc_id": "changer-portrait",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "photo"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 707,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 19
+  },
+  {
+   "doc_id": "changer-scan-second",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "scanned_page": "fail"
+   },
+   "correct": [
+    "scanned_page"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "scanned_page"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "education",
+    "skills"
+   ],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 85.0,
+    "status": "incomplete",
+    "coverage": 1.0,
+    "bounds": null,
+    "broken": [
+     "scanned_pages"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 85.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     85.0,
+     85.0
+    ],
+    "broken": [
+     "scanned_pages"
+    ],
+    "open": []
+   },
+   "characters": 707,
+   "character_errors": 97,
+   "character_misses": 97,
+   "words": 105,
+   "word_errors": 14,
+   "completeness": 0.8667,
+   "order_pairs": 78,
+   "order_right": 78,
+   "segments_found": 13,
+   "segments": 19
+  },
+  {
+   "doc_id": "changer-word-table",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.8333,
+    "bounds": [
+     83.333,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 707,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 19
+  },
+  {
+   "doc_id": "software-browser",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "letter spacing by style sheet"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 767,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "software-browser-columns",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "two columns"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 767,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "software-typed",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "letter_spacing": "fail",
+    "no_headings": "warning"
+   },
+   "correct": [
+    "letter_spacing"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [
+    "no_headings"
+   ],
+   "concrete_correct": [
+    "letter_spacing"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 5,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.639,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     82.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": [
+     "section_headings"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": []
+   },
+   "characters": 795,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 143,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "software-shifted",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "wrong_encoding": "fail"
+   },
+   "correct": [
+    "wrong_encoding"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "wrong_encoding"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.501,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     78.81,
+     97.143
+    ],
+    "broken": [
+     "wrong_encoding"
+    ],
+    "open": [
+     "section_headings",
+     "date_format"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "wrong_encoding"
+    ],
+    "open": []
+   },
+   "characters": 767,
+   "character_errors": 604,
+   "character_misses": 581,
+   "words": 115,
+   "word_errors": 105,
+   "completeness": 0.087,
+   "order_pairs": 0,
+   "order_right": 0,
+   "segments_found": 1,
+   "segments": 21
+  },
+  {
+   "doc_id": "software-chart",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "chart"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 767,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "software-word-box",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_boxes": "warning"
+   },
+   "correct": [
+    "text_in_boxes"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 767,
+   "character_errors": 43,
+   "character_misses": 43,
+   "words": 115,
+   "word_errors": 6,
+   "completeness": 0.9478,
+   "order_pairs": 136,
+   "order_right": 136,
+   "segments_found": 17,
+   "segments": 21
+  },
+  {
+   "doc_id": "devops-coloured",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "white text on a dark column"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 740,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 103,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 22
+  },
+  {
+   "doc_id": "devops-grid",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "skills in a grid"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 740,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 103,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 22
+  },
+  {
+   "doc_id": "devops-narrow-dense",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "columns_mixed": "fail"
+   },
+   "correct": [
+    "columns_mixed"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "columns_mixed"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "experience"
+   ],
+   "sections": 3,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "characters": 624,
+   "character_errors": 449,
+   "character_misses": 123,
+   "words": 87,
+   "word_errors": 80,
+   "completeness": 0.8046,
+   "order_pairs": 28,
+   "order_right": 28,
+   "segments_found": 8,
+   "segments": 20
+  },
+  {
+   "doc_id": "devops-part-covered",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "overlap"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     91.667,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text"
+    ]
+   },
+   "characters": 740,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 103,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 22
+  },
+  {
+   "doc_id": "devops-scan",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [
+    "no_readable_text"
+   ],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {},
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 2,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3286,
+    "bounds": null,
+    "broken": [
+     "scanned_pages"
+    ],
+    "open": [
+     "column_order",
+     "overlapping_text",
+     "page_edge",
+     "table_text",
+     "broken_words",
+     "duplicate_text",
+     "letter_spacing",
+     "missing_spaces",
+     "unmapped_text",
+     "wrong_encoding",
+     "section_headings",
+     "contact_details",
+     "date_format",
+     "detached_dates"
+    ]
+   },
+   "by_hand": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 1.0,
+    "bounds": null,
+    "broken": [
+     "text_as_outlines"
+    ],
+    "open": []
+   },
+   "characters": 740,
+   "character_errors": 740,
+   "character_misses": 740,
+   "words": 103,
+   "word_errors": 103,
+   "completeness": 0.0,
+   "order_pairs": 0,
+   "order_right": 0,
+   "segments_found": 0,
+   "segments": 22
+  },
+  {
+   "doc_id": "devops-word-white",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 740,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 103,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 171,
+   "order_right": 171,
+   "segments_found": 19,
+   "segments": 22
+  },
+  {
+   "doc_id": "finance-ruled",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "ruled table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 809,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "finance-justified",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "justified text"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 809,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "finance-doubled",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "duplicate_text": "fail",
+    "detached_dates": "fail"
+   },
+   "correct": [
+    "duplicate_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [
+    "detached_dates"
+   ],
+   "concrete_correct": [
+    "duplicate_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 7,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.765,
+    "status": "incomplete",
+    "coverage": 0.8833,
+    "bounds": [
+     85.476,
+     97.143
+    ],
+    "broken": [
+     "duplicate_text"
+    ],
+    "open": [
+     "overlapping_text",
+     "detached_dates"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "duplicate_text"
+    ],
+    "open": []
+   },
+   "characters": 809,
+   "character_errors": 816,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 120,
+   "completeness": 1.0,
+   "order_pairs": 3,
+   "order_right": 3,
+   "segments_found": 3,
+   "segments": 21
+  },
+  {
+   "doc_id": "finance-lost-blank",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "lost_characters": "fail"
+   },
+   "correct": [
+    "lost_characters"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "lost_characters"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "characters": 905,
+   "character_errors": 18,
+   "character_misses": 18,
+   "words": 129,
+   "word_errors": 13,
+   "completeness": 0.938,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 22
+  },
+  {
+   "doc_id": "finance-reference-picture",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 809,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 115,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "finance-word-header",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "content_in_header": "warning"
+   },
+   "correct": [
+    "content_in_header"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 2,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 809,
+   "character_errors": 46,
+   "character_misses": 23,
+   "words": 115,
+   "word_errors": 4,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 209,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "office-side-right-later",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "column on the right"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 737,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 100,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "office-stretched",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "a little character spacing in every line"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 737,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 100,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "office-grades",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "single letters"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 794,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 114,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 253,
+   "order_right": 253,
+   "segments_found": 23,
+   "segments": 23
+  },
+  {
+   "doc_id": "office-glued-bullets",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "missing_spaces": "fail"
+   },
+   "correct": [
+    "missing_spaces"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "missing_spaces"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 5,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.059,
+    "status": "incomplete",
+    "coverage": 0.9714,
+    "bounds": [
+     94.286,
+     97.143
+    ],
+    "broken": [
+     "missing_spaces"
+    ],
+    "open": [
+     "broken_words"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "missing_spaces"
+    ],
+    "open": []
+   },
+   "characters": 702,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 65,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "office-scan-two",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [
+    "no_readable_text"
+   ],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {},
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 3,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3286,
+    "bounds": null,
+    "broken": [
+     "scanned_pages"
+    ],
+    "open": [
+     "column_order",
+     "overlapping_text",
+     "page_edge",
+     "table_text",
+     "broken_words",
+     "duplicate_text",
+     "letter_spacing",
+     "missing_spaces",
+     "unmapped_text",
+     "wrong_encoding",
+     "section_headings",
+     "contact_details",
+     "date_format",
+     "detached_dates"
+    ]
+   },
+   "by_hand": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 1.0,
+    "bounds": null,
+    "broken": [
+     "text_as_outlines"
+    ],
+    "open": []
+   },
+   "characters": 737,
+   "character_errors": 737,
+   "character_misses": 737,
+   "words": 100,
+   "word_errors": 100,
+   "completeness": 0.0,
+   "order_pairs": 0,
+   "order_right": 0,
+   "segments_found": 0,
+   "segments": 22
+  },
+  {
+   "doc_id": "office-word-reference",
+   "format": "docx",
+   "status": "incomplete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.65,
+    "bounds": [
+     65.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages",
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     90.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 737,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 100,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "seller-rows-wide",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "columns stored line by line, clear space"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 721,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "seller-narrow-right",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "columns_mixed": "fail"
+   },
+   "correct": [
+    "columns_mixed"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "columns_mixed"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "experience"
+   ],
+   "sections": 3,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "characters": 611,
+   "character_errors": 366,
+   "character_misses": 141,
+   "words": 90,
+   "word_errors": 68,
+   "completeness": 0.8111,
+   "order_pairs": 66,
+   "order_right": 66,
+   "segments_found": 12,
+   "segments": 20
+  },
+  {
+   "doc_id": "seller-marker",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "marker",
+    "underline"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 721,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "seller-ligatures",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "ligatures with a correct table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 817,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 119,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 253,
+   "order_right": 253,
+   "segments_found": 23,
+   "segments": 23
+  },
+  {
+   "doc_id": "seller-outlines",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "no_readable_text": "fail"
+   },
+   "correct": [
+    "no_readable_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "no_readable_text"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [
+    "no_readable_text"
+   ],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {},
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 2,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 0.3286,
+    "bounds": null,
+    "broken": [
+     "text_as_outlines"
+    ],
+    "open": [
+     "column_order",
+     "overlapping_text",
+     "page_edge",
+     "table_text",
+     "broken_words",
+     "duplicate_text",
+     "letter_spacing",
+     "missing_spaces",
+     "unmapped_text",
+     "wrong_encoding",
+     "section_headings",
+     "contact_details",
+     "date_format",
+     "detached_dates"
+    ]
+   },
+   "by_hand": {
+    "score": null,
+    "status": "insufficient_information",
+    "coverage": 1.0,
+    "bounds": null,
+    "broken": [
+     "text_as_outlines"
+    ],
+    "open": []
+   },
+   "characters": 721,
+   "character_errors": 721,
+   "character_misses": 721,
+   "words": 105,
+   "word_errors": 105,
+   "completeness": 0.0,
+   "order_pairs": 0,
+   "order_right": 0,
+   "segments_found": 0,
+   "segments": 22
+  },
+  {
+   "doc_id": "seller-word-art",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_graphics": "fail"
+   },
+   "correct": [
+    "text_in_graphics"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "text_in_graphics"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 86.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     65.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_graphics"
+    ],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 90.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     90.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_graphics"
+    ],
+    "open": []
+   },
+   "characters": 721,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 105,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 231,
+   "order_right": 231,
+   "segments_found": 22,
+   "segments": 22
+  },
+  {
+   "doc_id": "nurse-licence-picture",
+   "format": "pdf",
+   "status": "incomplete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 671,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 101,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 153,
+   "order_right": 153,
+   "segments_found": 18,
+   "segments": 21
+  },
+  {
+   "doc_id": "nurse-browser-table",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "layout table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 671,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 101,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 153,
+   "order_right": 153,
+   "segments_found": 18,
+   "segments": 21
+  },
+  {
+   "doc_id": "nurse-tracked-all",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "letter spacing setting"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 671,
+   "character_errors": 5,
+   "character_misses": 0,
+   "words": 101,
+   "word_errors": 8,
+   "completeness": 0.9703,
+   "order_pairs": 120,
+   "order_right": 120,
+   "segments_found": 16,
+   "segments": 21
+  },
+  {
+   "doc_id": "nurse-typed-name",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "letter_spacing": "fail",
+    "no_headings": "warning"
+   },
+   "correct": [
+    "letter_spacing"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [
+    "no_headings"
+   ],
+   "concrete_correct": [
+    "letter_spacing"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 6,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.639,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     82.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": [
+     "section_headings"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": []
+   },
+   "characters": 713,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 143,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 190,
+   "order_right": 190,
+   "segments_found": 20,
+   "segments": 21
+  },
+  {
+   "doc_id": "nurse-word-hidden",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 671,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 101,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 153,
+   "order_right": 153,
+   "segments_found": 18,
+   "segments": 21
+  },
+  {
+   "doc_id": "nurse-word-columns",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "two columns"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 671,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 101,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 153,
+   "order_right": 153,
+   "segments_found": 18,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-periods",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "unruled table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 94,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-mirrored",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "wrong_encoding": "fail"
+   },
+   "correct": [
+    "wrong_encoding"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "wrong_encoding"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "education",
+    "experience",
+    "skills",
+    "summary"
+   ],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.501,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     78.81,
+     97.143
+    ],
+    "broken": [
+     "wrong_encoding"
+    ],
+    "open": [
+     "section_headings",
+     "date_format"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "wrong_encoding"
+    ],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 506,
+   "character_misses": 484,
+   "words": 94,
+   "word_errors": 84,
+   "completeness": 0.1064,
+   "order_pairs": 0,
+   "order_right": 0,
+   "segments_found": 1,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-lost-null",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "lost_characters": "fail"
+   },
+   "correct": [
+    "lost_characters"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "lost_characters"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "characters": 742,
+   "character_errors": 18,
+   "character_misses": 18,
+   "words": 108,
+   "word_errors": 8,
+   "completeness": 0.9259,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 22
+  },
+  {
+   "doc_id": "site-covered-by-bar",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 94,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-logos",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "logos"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 94,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-word-smart-art",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_graphics": "fail"
+   },
+   "correct": [
+    "text_in_graphics"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "text_in_graphics"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 86.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     65.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_graphics"
+    ],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 90.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     90.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_graphics"
+    ],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 94,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  },
+  {
+   "doc_id": "site-word-photo",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "photo"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 4,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 646,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 94,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 210,
+   "order_right": 210,
+   "segments_found": 21,
+   "segments": 21
+  }
+ ],
+ "python": "3.13.1",
+ "exposed": false
+}

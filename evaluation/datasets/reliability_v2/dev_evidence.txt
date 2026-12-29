@@ -1,0 +1,143 @@
+# family | place | requirement | expected status | statement      (labels: docs/HUMAN_ANNOTATION_RUBRIC.md)
+own | bullet | Experience with Docker | confirmed | Packaged twelve services as Docker images and shipped them to staging
+own | bullet | Experience with Excel | confirmed | The monthly forecast was something I put together in Excel
+own | summary | Experience with Python | confirmed | For the last six years I have earned my living writing Python
+own | bullet | Experience with SAP | confirmed | Day-to-day posting of supplier invoices in SAP
+own | bullet | Experience with AutoCAD | confirmed | Responsible for the site drawings, which I drafted in AutoCAD
+own | summary | Experience with Salesforce | confirmed | Salesforce is where I spend most of my working day
+own | bullet | Experience with Jenkins | confirmed | Took over a broken Jenkins setup and got it running again
+own | bullet | Experience with Power BI | confirmed | Sales managers now rely on the Power BI dashboards I built
+own | bullet | Experience with QuickBooks | confirmed | Kept the books of nine small shops in QuickBooks
+own | bullet | Experience with SQL | confirmed | Wrote SQL to find double payments
+team | bullet | Experience with Kubernetes | confirmed | Together with two colleagues I moved our services to Kubernetes
+team | bullet | Experience with React | confirmed | We rebuilt the shop in React; I wrote the checkout pages
+team | bullet | Experience with Terraform | confirmed | As part of a team of four, wrote the Terraform modules for all test environments
+third_party | bullet | Experience with Java | insufficient_information | The Java side was handled by a contractor
+third_party | bullet | Experience with Tableau | insufficient_information | Our analyst built the Tableau dashboards that I presented to the board
+third_party | summary | Experience with Oracle Database | insufficient_information | My last employer is well known for its Oracle Database consulting
+third_party | bullet | Experience with Kubernetes | insufficient_information | Kubernetes was looked after by the platform group
+third_party | bullet | Experience with AutoCAD | insufficient_information | Worked for a firm whose engineers draw everything in AutoCAD
+third_party | bullet | Experience with Salesforce | insufficient_information | Hired two people with Salesforce experience
+third_party | bullet | Experience with SAP | insufficient_information | Answered phone calls from customers who had trouble with SAP
+third_party | bullet | Experience with Python | insufficient_information | Recruited Python developers for three banks
+passive | bullet | Experience with Power BI | insufficient_information | Every Monday a Power BI report landed in my inbox
+passive | bullet | Experience with Tableau | insufficient_information | Read the Tableau charts that finance sent round
+passive | bullet | Experience with Docker | insufficient_information | Sat in on several Docker talks at the local user group
+passive | bullet | Experience with Jira | insufficient_information | Was kept informed through Jira notifications
+passive | bullet | Experience with SAP | insufficient_information | The warehouse used SAP while I was there
+passive | summary | Experience with Kubernetes | insufficient_information | I have been around Kubernetes for years without being the one who touches it
+assisted | bullet | Experience with Terraform | partial | Lent a hand to the senior engineer with Terraform changes
+assisted | bullet | Experience with SAP | partial | Helped out in the SAP migration by checking lists
+assisted | bullet | Experience with AutoCAD | partial | Assisted the draughtsman with AutoCAD drawings
+assisted | bullet | Experience with Xero | partial | Supported the bookkeeper when she closed the month in Xero
+learning | summary | Experience with Python | partial | I am teaching myself Python in the evenings
+learning | summary | Experience with React | partial | Making my first steps in React
+learning | bullet | Experience with Java | partial | Took an evening class in Java
+learning | summary | Experience with Power BI | partial | Slowly finding my way around Power BI
+learning | education | Experience with SQL | partial | Coursework included SQL and statistics
+learning | summary | Experience with AWS | partial | Halfway through an online course on AWS
+plan | summary | Experience with Docker | not_evidenced | Docker is next on my list
+plan | summary | Experience with Tableau | not_evidenced | I hope to pick up Tableau next year
+plan | summary | Experience with Go | not_evidenced | I would welcome the chance to work with Go
+plan | summary | Experience with Salesforce | not_evidenced | Open to learning Salesforce
+denial | summary | Experience with Java | not_evidenced | Java is one language I have managed to stay away from
+denial | summary | Experience with SAP | not_evidenced | I have yet to work with SAP
+denial | bullet | Experience with Kubernetes | not_evidenced | My duties did not include Kubernetes
+denial | summary | Experience with Excel | not_evidenced | Excel has never been part of my job
+denial | summary | Experience with Terraform | not_evidenced | I can't claim any Terraform experience
+denial | summary | Experience with AutoCAD | not_evidenced | AutoCAD would be new to me
+denial | summary | Experience with React | not_evidenced | So far I have done without React
+denial | summary | Experience with Power BI | not_evidenced | I lack Power BI experience
+denial | bullet | Experience with Docker | not_evidenced | Deployed everything by hand, without Docker
+denial | summary | Experience with Python | not_evidenced | No Python yet, sorry
+denial | summary | Experience with Xero | not_evidenced | Xero, on the other hand, I have never opened
+denial | summary | Experience with Tableau | not_evidenced | I know Power BI but not Tableau
+double_negative | summary | Experience with SQL | confirmed | There was hardly a day on which I did not write SQL
+double_negative | summary | Experience with Excel | confirmed | I have never had a job in which I did not use Excel
+double_negative | bullet | Experience with Jenkins | confirmed | No release went out without my Jenkins pipeline
+double_negative | bullet | Experience with SAP | confirmed | Not a single invoice was posted in SAP without my doing it
+past | bullet | Experience with Java | confirmed | Programmed in Java until 2019 and moved to management afterwards
+past | summary | Experience with AutoCAD | confirmed | I drew in AutoCAD for five years, though not recently
+mixed | summary | Experience with Python | confirmed | I write Python every day but have never touched Java
+mixed | summary | Experience with Java | not_evidenced | I write Python every day but have never touched Java
+mixed | summary | Experience with Docker | confirmed | Comfortable deploying with Docker; Kubernetes I only know from talks
+mixed | summary | Experience with Kubernetes | insufficient_information | Comfortable deploying with Docker; Kubernetes I only know from talks
+mixed | bullet | Experience with Xero | confirmed | Did the bookkeeping in Xero while a colleague looked after SAP
+mixed | bullet | Experience with SAP | insufficient_information | Did the bookkeeping in Xero while a colleague looked after SAP
+scoped | summary | Experience with Python | confirmed | I use Python for my own analyses, never for production systems
+scoped | summary | Production experience with Python | not_evidenced | I use Python for my own analyses, never for production systems
+nonnative | summary | Experience with Java | confirmed | I am working with Java since 2017 in bank company
+nonnative | bullet | Experience with SQL | confirmed | I make the SQL query for the monthly report of the manager
+nonnative | summary | Experience with Docker | not_evidenced | I am not having experience on Docker
+nonnative | bullet | Experience with Tableau | insufficient_information | The report in Tableau is coming from other department to me
+claim | skills | Knowledge of Python | confirmed | Python, SQL, Git
+claim | skills | Experience with Python | partial | Python, SQL, Git
+claim | summary | Knowledge of Excel | confirmed | Solid Excel skills
+claim | summary | Knowledge of SAP | confirmed | I know my way around SAP
+certificate | certifications | AWS certification | not_evidenced | AWS Certified Developer, exam booked for May 2027
+certificate | certifications | ACCA certification | partial | ACCA, nine of thirteen papers passed
+certificate | certifications | ITIL certification | confirmed | ITIL 4 Foundation, awarded in 2023
+certificate | certifications | PMP certification | partial | PMP, ran out in 2022
+degree | education | Bachelor's degree | partial | Reading for a BSc in Economics, second year
+degree | education | Bachelor's degree | confirmed | BSc in Economics, Redhill University, 2016
+degree | education | Bachelor's degree | partial | Two years of a BA in History, not finished
+# second batch, written after the first version of the rules; its first result is in the report
+own | bullet | Experience with Git | confirmed | Introduced Git to a department that had shared files by e-mail
+own | bullet | Experience with Excel | confirmed | Payroll for 300 people went through an Excel workbook that I designed and looked after
+own | bullet | Experience with Python | confirmed | Replaced a manual checklist with a small Python tool
+own | summary | Experience with Photoshop | confirmed | Photoshop has been my daily companion since art school
+own | bullet | Experience with Linux | confirmed | Patching, hardening and backing up Linux hosts
+own | bullet | Experience with SAP | confirmed | Goods receipts, stock counts and returns, all handled by me in SAP
+own | bullet | Experience with Docker | confirmed | Cut build times by half by restructuring our Docker images
+own | bullet | Experience with SQL | confirmed | Answered ad hoc questions from sales by querying the warehouse with SQL
+own | summary | Experience with React | confirmed | Most of what I ship these days is React
+own | bullet | Experience with Jira | confirmed | Planned sprints and triaged bugs in Jira
+own | bullet | Experience with Power BI | confirmed | Weekly stock report in Power BI: design, refresh and distribution
+own | bullet | Experience with AutoCAD | confirmed | Produced as-built drawings (AutoCAD) for eleven bridges
+own | bullet | Experience with Java | confirmed | Fixed a memory leak nobody else could find in our Java backend
+own | bullet | Experience with Terraform | confirmed | Whole network is described in Terraform, written and reviewed by me
+team | bullet | Experience with Angular | confirmed | Our squad of five, me included, delivered the claims portal in Angular
+team | bullet | Experience with Ansible | confirmed | Shared responsibility for Ansible playbooks with one colleague
+third_party | bullet | Experience with Docker | insufficient_information | Our hosting partner takes care of everything around Docker
+third_party | bullet | Experience with Excel | insufficient_information | Passed the numbers on to a colleague, who put them into Excel
+third_party | bullet | Experience with React | insufficient_information | Wrote job adverts for React developers
+third_party | bullet | Experience with SQL | insufficient_information | Requested SQL extracts from the IT department
+third_party | bullet | Experience with SAP | insufficient_information | Trained by a consultancy that also sells SAP licences
+third_party | bullet | Experience with Java | insufficient_information | Sold a product written in Java
+third_party | summary | Experience with AWS | insufficient_information | My brother works for AWS
+third_party | bullet | Experience with Photoshop | insufficient_information | Briefed the designers, who then did the Photoshop work
+third_party | bullet | Experience with Terraform | insufficient_information | Approved budgets for the Terraform project of the infrastructure team
+passive | bullet | Experience with Power BI | insufficient_information | Based my decisions on Power BI dashboards from controlling
+passive | bullet | Experience with Jira | insufficient_information | Tickets reached me by e-mail from Jira
+passive | bullet | Experience with Kubernetes | insufficient_information | Took part in a company-wide presentation about Kubernetes
+assisted | bullet | Experience with Photoshop | partial | Under the eye of the art director, helped retouch pictures in Photoshop
+assisted | bullet | Experience with Linux | partial | Assisted with routine Linux updates during my internship
+assisted | bullet | Experience with Docker | partial | Second pair of hands for the engineer who introduced Docker
+learning | summary | Experience with Terraform | partial | Terraform: working my way through the official tutorial
+learning | summary | Experience with Java | partial | I started learning Java three months ago
+learning | bullet | Experience with SAP | partial | Completed the SAP basics course offered by my employer
+learning | summary | Experience with Linux | partial | Still a newcomer to Linux
+plan | summary | Experience with Kubernetes | not_evidenced | My aim for 2027 is to get certified in Kubernetes
+plan | summary | Experience with SQL | not_evidenced | Would be happy to be trained in SQL
+plan | summary | Experience with React | not_evidenced | If given the opportunity, I would switch to React
+denial | summary | Experience with AWS | not_evidenced | AWS remains a blank spot on my CV
+denial | summary | Experience with Photoshop | not_evidenced | Never had the need to open Photoshop
+denial | summary | Experience with Git | not_evidenced | We did not have version control, so no Git either
+denial | bullet | Experience with SAP | not_evidenced | Left before the company introduced SAP
+denial | summary | Experience with SQL | not_evidenced | My knowledge ends where SQL begins
+denial | summary | Experience with Java | not_evidenced | I am a Python developer, not a Java developer
+denial | summary | Experience with Jira | not_evidenced | I haven't had a chance to use Jira
+denial | summary | Experience with Terraform | not_evidenced | Nothing in my career has involved Terraform
+double_negative | summary | Experience with Git | confirmed | I can't remember a project without Git
+double_negative | bullet | Experience with Linux | confirmed | There is not one Linux server in the company that I have not set up
+past | summary | Experience with Photoshop | confirmed | In my twenties I retouched photos in Photoshop for a living
+past | bullet | Experience with Jenkins | confirmed | Ran Jenkins before the team switched to GitHub Actions
+mixed | summary | Experience with AWS | confirmed | AWS is my home ground, whereas Azure is new to me
+mixed | summary | Experience with Microsoft Azure | not_evidenced | AWS is my home ground, whereas Azure is new to me
+mixed | bullet | Experience with Photoshop | insufficient_information | Wrote the copy while the agency did the layout in Photoshop
+mixed | summary | Experience with Excel | confirmed | Excel daily, Power BI never
+mixed | summary | Experience with Power BI | not_evidenced | Excel daily, Power BI never
+scoped | summary | Experience with Linux | confirmed | I run Linux on my own machines but have not administered it at work
+nonnative | summary | Experience with Excel | confirmed | Every day I am doing the lists in Excel for my boss
+nonnative | summary | Experience with Python | partial | Python I am learning since two months
+nonnative | bullet | Experience with AutoCAD | confirmed | Was drawing the electric plans with AutoCAD for 4 year

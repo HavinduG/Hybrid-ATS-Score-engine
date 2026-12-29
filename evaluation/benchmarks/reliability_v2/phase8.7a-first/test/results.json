@@ -1,0 +1,2401 @@
+{
+  "split": "test",
+  "labels": "synthetic, written by the author of the rules, not independently reviewed",
+  "modes": {
+    "A": {
+      "extraction": "1.2.0",
+      "matching": "1.4.0",
+      "scoring": "2.6.0"
+    },
+    "B": {
+      "extraction": "1.3.0",
+      "matching": "1.4.0",
+      "scoring": "2.6.0"
+    },
+    "C": {
+      "extraction": "1.3.0",
+      "matching": "1.5.0",
+      "scoring": "2.7.0"
+    },
+    "D": {
+      "extraction": "1.3.0",
+      "matching": "1.5.0",
+      "scoring": "2.7.0"
+    }
+  },
+  "data_sha256": {
+    "test_cvs.txt": "b1e36a3c7642876cf0048ce98b3d913ad00df02f5674ac420d2b7b624fc0b2d4",
+    "test_evidence.txt": "0944a0e9ec737c669381436de0f6629a95de2a45ec237631e5ae2f83b2b4357e",
+    "test_jobs.txt": "1bdcc8f3ccaac1e9a87850fdbb493269957f2360474a215991dbb3b876df62ce",
+    "test_pairs.txt": "18346ddc0eac082e019257b0053d935cb6147e5946e9e849fd1120c096c34050"
+  },
+  "extraction": {
+    "1.2.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 51,
+          "false_positives": 2,
+          "false_negatives": 25,
+          "precision": {
+            "correct": 51,
+            "n": 53,
+            "rate": 0.9623,
+            "wilson_95": [
+              0.8725,
+              0.9896
+            ]
+          },
+          "recall": {
+            "correct": 51,
+            "n": 76,
+            "rate": 0.6711,
+            "wilson_95": [
+              0.5594,
+              0.7662
+            ]
+          },
+          "f1": 0.7907,
+          "f1_interval_95": [
+            0.6364,
+            0.897
+          ]
+        },
+        "groups": {
+          "true_positives": 6,
+          "false_positives": 6,
+          "false_negatives": 9,
+          "precision": {
+            "correct": 6,
+            "n": 12,
+            "rate": 0.5,
+            "wilson_95": [
+              0.2538,
+              0.7462
+            ]
+          },
+          "recall": {
+            "correct": 6,
+            "n": 15,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1982,
+              0.6425
+            ]
+          },
+          "f1": 0.4444,
+          "f1_interval_95": [
+            0.0,
+            0.75
+          ]
+        },
+        "sections": {
+          "true_positives": 4,
+          "false_positives": 6,
+          "false_negatives": 12,
+          "precision": {
+            "correct": 4,
+            "n": 10,
+            "rate": 0.4,
+            "wilson_95": [
+              0.1682,
+              0.6873
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 16,
+            "rate": 0.25,
+            "wilson_95": [
+              0.1018,
+              0.495
+            ]
+          },
+          "f1": 0.3077,
+          "f1_interval_95": [
+            0.0,
+            0.6
+          ]
+        },
+        "conditionals": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 13,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 17,
+            "rate": 0.2353,
+            "wilson_95": [
+              0.0955,
+              0.4726
+            ]
+          },
+          "f1": 0.381,
+          "f1_interval_95": [
+            0.0,
+            0.6957
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 21,
+          "n": 76,
+          "rate": 0.2763,
+          "wilson_95": [
+            0.1884,
+            0.3858
+          ]
+        },
+        "missed_requirements_reported_as_unresolved": {
+          "correct": 25,
+          "n": 25,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8668,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 70,
+          "n": 70,
+          "rate": 1.0,
+          "wilson_95": [
+            0.948,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 46,
+          "n": 46,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9229,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 24,
+          "n": 51,
+          "rate": 0.4706,
+          "wilson_95": [
+            0.3405,
+            0.6048
+          ],
+          "macro_f1": 0.4186,
+          "macro_f1_interval_95": [
+            0.1591,
+            0.7636
+          ],
+          "confusion": {
+            "preferred -> not_required": 3,
+            "preferred -> preferred": 2,
+            "preferred -> unspecified": 6,
+            "required -> required": 17,
+            "required -> unspecified": 18,
+            "unspecified -> unspecified": 5
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 0.875,
+          "data": 0.9231,
+          "devops/cloud": 0.9333,
+          "education": 0.8889,
+          "healthcare": 0.7273,
+          "human resources": 0.6667,
+          "logistics": 0.4,
+          "marketing": 1.0,
+          "mechanical engineering": 0.8,
+          "software engineering": 0.0,
+          "support": 0.0,
+          "web development": 1.0
+        },
+        "compound_lists_complete": {
+          "correct": 6,
+          "n": 15,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1982,
+            0.6425
+          ]
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 2,
+          "false_positives": 4,
+          "false_negatives": 5,
+          "precision": {
+            "correct": 2,
+            "n": 6,
+            "rate": 0.3333,
+            "wilson_95": [
+              0.0968,
+              0.7
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "n": 7,
+            "rate": 0.2857,
+            "wilson_95": [
+              0.0822,
+              0.6411
+            ]
+          },
+          "f1": 0.3077,
+          "f1_interval_95": [
+            0.0,
+            0.6667
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 63,
+          "n": 63,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9425,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {},
+        "employment_records": {
+          "tp": 8,
+          "fp": 1,
+          "fn": 3,
+          "precision": {
+            "correct": 8,
+            "n": 9,
+            "rate": 0.8889,
+            "wilson_95": [
+              0.565,
+              0.9801
+            ]
+          },
+          "recall": {
+            "correct": 8,
+            "n": 11,
+            "rate": 0.7273,
+            "wilson_95": [
+              0.4343,
+              0.9025
+            ]
+          },
+          "f1": 0.8
+        },
+        "skills_of_skill_lines": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7719,
+            1.0
+          ]
+        }
+      },
+      "repeatability": {
+        "correct": 18,
+        "n": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8241,
+          1.0
+        ]
+      }
+    },
+    "1.3.0": {
+      "job_descriptions": {
+        "requirements": {
+          "true_positives": 64,
+          "false_positives": 2,
+          "false_negatives": 12,
+          "precision": {
+            "correct": 64,
+            "n": 66,
+            "rate": 0.9697,
+            "wilson_95": [
+              0.8961,
+              0.9917
+            ]
+          },
+          "recall": {
+            "correct": 64,
+            "n": 76,
+            "rate": 0.8421,
+            "wilson_95": [
+              0.744,
+              0.9073
+            ]
+          },
+          "f1": 0.9014,
+          "f1_interval_95": [
+            0.8065,
+            0.9639
+          ]
+        },
+        "groups": {
+          "true_positives": 9,
+          "false_positives": 5,
+          "false_negatives": 6,
+          "precision": {
+            "correct": 9,
+            "n": 14,
+            "rate": 0.6429,
+            "wilson_95": [
+              0.3876,
+              0.8366
+            ]
+          },
+          "recall": {
+            "correct": 9,
+            "n": 15,
+            "rate": 0.6,
+            "wilson_95": [
+              0.3575,
+              0.8018
+            ]
+          },
+          "f1": 0.6207,
+          "f1_interval_95": [
+            0.3333,
+            0.8235
+          ]
+        },
+        "sections": {
+          "true_positives": 7,
+          "false_positives": 6,
+          "false_negatives": 9,
+          "precision": {
+            "correct": 7,
+            "n": 13,
+            "rate": 0.5385,
+            "wilson_95": [
+              0.2914,
+              0.7679
+            ]
+          },
+          "recall": {
+            "correct": 7,
+            "n": 16,
+            "rate": 0.4375,
+            "wilson_95": [
+              0.231,
+              0.6682
+            ]
+          },
+          "f1": 0.4828,
+          "f1_interval_95": [
+            0.2581,
+            0.6897
+          ]
+        },
+        "conditionals": {
+          "true_positives": 7,
+          "false_positives": 1,
+          "false_negatives": 10,
+          "precision": {
+            "correct": 7,
+            "n": 8,
+            "rate": 0.875,
+            "wilson_95": [
+              0.5291,
+              0.9776
+            ]
+          },
+          "recall": {
+            "correct": 7,
+            "n": 17,
+            "rate": 0.4118,
+            "wilson_95": [
+              0.2161,
+              0.6399
+            ]
+          },
+          "f1": 0.56,
+          "f1_interval_95": [
+            0.2222,
+            0.8
+          ]
+        },
+        "requirements_exactly_complete": {
+          "correct": 40,
+          "n": 76,
+          "rate": 0.5263,
+          "wilson_95": [
+            0.4155,
+            0.6346
+          ]
+        },
+        "stated_lengths": {
+          "correct": 1,
+          "n": 1,
+          "rate": 1.0,
+          "wilson_95": [
+            0.2065,
+            1.0
+          ]
+        },
+        "missed_requirements_reported_as_unresolved": {
+          "correct": 12,
+          "n": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 89,
+          "n": 89,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9586,
+            1.0
+          ]
+        },
+        "skill_normalisation": {
+          "correct": 56,
+          "n": 56,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9358,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "priority": {
+          "correct": 45,
+          "n": 64,
+          "rate": 0.7031,
+          "wilson_95": [
+            0.5823,
+            0.801
+          ],
+          "macro_f1": 0.5792,
+          "macro_f1_interval_95": [
+            0.4009,
+            0.7778
+          ],
+          "confusion": {
+            "preferred -> not_required": 3,
+            "preferred -> preferred": 4,
+            "preferred -> unspecified": 9,
+            "required -> required": 35,
+            "required -> unspecified": 7,
+            "unspecified -> unspecified": 6
+          }
+        },
+        "requirement_f1_by_occupation": {
+          "accounting": 1.0,
+          "data": 0.9231,
+          "devops/cloud": 0.9333,
+          "education": 0.8889,
+          "healthcare": 1.0,
+          "human resources": 0.6667,
+          "logistics": 0.6667,
+          "marketing": 1.0,
+          "mechanical engineering": 1.0,
+          "software engineering": 0.5,
+          "support": 0.75,
+          "web development": 1.0
+        },
+        "compound_lists_complete": {
+          "correct": 9,
+          "n": 15,
+          "rate": 0.6,
+          "wilson_95": [
+            0.3575,
+            0.8018
+          ]
+        }
+      },
+      "cvs": {
+        "cv_education": {
+          "true_positives": 2,
+          "false_positives": 4,
+          "false_negatives": 5,
+          "precision": {
+            "correct": 2,
+            "n": 6,
+            "rate": 0.3333,
+            "wilson_95": [
+              0.0968,
+              0.7
+            ]
+          },
+          "recall": {
+            "correct": 2,
+            "n": 7,
+            "rate": 0.2857,
+            "wilson_95": [
+              0.0822,
+              0.6411
+            ]
+          },
+          "f1": 0.3077,
+          "f1_interval_95": [
+            0.0,
+            0.6667
+          ]
+        },
+        "cv_certifications": {
+          "true_positives": 5,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 5,
+            "n": 5,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5655,
+              1.0
+            ]
+          },
+          "f1": 1.0,
+          "f1_interval_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "evidence_spans_valid": {
+          "correct": 63,
+          "n": 63,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9425,
+            1.0
+          ]
+        },
+        "cv_levels_not_in_the_text": 0,
+        "requirement_f1_by_occupation": {},
+        "employment_records": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "precision": {
+            "correct": 9,
+            "n": 9,
+            "rate": 1.0,
+            "wilson_95": [
+              0.7008,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 9,
+            "n": 11,
+            "rate": 0.8182,
+            "wilson_95": [
+              0.523,
+              0.9486
+            ]
+          },
+          "f1": 0.9
+        },
+        "skills_of_skill_lines": {
+          "correct": 13,
+          "n": 13,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7719,
+            1.0
+          ]
+        }
+      },
+      "repeatability": {
+        "correct": 18,
+        "n": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8241,
+          1.0
+        ]
+      }
+    }
+  },
+  "evidence": {
+    "A": {
+      "n": 96,
+      "accuracy": {
+        "correct": 47,
+        "n": 96,
+        "rate": 0.4896,
+        "wilson_95": [
+          0.3919,
+          0.588
+        ]
+      },
+      "confirmed": {
+        "tp": 25,
+        "fp": 22,
+        "fn": 13,
+        "precision": {
+          "correct": 25,
+          "n": 47,
+          "rate": 0.5319,
+          "wilson_95": [
+            0.3923,
+            0.6667
+          ]
+        },
+        "recall": {
+          "correct": 25,
+          "n": 38,
+          "rate": 0.6579,
+          "wilson_95": [
+            0.4989,
+            0.7879
+          ]
+        },
+        "f1": 0.5882
+      },
+      "denial": {
+        "tp": 11,
+        "fp": 2,
+        "fn": 6,
+        "precision": {
+          "correct": 11,
+          "n": 13,
+          "rate": 0.8462,
+          "wilson_95": [
+            0.5776,
+            0.9567
+          ]
+        },
+        "recall": {
+          "correct": 11,
+          "n": 17,
+          "rate": 0.6471,
+          "wilson_95": [
+            0.413,
+            0.8269
+          ]
+        },
+        "f1": 0.7333
+      },
+      "false_confirmations": 22,
+      "false_downgrades": 13,
+      "left_open": {
+        "correct": 26,
+        "n": 96,
+        "rate": 0.2708,
+        "wilson_95": [
+          0.192,
+          0.3673
+        ]
+      },
+      "expected_open": 24,
+      "confusion": {
+        "confirmed -> insufficient_information": 8,
+        "confirmed -> partial": 4,
+        "insufficient_information -> confirmed": 17,
+        "partial -> confirmed": 4,
+        "partial -> insufficient_information": 3,
+        "partial -> not_evidenced": 1,
+        "not_evidenced -> insufficient_information": 8,
+        "not_evidenced -> partial": 2,
+        "not_evidenced -> confirmed": 1,
+        "confirmed -> not_evidenced": 1
+      },
+      "by_family": {
+        "own": {
+          "correct": 13,
+          "n": 18,
+          "rate": 0.7222,
+          "wilson_95": [
+            0.4913,
+            0.875
+          ]
+        },
+        "team": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "claim": {
+          "correct": 1,
+          "n": 3,
+          "rate": 0.3333,
+          "wilson_95": [
+            0.0615,
+            0.7923
+          ]
+        },
+        "past": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "third_party": {
+          "correct": 4,
+          "n": 15,
+          "rate": 0.2667,
+          "wilson_95": [
+            0.109,
+            0.5195
+          ]
+        },
+        "passive": {
+          "correct": 2,
+          "n": 6,
+          "rate": 0.3333,
+          "wilson_95": [
+            0.0968,
+            0.7
+          ]
+        },
+        "assisted": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "learning": {
+          "correct": 1,
+          "n": 6,
+          "rate": 0.1667,
+          "wilson_95": [
+            0.0301,
+            0.5635
+          ]
+        },
+        "plan": {
+          "correct": 1,
+          "n": 6,
+          "rate": 0.1667,
+          "wilson_95": [
+            0.0301,
+            0.5635
+          ]
+        },
+        "denial": {
+          "correct": 8,
+          "n": 12,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3906,
+            0.8619
+          ]
+        },
+        "double_negative": {
+          "correct": 1,
+          "n": 4,
+          "rate": 0.25,
+          "wilson_95": [
+            0.0456,
+            0.6994
+          ]
+        },
+        "mixed": {
+          "correct": 4,
+          "n": 7,
+          "rate": 0.5714,
+          "wilson_95": [
+            0.2505,
+            0.8418
+          ]
+        },
+        "nonnative": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "certificate": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "degree": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "evidence_spans_valid": {
+        "correct": 94,
+        "n": 94,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9607,
+          1.0
+        ]
+      },
+      "repeatability": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9615,
+          1.0
+        ]
+      }
+    },
+    "B": {
+      "n": 96,
+      "accuracy": {
+        "correct": 47,
+        "n": 96,
+        "rate": 0.4896,
+        "wilson_95": [
+          0.3919,
+          0.588
+        ]
+      },
+      "confirmed": {
+        "tp": 25,
+        "fp": 22,
+        "fn": 13,
+        "precision": {
+          "correct": 25,
+          "n": 47,
+          "rate": 0.5319,
+          "wilson_95": [
+            0.3923,
+            0.6667
+          ]
+        },
+        "recall": {
+          "correct": 25,
+          "n": 38,
+          "rate": 0.6579,
+          "wilson_95": [
+            0.4989,
+            0.7879
+          ]
+        },
+        "f1": 0.5882
+      },
+      "denial": {
+        "tp": 11,
+        "fp": 2,
+        "fn": 6,
+        "precision": {
+          "correct": 11,
+          "n": 13,
+          "rate": 0.8462,
+          "wilson_95": [
+            0.5776,
+            0.9567
+          ]
+        },
+        "recall": {
+          "correct": 11,
+          "n": 17,
+          "rate": 0.6471,
+          "wilson_95": [
+            0.413,
+            0.8269
+          ]
+        },
+        "f1": 0.7333
+      },
+      "false_confirmations": 22,
+      "false_downgrades": 13,
+      "left_open": {
+        "correct": 26,
+        "n": 96,
+        "rate": 0.2708,
+        "wilson_95": [
+          0.192,
+          0.3673
+        ]
+      },
+      "expected_open": 24,
+      "confusion": {
+        "confirmed -> insufficient_information": 8,
+        "confirmed -> partial": 4,
+        "insufficient_information -> confirmed": 17,
+        "partial -> confirmed": 4,
+        "partial -> insufficient_information": 3,
+        "partial -> not_evidenced": 1,
+        "not_evidenced -> insufficient_information": 8,
+        "not_evidenced -> partial": 2,
+        "not_evidenced -> confirmed": 1,
+        "confirmed -> not_evidenced": 1
+      },
+      "by_family": {
+        "own": {
+          "correct": 13,
+          "n": 18,
+          "rate": 0.7222,
+          "wilson_95": [
+            0.4913,
+            0.875
+          ]
+        },
+        "team": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "claim": {
+          "correct": 1,
+          "n": 3,
+          "rate": 0.3333,
+          "wilson_95": [
+            0.0615,
+            0.7923
+          ]
+        },
+        "past": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "third_party": {
+          "correct": 4,
+          "n": 15,
+          "rate": 0.2667,
+          "wilson_95": [
+            0.109,
+            0.5195
+          ]
+        },
+        "passive": {
+          "correct": 2,
+          "n": 6,
+          "rate": 0.3333,
+          "wilson_95": [
+            0.0968,
+            0.7
+          ]
+        },
+        "assisted": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "learning": {
+          "correct": 1,
+          "n": 6,
+          "rate": 0.1667,
+          "wilson_95": [
+            0.0301,
+            0.5635
+          ]
+        },
+        "plan": {
+          "correct": 1,
+          "n": 6,
+          "rate": 0.1667,
+          "wilson_95": [
+            0.0301,
+            0.5635
+          ]
+        },
+        "denial": {
+          "correct": 8,
+          "n": 12,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3906,
+            0.8619
+          ]
+        },
+        "double_negative": {
+          "correct": 1,
+          "n": 4,
+          "rate": 0.25,
+          "wilson_95": [
+            0.0456,
+            0.6994
+          ]
+        },
+        "mixed": {
+          "correct": 4,
+          "n": 7,
+          "rate": 0.5714,
+          "wilson_95": [
+            0.2505,
+            0.8418
+          ]
+        },
+        "nonnative": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "certificate": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "degree": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "evidence_spans_valid": {
+        "correct": 94,
+        "n": 94,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9607,
+          1.0
+        ]
+      },
+      "repeatability": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9615,
+          1.0
+        ]
+      }
+    },
+    "C": {
+      "n": 96,
+      "accuracy": {
+        "correct": 71,
+        "n": 96,
+        "rate": 0.7396,
+        "wilson_95": [
+          0.6438,
+          0.8169
+        ]
+      },
+      "confirmed": {
+        "tp": 29,
+        "fp": 7,
+        "fn": 9,
+        "precision": {
+          "correct": 29,
+          "n": 36,
+          "rate": 0.8056,
+          "wilson_95": [
+            0.6497,
+            0.9025
+          ]
+        },
+        "recall": {
+          "correct": 29,
+          "n": 38,
+          "rate": 0.7632,
+          "wilson_95": [
+            0.6079,
+            0.8701
+          ]
+        },
+        "f1": 0.7838
+      },
+      "denial": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 2,
+        "precision": {
+          "correct": 15,
+          "n": 16,
+          "rate": 0.9375,
+          "wilson_95": [
+            0.7167,
+            0.9889
+          ]
+        },
+        "recall": {
+          "correct": 15,
+          "n": 17,
+          "rate": 0.8824,
+          "wilson_95": [
+            0.6566,
+            0.9671
+          ]
+        },
+        "f1": 0.9091
+      },
+      "false_confirmations": 7,
+      "false_downgrades": 9,
+      "left_open": {
+        "correct": 32,
+        "n": 96,
+        "rate": 0.3333,
+        "wilson_95": [
+          0.2471,
+          0.4324
+        ]
+      },
+      "expected_open": 24,
+      "confusion": {
+        "confirmed -> insufficient_information": 8,
+        "insufficient_information -> confirmed": 5,
+        "insufficient_information -> partial": 1,
+        "partial -> insufficient_information": 4,
+        "partial -> confirmed": 1,
+        "partial -> not_evidenced": 1,
+        "not_evidenced -> insufficient_information": 2,
+        "not_evidenced -> partial": 1,
+        "not_evidenced -> confirmed": 1,
+        "confirmed -> partial": 1
+      },
+      "by_family": {
+        "own": {
+          "correct": 12,
+          "n": 18,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.4375,
+            0.8372
+          ]
+        },
+        "team": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "claim": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "past": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "third_party": {
+          "correct": 11,
+          "n": 15,
+          "rate": 0.7333,
+          "wilson_95": [
+            0.4805,
+            0.891
+          ]
+        },
+        "passive": {
+          "correct": 4,
+          "n": 6,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3,
+            0.9032
+          ]
+        },
+        "assisted": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "learning": {
+          "correct": 3,
+          "n": 6,
+          "rate": 0.5,
+          "wilson_95": [
+            0.1876,
+            0.8124
+          ]
+        },
+        "plan": {
+          "correct": 4,
+          "n": 6,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3,
+            0.9032
+          ]
+        },
+        "denial": {
+          "correct": 10,
+          "n": 12,
+          "rate": 0.8333,
+          "wilson_95": [
+            0.552,
+            0.953
+          ]
+        },
+        "double_negative": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101,
+            1.0
+          ]
+        },
+        "mixed": {
+          "correct": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "wilson_95": [
+            0.4869,
+            0.9743
+          ]
+        },
+        "nonnative": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "certificate": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "degree": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "evidence_spans_valid": {
+        "correct": 94,
+        "n": 94,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9607,
+          1.0
+        ]
+      },
+      "repeatability": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9615,
+          1.0
+        ]
+      }
+    },
+    "D": {
+      "n": 96,
+      "accuracy": {
+        "correct": 71,
+        "n": 96,
+        "rate": 0.7396,
+        "wilson_95": [
+          0.6438,
+          0.8169
+        ]
+      },
+      "confirmed": {
+        "tp": 29,
+        "fp": 7,
+        "fn": 9,
+        "precision": {
+          "correct": 29,
+          "n": 36,
+          "rate": 0.8056,
+          "wilson_95": [
+            0.6497,
+            0.9025
+          ]
+        },
+        "recall": {
+          "correct": 29,
+          "n": 38,
+          "rate": 0.7632,
+          "wilson_95": [
+            0.6079,
+            0.8701
+          ]
+        },
+        "f1": 0.7838
+      },
+      "denial": {
+        "tp": 15,
+        "fp": 1,
+        "fn": 2,
+        "precision": {
+          "correct": 15,
+          "n": 16,
+          "rate": 0.9375,
+          "wilson_95": [
+            0.7167,
+            0.9889
+          ]
+        },
+        "recall": {
+          "correct": 15,
+          "n": 17,
+          "rate": 0.8824,
+          "wilson_95": [
+            0.6566,
+            0.9671
+          ]
+        },
+        "f1": 0.9091
+      },
+      "false_confirmations": 7,
+      "false_downgrades": 9,
+      "left_open": {
+        "correct": 32,
+        "n": 96,
+        "rate": 0.3333,
+        "wilson_95": [
+          0.2471,
+          0.4324
+        ]
+      },
+      "expected_open": 24,
+      "confusion": {
+        "confirmed -> insufficient_information": 8,
+        "insufficient_information -> confirmed": 5,
+        "insufficient_information -> partial": 1,
+        "partial -> insufficient_information": 4,
+        "partial -> confirmed": 1,
+        "partial -> not_evidenced": 1,
+        "not_evidenced -> insufficient_information": 2,
+        "not_evidenced -> partial": 1,
+        "not_evidenced -> confirmed": 1,
+        "confirmed -> partial": 1
+      },
+      "by_family": {
+        "own": {
+          "correct": 12,
+          "n": 18,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.4375,
+            0.8372
+          ]
+        },
+        "team": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "claim": {
+          "correct": 2,
+          "n": 3,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "past": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "third_party": {
+          "correct": 11,
+          "n": 15,
+          "rate": 0.7333,
+          "wilson_95": [
+            0.4805,
+            0.891
+          ]
+        },
+        "passive": {
+          "correct": 4,
+          "n": 6,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3,
+            0.9032
+          ]
+        },
+        "assisted": {
+          "correct": 2,
+          "n": 5,
+          "rate": 0.4,
+          "wilson_95": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "learning": {
+          "correct": 3,
+          "n": 6,
+          "rate": 0.5,
+          "wilson_95": [
+            0.1876,
+            0.8124
+          ]
+        },
+        "plan": {
+          "correct": 4,
+          "n": 6,
+          "rate": 0.6667,
+          "wilson_95": [
+            0.3,
+            0.9032
+          ]
+        },
+        "denial": {
+          "correct": 10,
+          "n": 12,
+          "rate": 0.8333,
+          "wilson_95": [
+            0.552,
+            0.953
+          ]
+        },
+        "double_negative": {
+          "correct": 4,
+          "n": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101,
+            1.0
+          ]
+        },
+        "mixed": {
+          "correct": 6,
+          "n": 7,
+          "rate": 0.8571,
+          "wilson_95": [
+            0.4869,
+            0.9743
+          ]
+        },
+        "nonnative": {
+          "correct": 5,
+          "n": 5,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5655,
+            1.0
+          ]
+        },
+        "certificate": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        },
+        "degree": {
+          "correct": 2,
+          "n": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "evidence_spans_valid": {
+        "correct": 94,
+        "n": 94,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9607,
+          1.0
+        ]
+      },
+      "repeatability": {
+        "correct": 96,
+        "n": 96,
+        "rate": 1.0,
+        "wilson_95": [
+          0.9615,
+          1.0
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "A": {
+      "n": 4,
+      "scores_available": 3,
+      "reference_scores_available": 3,
+      "compared": 2,
+      "mean_absolute_error": 25.0,
+      "maximum_error": 50.0,
+      "mean_error": -25.0,
+      "mean_coverage": 0.783,
+      "mean_bounds_width": 43.333,
+      "missing_or_extra_requirements": 1,
+      "wrong_mandatory_summary": 2,
+      "decisions": null,
+      "rows": [
+        {
+          "id": "test-pair-1",
+          "value": 66.66666666666666,
+          "reference": null,
+          "requirements": 3,
+          "expected_requirements": 4,
+          "coverage": 1.0,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-2",
+          "value": null,
+          "reference": 66.66666666666666,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.3333333333333333,
+          "bounds": [
+            33.33333333333333,
+            100.0
+          ],
+          "mandatory": {},
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-3",
+          "value": 50.0,
+          "reference": 100.0,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 1.0,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-4",
+          "value": 50.0,
+          "reference": 50.0,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.8,
+          "bounds": [
+            40.0,
+            60.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          }
+        }
+      ]
+    },
+    "B": {
+      "n": 4,
+      "scores_available": 2,
+      "reference_scores_available": 3,
+      "compared": 2,
+      "mean_absolute_error": 0.0,
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "mean_coverage": 0.525,
+      "mean_bounds_width": 43.333,
+      "missing_or_extra_requirements": 0,
+      "wrong_mandatory_summary": 0,
+      "decisions": null,
+      "rows": [
+        {
+          "id": "test-pair-1",
+          "value": null,
+          "reference": null,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.4,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-2",
+          "value": null,
+          "reference": 66.66666666666666,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.4,
+          "bounds": [
+            40.0,
+            100.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-3",
+          "value": 100.0,
+          "reference": 100.0,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.5,
+          "bounds": [
+            50.0,
+            100.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-4",
+          "value": 50.0,
+          "reference": 50.0,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.8,
+          "bounds": [
+            40.0,
+            60.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          }
+        }
+      ]
+    },
+    "C": {
+      "n": 4,
+      "scores_available": 2,
+      "reference_scores_available": 3,
+      "compared": 2,
+      "mean_absolute_error": 0.0,
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "mean_coverage": 0.525,
+      "mean_bounds_width": 43.333,
+      "missing_or_extra_requirements": 0,
+      "wrong_mandatory_summary": 0,
+      "decisions": null,
+      "rows": [
+        {
+          "id": "test-pair-1",
+          "value": null,
+          "reference": null,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.4,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-2",
+          "value": null,
+          "reference": 66.66666666666666,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.4,
+          "bounds": [
+            40.0,
+            100.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-3",
+          "value": 100.0,
+          "reference": 100.0,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.5,
+          "bounds": [
+            50.0,
+            100.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-4",
+          "value": 50.0,
+          "reference": 50.0,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.8,
+          "bounds": [
+            40.0,
+            60.0
+          ],
+          "mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          }
+        }
+      ]
+    },
+    "D": {
+      "n": 4,
+      "scores_available": 3,
+      "reference_scores_available": 3,
+      "compared": 2,
+      "mean_absolute_error": 0.0,
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "mean_coverage": 0.6,
+      "mean_bounds_width": 0.0,
+      "missing_or_extra_requirements": 0,
+      "wrong_mandatory_summary": 0,
+      "decisions": {
+        "n": 14,
+        "accuracy": {
+          "correct": 11,
+          "n": 14,
+          "rate": 0.7857,
+          "wilson_95": [
+            0.5241,
+            0.9243
+          ]
+        },
+        "confirmed": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 6,
+            "n": 6,
+            "rate": 1.0,
+            "wilson_95": [
+              0.6097,
+              1.0
+            ]
+          },
+          "f1": 1.0
+        },
+        "denial": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "precision": {
+            "correct": 4,
+            "n": 4,
+            "rate": 1.0,
+            "wilson_95": [
+              0.5101,
+              1.0
+            ]
+          },
+          "recall": {
+            "correct": 4,
+            "n": 5,
+            "rate": 0.8,
+            "wilson_95": [
+              0.3755,
+              0.9638
+            ]
+          },
+          "f1": 0.8889
+        },
+        "false_confirmations": 0,
+        "false_downgrades": 0,
+        "left_open": {
+          "correct": 3,
+          "n": 14,
+          "rate": 0.2143,
+          "wilson_95": [
+            0.0757,
+            0.4759
+          ]
+        },
+        "expected_open": 2,
+        "confusion": {
+          "insufficient_information -> related": 1,
+          "not_evidenced -> insufficient_information": 1,
+          "partial -> insufficient_information": 1
+        }
+      },
+      "rows": [
+        {
+          "id": "test-pair-1",
+          "value": 66.66666666666666,
+          "reference": null,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.6,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-2",
+          "value": null,
+          "reference": 66.66666666666666,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.4,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-3",
+          "value": 100.0,
+          "reference": 100.0,
+          "requirements": 3,
+          "expected_requirements": 3,
+          "coverage": 0.6,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unresolved": 1
+          }
+        },
+        {
+          "id": "test-pair-4",
+          "value": 50.0,
+          "reference": 50.0,
+          "requirements": 4,
+          "expected_requirements": 4,
+          "coverage": 0.8,
+          "bounds": null,
+          "mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          },
+          "reference_mandatory": {
+            "confirmed": 1,
+            "unsatisfied": 1
+          }
+        }
+      ]
+    }
+  },
+  "errors": {
+    "extraction 1.2.0": [
+      "JD-T201 MISSED skill 'Linux' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 MISSED skill 'Microsoft Outlook' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 MISSED skill 'PowerShell' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 MISSED skill 'Tableau' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 MISSED skill 'Jira' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T202 priority skill 'Financial Reporting': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'IFRS': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'Microsoft Excel': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'SAP': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T202 MISSED skill 'Budgeting' in '- Budgeting for any department that has no controller of its own'",
+      "JD-T202 MISSED skill 'Power BI' in '- Power BI once the reporting project begins'",
+      "JD-T202 priority skill 'QuickBooks': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'Xero': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'Tableau': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 GROUP missing ['ALL(Microsoft Excel, SAP)', 'required']",
+      "JD-T202 GROUP missing ['ANY(QuickBooks, Xero)', 'preferred']",
+      "JD-T202 GROUP extra (('ALL', frozenset({'Microsoft Excel', 'SAP'})), 'unspecified')",
+      "JD-T202 GROUP extra (('ANY', frozenset({'QuickBooks', 'Xero'})), 'unspecified')",
+      "JD-T202 SECTION missing 'Non-negotiable'",
+      "JD-T202 SECTION missing 'We would be pleased to see'",
+      "JD-T202 SECTION extra ('unclassified', 194)",
+      "JD-T203 priority skill 'Python': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority skill 'R': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority skill 'SQL': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority edu 'master': wanted ['required'] {'field': 'statistics'}; got unspecified cond=None None None",
+      "JD-T203 MISSED skill 'Apache Spark' in '- Spark on those projects where the data is large'",
+      "JD-T203 priority skill 'Docker': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T203 priority skill 'Snowflake': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T203 GROUP missing ['ALL(ANY(Python, R), SQL)', 'required']",
+      "JD-T203 GROUP extra (('ALL', frozenset({'SQL', ('ANY', frozenset({'Python', 'R'}))})), 'unspecified')",
+      "JD-T203 SECTION missing 'What we expect of you'",
+      "JD-T203 SECTION missing 'Not a must'",
+      "JD-T203 SECTION extra ('skills', 149)",
+      "JD-T204 MISSED exp 'role:logistics' in 'You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.'",
+      "JD-T204 MISSED skill 'Inventory Management' in 'You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.'",
+      "JD-T204 MISSED skill 'SAP' in 'You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.'",
+      "JD-T205 condition skill 'PHP': wanted ['required'] {'cond': 'solely for the maintenance of older sites'}; got required cond=None None None",
+      "JD-T205 condition skill 'Kotlin': wanted ['required'] {'cond': 'Where a client has an app of its own'}; got required cond=None None None",
+      "JD-T205 priority skill 'Figma': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T205 SECTION missing 'Sweeteners'",
+      "JD-T205 SECTION extra ('unclassified', 189)",
+      "JD-T206 priority edu 'bachelor': wanted ['required'] {'field': 'Nursing'}; got unspecified cond=None None None",
+      "JD-T206 priority skill 'Wound Care': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T206 priority skill 'Triage': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T206 priority skill 'Phlebotomy': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T206 MISSED skill 'Infection Control' in '* Infection control (nurses in the surgical unit only)'",
+      "JD-T206 MISSED lang 'French' in '* French or German'",
+      "JD-T206 MISSED lang 'German' in '* French or German'",
+      "JD-T206 GROUP missing ['ALL(Wound Care, Triage, Phlebotomy)', 'required']",
+      "JD-T206 GROUP missing ['ANY(lang:French, lang:German)', 'preferred']",
+      "JD-T206 GROUP extra (('ALL', frozenset({'Wound Care', 'Phlebotomy', 'Triage'})), 'unspecified')",
+      "JD-T206 SECTION missing 'Must bring'",
+      "JD-T206 SECTION missing 'Would round off your profile'",
+      "JD-T206 SECTION extra ('unclassified', 149)",
+      "JD-T207 MISSED skill 'Java' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Spring Boot' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Apache Kafka' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Kubernetes' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Rust' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED exp 'role:backend development' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 GROUP missing ['ALL(Java, Spring Boot)', 'required']",
+      "JD-T208 priority skill 'Lesson Planning': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T208 priority skill 'Curriculum Development': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T208 MISSED other 'SPSS' in '- Teachers of the exam classes need SPSS'",
+      "JD-T208 priority/condition skill 'Moodle': wanted ['required'] {'cond': 'except at our Kandy campus'}; got unspecified cond=None None None",
+      "JD-T208 priority lang 'Tamil': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T208 GROUP missing ['ALL(Lesson Planning, Curriculum Development)', 'required']",
+      "JD-T208 GROUP extra (('ALL', frozenset({'Lesson Planning', 'Curriculum Development'})), 'unspecified')",
+      "JD-T208 SECTION missing 'Conditions of employment'",
+      "JD-T208 SECTION missing 'Good but not needed'",
+      "JD-T208 SECTION extra ('skills', 173)",
+      "JD-T209 condition skill 'Adobe Photoshop': wanted ['required'] {'cond': 'in weeks when our designer is away'}; got required cond=None None None",
+      "JD-T210 priority skill 'SolidWorks': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T210 priority skill 'AutoCAD': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T210 MISSED skill 'PLC Programming' in '- PLC programming, unless a technician is on the team'",
+      "JD-T210 priority skill 'Lean Manufacturing': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T210 MISSED skill 'MATLAB' in '- MATLAB, though only a few of our projects use it'",
+      "JD-T210 priority skill 'Six Sigma': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T210 GROUP missing ['ANY(SolidWorks, AutoCAD)', 'required']",
+      "JD-T210 GROUP extra (('ANY', frozenset({'SolidWorks', 'AutoCAD'})), 'unspecified')",
+      "JD-T210 SECTION missing 'What you must be able to show us'",
+      "JD-T210 SECTION missing 'Things we like'",
+      "JD-T210 SECTION extra ('unclassified', 200)",
+      "JD-T211 EXTRA language 'German' not_required",
+      "JD-T211 MISSED skill 'Recruitment' in 'We hire around two hundred people a year. Recruitment is your trade, and employee onboarding holds no secrets for you. Depending on which country you look after, you need Workday or another HRIS. German speakers are welcome, though German is not a condition.'",
+      "JD-T211 MISSED skill 'Employee Onboarding' in 'We hire around two hundred people a year. Recruitment is your trade, and employee onboarding holds no secrets for you. Depending on which country you look after, you need Workday or another HRIS. German speakers are welcome, though German is not a condition.'",
+      "JD-T211 GROUP missing ['ANY(Workday, HRIS)', 'required']",
+      "JD-T212 EXTRA other 'Icing on the cake' unspecified",
+      "JD-T212 priority skill 'Elasticsearch': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T212 SECTION missing 'Icing on the cake'",
+      "CV-T201 EDU missing ('diploma', 'Business Management', 'Lakeside College', 'completed')",
+      "CV-T201 EDU extra ('higher_diploma', 'Business Management', 'Lakeside College', 'completed')",
+      "CV-T202 EDU missing ('master', 'Statistics', 'Greystone University', 'ongoing')",
+      "CV-T202 EDU extra ('master', 'Statistics', 'Greystone University', 'unknown')",
+      "CV-T203 EDU missing ('bachelor', 'Accounting', 'Redhill University', 'completed')",
+      "CV-T206 EDU missing ('bachelor', 'Mechanical Engineering', 'Hillcrest University', 'completed')",
+      "CV-T206 EDU missing ('master', 'Mechanical Engineering', 'Hillcrest University', 'incomplete')",
+      "CV-T206 EDU extra ('bachelor', 'Engineering', 'Mechanical Engineering', 'completed')",
+      "CV-T206 EDU extra ('master', 'Mechanical Engineering', 'Hillcrest University: abandoned after one semester', 'incomplete')",
+      "CV-T203 JOB missing ('Accountant', 'Orchard Foods Ltd', '2016', 'now')",
+      "CV-T203 JOB missing ('Accounts Clerk', 'Mill Paper Ltd', '2012', '2016')",
+      "CV-T205 JOB missing ('Shop Assistant', 'Oak Stores Ltd', '2023', '2023')",
+      "CV-T205 JOB extra ('Shop Assistant', 'Oak Stores Ltd', '-', '-')"
+    ],
+    "extraction 1.3.0": [
+      "JD-T201 MISSED skill 'PowerShell' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 MISSED skill 'Tableau' in 'Most of your week is spent helping four hundred office staff. For that you have to be sure-footed in Linux and Outlook. Jobs at our London site also demand PowerShell. We do not mind whether you have ever touched Tableau. Anyone who already knows Jira will settle in faster. A certificate is not asked for.'",
+      "JD-T201 priority skill 'Jira': wanted ['preferred'] {}; got unspecified cond=None None depth='knowledge' level=None validity=None completion=None",
+      "JD-T201 GROUP extra (('ALL', frozenset({'Linux', 'Microsoft Outlook'})), 'required')",
+      "JD-T202 condition skill 'Budgeting': wanted ['required'] {'cond': 'for any department that has no controller of its own'}; got required cond=None None None",
+      "JD-T202 condition skill 'Power BI': wanted ['required'] {'cond': 'once the reporting project begins'}; got required cond=None None None",
+      "JD-T202 priority skill 'QuickBooks': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'Xero': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 priority skill 'Tableau': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T202 GROUP missing ['ANY(QuickBooks, Xero)', 'preferred']",
+      "JD-T202 GROUP extra (('ANY', frozenset({'QuickBooks', 'Xero'})), 'unspecified')",
+      "JD-T202 SECTION missing 'We would be pleased to see'",
+      "JD-T202 SECTION extra ('unclassified', 194)",
+      "JD-T203 priority skill 'Python': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority skill 'R': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority skill 'SQL': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T203 priority edu 'master': wanted ['required'] {'field': 'statistics'}; got unspecified cond=None None None",
+      "JD-T203 MISSED skill 'Apache Spark' in '- Spark on those projects where the data is large'",
+      "JD-T203 priority skill 'Docker': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T203 priority skill 'Snowflake': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T203 GROUP missing ['ALL(ANY(Python, R), SQL)', 'required']",
+      "JD-T203 GROUP extra (('ALL', frozenset({'SQL', ('ANY', frozenset({'Python', 'R'}))})), 'unspecified')",
+      "JD-T203 SECTION missing 'What we expect of you'",
+      "JD-T203 SECTION missing 'Not a must'",
+      "JD-T203 SECTION extra ('skills', 149)",
+      "JD-T204 MISSED exp 'role:logistics' in 'You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.'",
+      "JD-T204 MISSED skill 'Inventory Management' in 'You run a warehouse with thirty people. Five years in logistics are what we have in mind. You cannot do this job without inventory management. If the night team is short of a driver, a forklift licence becomes necessary. SAP is good to have.'",
+      "JD-T205 priority skill 'Figma': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T205 SECTION missing 'Sweeteners'",
+      "JD-T205 SECTION extra ('unclassified', 189)",
+      "JD-T206 condition skill 'Infection Control': wanted ['required'] {'cond': 'nurses in the surgical unit only'}; got required cond=None None None",
+      "JD-T206 priority lang 'French': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T206 priority lang 'German': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T206 GROUP missing ['ANY(lang:French, lang:German)', 'preferred']",
+      "JD-T206 GROUP extra (('ANY', frozenset({'lang:German', 'lang:French'})), 'unspecified')",
+      "JD-T206 SECTION missing 'Would round off your profile'",
+      "JD-T206 SECTION extra ('skills', 149)",
+      "JD-T207 MISSED skill 'Java' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Spring Boot' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Apache Kafka' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 MISSED skill 'Rust' in 'Our stack is Java and Spring Boot, and you should be fluent in both. Kafka comes into play for teams that handle payments. Knowing Kubernetes would be a real asset. Rust is of no use here. At least three years of backend development, please.'",
+      "JD-T207 GROUP missing ['ALL(Java, Spring Boot)', 'required']",
+      "JD-T208 priority skill 'Lesson Planning': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T208 priority skill 'Curriculum Development': wanted ['required'] {}; got unspecified cond=None None None",
+      "JD-T208 MISSED other 'SPSS' in '- Teachers of the exam classes need SPSS'",
+      "JD-T208 priority/condition skill 'Moodle': wanted ['required'] {'cond': 'except at our Kandy campus'}; got unspecified cond=None None None",
+      "JD-T208 priority lang 'Tamil': wanted ['preferred'] {}; got not_required cond=None None None",
+      "JD-T208 GROUP missing ['ALL(Lesson Planning, Curriculum Development)', 'required']",
+      "JD-T208 GROUP extra (('ALL', frozenset({'Lesson Planning', 'Curriculum Development'})), 'unspecified')",
+      "JD-T208 SECTION missing 'Conditions of employment'",
+      "JD-T208 SECTION missing 'Good but not needed'",
+      "JD-T208 SECTION extra ('skills', 173)",
+      "JD-T209 condition skill 'Adobe Photoshop': wanted ['required'] {'cond': 'in weeks when our designer is away'}; got required cond=when our designer is away None None",
+      "JD-T210 condition skill 'MATLAB': wanted ['required'] {'cond': 'only a few of our projects use it'}; got required cond=None None None",
+      "JD-T210 priority skill 'Six Sigma': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T210 SECTION missing 'Things we like'",
+      "JD-T210 SECTION extra ('unclassified', 200)",
+      "JD-T211 EXTRA language 'German' not_required",
+      "JD-T211 MISSED skill 'Recruitment' in 'We hire around two hundred people a year. Recruitment is your trade, and employee onboarding holds no secrets for you. Depending on which country you look after, you need Workday or another HRIS. German speakers are welcome, though German is not a condition.'",
+      "JD-T211 MISSED skill 'Employee Onboarding' in 'We hire around two hundred people a year. Recruitment is your trade, and employee onboarding holds no secrets for you. Depending on which country you look after, you need Workday or another HRIS. German speakers are welcome, though German is not a condition.'",
+      "JD-T211 GROUP missing ['ANY(Workday, HRIS)', 'required']",
+      "JD-T212 EXTRA other 'Icing on the cake' unspecified",
+      "JD-T212 priority skill 'Elasticsearch': wanted ['preferred'] {}; got unspecified cond=None None None",
+      "JD-T212 SECTION missing 'Icing on the cake'",
+      "CV-T201 EDU missing ('diploma', 'Business Management', 'Lakeside College', 'completed')",
+      "CV-T201 EDU extra ('higher_diploma', 'Business Management', 'Lakeside College', 'completed')",
+      "CV-T202 EDU missing ('master', 'Statistics', 'Greystone University', 'ongoing')",
+      "CV-T202 EDU extra ('master', 'Statistics', 'Greystone University', 'unknown')",
+      "CV-T203 EDU missing ('bachelor', 'Accounting', 'Redhill University', 'completed')",
+      "CV-T206 EDU missing ('bachelor', 'Mechanical Engineering', 'Hillcrest University', 'completed')",
+      "CV-T206 EDU missing ('master', 'Mechanical Engineering', 'Hillcrest University', 'incomplete')",
+      "CV-T206 EDU extra ('bachelor', 'Engineering', 'Mechanical Engineering', 'completed')",
+      "CV-T206 EDU extra ('master', 'Mechanical Engineering', 'Hillcrest University: abandoned', 'incomplete')",
+      "CV-T203 JOB missing ('Accountant', 'Orchard Foods Ltd', '2016', 'now')",
+      "CV-T203 JOB missing ('Accounts Clerk', 'Mill Paper Ltd', '2012', '2016')"
+    ],
+    "evidence A": [
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> A Python program of mine sorts the incoming mail of three departments",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with AutoCAD> Laid out two office floors in AutoCAD",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Java> Java has paid my rent since 2014",
+      "own: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Linux> Most of my working life has gone into Linux servers",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Ansible> Every patch day ran from Ansible playbooks that I kept up to date",
+      "team: wanted confirmed, got insufficient_information MAT-SK-006 ['own_practice'] <Experience with SQL> Our group of four, me included, tuned the slowest SQL queries",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of Excel> Excel holds few surprises for me",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of SQL> SQL is second nature to me",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Python> Handed my questions to a colleague who answered them with Python",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with React> Collected user complaints about the React application and passed them on",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Docker> Rented the hall for the yearly Docker meetup",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Kubernetes> Found a new supplier for Kubernetes hosting",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Java> Kept the holiday calendar of eight Java programmers",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with AutoCAD> Ordered printed copies of the AutoCAD plans",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with SQL> My successor rewrote everything in SQL",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Salesforce> Worked for the consultancy that brought Salesforce to our region",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Jenkins is in the hands of the platform team",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Negotiated the price of our Power BI licences",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with SolidWorks> Carried SolidWorks prints from the office to the workshop",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Looked up my sales figures in Power BI",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Docker> Came across Docker in a talk at the trade fair",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Tableau> Based my weekly orders on a Tableau chart",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Terraform> Have overheard many a discussion about Terraform",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Now and again took small Jenkins jobs off the build engineer's hands, with their help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with SAP> Second pair of eyes for the clerk entering invoices in SAP, and entered a few with help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with SQL> Was guided by a senior analyst while changing a few SQL queries",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Halfway through a book on Python",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Tableau> My first Tableau chart is a week old",
+      "learning: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with Linux> Two-day Linux course at the community college",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with AWS> Getting my head round AWS at the moment",
+      "learning: wanted partial, got not_evidenced MAT-SK-002 [] <Experience with Terraform> Terraform is new to me, but I have started on it",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Docker> Docker is where I want to go from here",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with SAP> I would gladly be trained in SAP",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Kubernetes> Looking for a team that will let me grow into Kubernetes",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['own_statement'] <Experience with Salesforce> Ready to pick up Salesforce from day one",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['own_practice'] <Experience with SQL> Signed up for an SQL course that starts in May",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Tableau> Charts yes, but Tableau I have not come across",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Java> You will not find any Java in my work",
+      "denial: wanted not_evidenced, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Released everything manually, as Jenkins was not available to us",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with React> So far React has passed me by",
+      "double_negative: wanted confirmed, got not_evidenced MAT-SK-002 [] <Experience with SQL> There is no week in which I do not write SQL",
+      "double_negative: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Excel> Never sent out a budget that I had not checked in Excel",
+      "double_negative: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Linux> I would not know how to work without Linux; it has been my daily system since 2012",
+      "mixed: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Java> Java daily for six years; Python not at all",
+      "mixed: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Java daily for six years; Python not at all",
+      "mixed: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Terraform> The scripts were mine, the Terraform files came from a contractor",
+      "nonnative: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Python> Since 2019 I am programming in Python all the days",
+      "nonnative: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Docker> Docker I did not yet had the chance to use",
+      "nonnative: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Tableau> From the colleagues I got each week the Tableau charts"
+    ],
+    "evidence B": [
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> A Python program of mine sorts the incoming mail of three departments",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with AutoCAD> Laid out two office floors in AutoCAD",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Java> Java has paid my rent since 2014",
+      "own: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Linux> Most of my working life has gone into Linux servers",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Ansible> Every patch day ran from Ansible playbooks that I kept up to date",
+      "team: wanted confirmed, got insufficient_information MAT-SK-006 ['own_practice'] <Experience with SQL> Our group of four, me included, tuned the slowest SQL queries",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of Excel> Excel holds few surprises for me",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of SQL> SQL is second nature to me",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Python> Handed my questions to a colleague who answered them with Python",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with React> Collected user complaints about the React application and passed them on",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Docker> Rented the hall for the yearly Docker meetup",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Kubernetes> Found a new supplier for Kubernetes hosting",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Java> Kept the holiday calendar of eight Java programmers",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with AutoCAD> Ordered printed copies of the AutoCAD plans",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with SQL> My successor rewrote everything in SQL",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Salesforce> Worked for the consultancy that brought Salesforce to our region",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Jenkins is in the hands of the platform team",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Negotiated the price of our Power BI licences",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with SolidWorks> Carried SolidWorks prints from the office to the workshop",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Looked up my sales figures in Power BI",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Docker> Came across Docker in a talk at the trade fair",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Tableau> Based my weekly orders on a Tableau chart",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Terraform> Have overheard many a discussion about Terraform",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Now and again took small Jenkins jobs off the build engineer's hands, with their help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with SAP> Second pair of eyes for the clerk entering invoices in SAP, and entered a few with help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with SQL> Was guided by a senior analyst while changing a few SQL queries",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Halfway through a book on Python",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Tableau> My first Tableau chart is a week old",
+      "learning: wanted partial, got confirmed MAT-SK-001 ['own_statement'] <Experience with Linux> Two-day Linux course at the community college",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with AWS> Getting my head round AWS at the moment",
+      "learning: wanted partial, got not_evidenced MAT-SK-002 [] <Experience with Terraform> Terraform is new to me, but I have started on it",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Docker> Docker is where I want to go from here",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with SAP> I would gladly be trained in SAP",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Kubernetes> Looking for a team that will let me grow into Kubernetes",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['own_statement'] <Experience with Salesforce> Ready to pick up Salesforce from day one",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['own_practice'] <Experience with SQL> Signed up for an SQL course that starts in May",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Tableau> Charts yes, but Tableau I have not come across",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Java> You will not find any Java in my work",
+      "denial: wanted not_evidenced, got confirmed MAT-SK-001 ['own_statement'] <Experience with Jenkins> Released everything manually, as Jenkins was not available to us",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with React> So far React has passed me by",
+      "double_negative: wanted confirmed, got not_evidenced MAT-SK-002 [] <Experience with SQL> There is no week in which I do not write SQL",
+      "double_negative: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Excel> Never sent out a budget that I had not checked in Excel",
+      "double_negative: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Linux> I would not know how to work without Linux; it has been my daily system since 2012",
+      "mixed: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Java> Java daily for six years; Python not at all",
+      "mixed: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Java daily for six years; Python not at all",
+      "mixed: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Terraform> The scripts were mine, the Terraform files came from a contractor",
+      "nonnative: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Python> Since 2019 I am programming in Python all the days",
+      "nonnative: wanted not_evidenced, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Docker> Docker I did not yet had the chance to use",
+      "nonnative: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Tableau> From the colleagues I got each week the Tableau charts"
+    ],
+    "evidence C": [
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> A Python program of mine sorts the incoming mail of three departments",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Java> Java has paid my rent since 2014",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Linux> Most of my working life has gone into Linux servers",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['passive_exposure'] <Experience with Kubernetes> Talked management into Kubernetes, then carried out the move myself",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with SolidWorks> Sixty pump parts drawn in SolidWorks and sent to the workshop",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['passive_exposure'] <Experience with Ansible> Every patch day ran from Ansible playbooks that I kept up to date",
+      "team: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Python> We, the two trainees, wrote the test data generator in Python",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of Excel> Excel holds few surprises for me",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Docker> Rented the hall for the yearly Docker meetup",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Kubernetes> Found a new supplier for Kubernetes hosting",
+      "third_party: wanted insufficient_information, got partial MAT-IN-002 ['training'] <Experience with Linux> Sold Linux training to schools",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with SolidWorks> Carried SolidWorks prints from the office to the workshop",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Looked up my sales figures in Power BI",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Docker> Came across Docker in a talk at the trade fair",
+      "assisted: wanted partial, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Jenkins> Now and again took small Jenkins jobs off the build engineer's hands, with their help",
+      "assisted: wanted partial, got insufficient_information MAT-IN-001 ['others_work'] <Experience with SAP> Second pair of eyes for the clerk entering invoices in SAP, and entered a few with help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_practice'] <Experience with SQL> Was guided by a senior analyst while changing a few SQL queries",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Halfway through a book on Python",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Tableau> My first Tableau chart is a week old",
+      "learning: wanted partial, got not_evidenced MAT-SK-002 [] <Experience with Terraform> Terraform is new to me, but I have started on it",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Kubernetes> Looking for a team that will let me grow into Kubernetes",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['training'] <Experience with SQL> Signed up for an SQL course that starts in May",
+      "denial: wanted not_evidenced, got confirmed MAT-SK-001 ['own_practice'] <Experience with Jenkins> Released everything manually, as Jenkins was not available to us",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['others_work'] <Experience with React> So far React has passed me by",
+      "mixed: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Java> Java daily for six years; Python not at all"
+    ],
+    "evidence D": [
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> A Python program of mine sorts the incoming mail of three departments",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Java> Java has paid my rent since 2014",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Linux> Most of my working life has gone into Linux servers",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['passive_exposure'] <Experience with Kubernetes> Talked management into Kubernetes, then carried out the move myself",
+      "own: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with SolidWorks> Sixty pump parts drawn in SolidWorks and sent to the workshop",
+      "own: wanted confirmed, got insufficient_information MAT-SK-006 ['passive_exposure'] <Experience with Ansible> Every patch day ran from Ansible playbooks that I kept up to date",
+      "team: wanted confirmed, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Python> We, the two trainees, wrote the test data generator in Python",
+      "claim: wanted confirmed, got insufficient_information MAT-SK-006 ['own_statement'] <Knowledge of Excel> Excel holds few surprises for me",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Docker> Rented the hall for the yearly Docker meetup",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Kubernetes> Found a new supplier for Kubernetes hosting",
+      "third_party: wanted insufficient_information, got partial MAT-IN-002 ['training'] <Experience with Linux> Sold Linux training to schools",
+      "third_party: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with SolidWorks> Carried SolidWorks prints from the office to the workshop",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_practice'] <Experience with Power BI> Looked up my sales figures in Power BI",
+      "passive: wanted insufficient_information, got confirmed MAT-SK-001 ['own_statement'] <Experience with Docker> Came across Docker in a talk at the trade fair",
+      "assisted: wanted partial, got insufficient_information MAT-IN-001 ['others_work'] <Experience with Jenkins> Now and again took small Jenkins jobs off the build engineer's hands, with their help",
+      "assisted: wanted partial, got insufficient_information MAT-IN-001 ['others_work'] <Experience with SAP> Second pair of eyes for the clerk entering invoices in SAP, and entered a few with help",
+      "assisted: wanted partial, got confirmed MAT-SK-001 ['own_practice'] <Experience with SQL> Was guided by a senior analyst while changing a few SQL queries",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['own_statement'] <Experience with Python> Halfway through a book on Python",
+      "learning: wanted partial, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Tableau> My first Tableau chart is a week old",
+      "learning: wanted partial, got not_evidenced MAT-SK-002 [] <Experience with Terraform> Terraform is new to me, but I have started on it",
+      "plan: wanted not_evidenced, got insufficient_information MAT-SK-006 ['others_work'] <Experience with Kubernetes> Looking for a team that will let me grow into Kubernetes",
+      "plan: wanted not_evidenced, got partial MAT-SK-001 ['training'] <Experience with SQL> Signed up for an SQL course that starts in May",
+      "denial: wanted not_evidenced, got confirmed MAT-SK-001 ['own_practice'] <Experience with Jenkins> Released everything manually, as Jenkins was not available to us",
+      "denial: wanted not_evidenced, got insufficient_information MAT-SK-006 ['others_work'] <Experience with React> So far React has passed me by",
+      "mixed: wanted confirmed, got partial MAT-SG-009 ['own_statement'] <Experience with Java> Java daily for six years; Python not at all"
+    ],
+    "pairs A": [],
+    "pairs B": [],
+    "pairs C": [],
+    "pairs D": [
+      "test-pair-1 Power BI is preferred: wanted insufficient_information, got related ['MAT-SK-010']",
+      "test-pair-2 Docker is preferred: wanted not_evidenced, got insufficient_information ['MAT-SK-006']",
+      "test-pair-4 Tableau is preferred: wanted partial, got insufficient_information ['MAT-SK-006']"
+    ]
+  }
+}

@@ -1,0 +1,10037 @@
+{
+ "summary": {
+  "baseline": {
+   "documents": 106,
+   "scored": 99,
+   "of_100": 78,
+   "of_100_share": 0.7879,
+   "of_100_by_hand": 73,
+   "of_100_incomplete": 37,
+   "of_100_by_format": {
+    "pdf computed": 41,
+    "pdf incomplete": 18,
+    "docx incomplete": 19
+   },
+   "of_100_by_reason": {
+    "no labelled problem": 45,
+    "only a risk, which no score uses": 28,
+    "a labelled failure was missed": 5
+   },
+   "of_100_by_coverage": {
+    "1.0": 41,
+    "0.8": 13,
+    "0.7": 14,
+    "0.9": 8,
+    "0.6": 2
+   },
+   "of_100_missed": {
+    "compatibility_v1/test/research-stored-line-by-line": [
+     "column_order"
+    ],
+    "compatibility_v1/test/design-lost-ligatures": [
+     "unmapped_text"
+    ],
+    "compatibility_v2/heldout/fin-stored-line-by-line": [
+     "column_order"
+    ],
+    "compatibility_v2/heldout/fin-lost-letters": [
+     "unmapped_text"
+    ],
+    "compatibility_v2/heldout/fin-skills-as-picture": [
+     "scanned_pages"
+    ]
+   },
+   "open_criteria_of_100": {
+    "overlapping_text": 23,
+    "page_edge": 20,
+    "scanned_pages": 9,
+    "section_headings": 2,
+    "date_format": 1,
+    "duplicate_text": 1,
+    "text_as_outlines": 1,
+    "column_order": 1
+   },
+   "mean": 97.97,
+   "coverage_mean": 0.9164,
+   "mean_absolute_difference_by_hand": 0.51,
+   "largest_difference": 15.0,
+   "too_high": 5,
+   "too_low": 8,
+   "false_deductions": {},
+   "findings": {
+    "correct": 55,
+    "false": 2,
+    "missed": 6,
+    "precision": 0.9649,
+    "recall": 0.9016,
+    "f1": 0.9322,
+    "tp": 55,
+    "fp": 2,
+    "fn": 6
+   }
+  },
+  "new": {
+   "documents": 106,
+   "scored": 99,
+   "of_100": 76,
+   "of_100_share": 0.7677,
+   "of_100_by_hand": 73,
+   "of_100_incomplete": 38,
+   "of_100_by_format": {
+    "pdf computed": 38,
+    "pdf incomplete": 19,
+    "docx incomplete": 19
+   },
+   "of_100_by_reason": {
+    "no labelled problem": 45,
+    "only a risk, which no score uses": 28,
+    "a labelled failure was missed": 3
+   },
+   "of_100_by_coverage": {
+    "1.0": 38,
+    "0.8": 14,
+    "0.7": 14,
+    "0.9": 8,
+    "0.6": 2
+   },
+   "of_100_missed": {
+    "compatibility_v1/test/design-lost-ligatures": [
+     "unmapped_text"
+    ],
+    "compatibility_v2/heldout/fin-lost-letters": [
+     "unmapped_text"
+    ],
+    "compatibility_v2/heldout/fin-skills-as-picture": [
+     "scanned_pages"
+    ]
+   },
+   "open_criteria_of_100": {
+    "overlapping_text": 23,
+    "page_edge": 20,
+    "scanned_pages": 10,
+    "section_headings": 2,
+    "date_format": 1,
+    "duplicate_text": 1,
+    "text_as_outlines": 1,
+    "column_order": 1
+   },
+   "mean": 97.8,
+   "coverage_mean": 0.9149,
+   "mean_absolute_difference_by_hand": 0.342,
+   "largest_difference": 15.0,
+   "too_high": 3,
+   "too_low": 8,
+   "false_deductions": {},
+   "findings": {
+    "correct": 57,
+    "false": 2,
+    "missed": 4,
+    "precision": 0.9661,
+    "recall": 0.9344,
+    "f1": 0.95,
+    "tp": 57,
+    "fp": 2,
+    "fn": 4
+   }
+  }
+ },
+ "changes": [
+  {
+   "document": "compatibility_v1/test/research-stored-line-by-line",
+   "score": [
+    100.0,
+    91.667
+   ],
+   "coverage": [
+    1.0,
+    1.0
+   ],
+   "by_hand": 91.667,
+   "findings": [
+    {},
+    {
+     "columns_mixed": "fail"
+    }
+   ],
+   "open": [
+    [],
+    []
+   ]
+  },
+  {
+   "document": "compatibility_v2/heldout/fin-stored-line-by-line",
+   "score": [
+    100.0,
+    91.667
+   ],
+   "coverage": [
+    1.0,
+    1.0
+   ],
+   "by_hand": 91.667,
+   "findings": [
+    {},
+    {
+     "columns_mixed": "fail"
+    }
+   ],
+   "open": [
+    [],
+    []
+   ]
+  },
+  {
+   "document": "compatibility_v2/heldout/fin-skills-as-picture",
+   "score": [
+    100.0,
+    100.0
+   ],
+   "coverage": [
+    1.0,
+    0.85
+   ],
+   "by_hand": 85.0,
+   "findings": [
+    {},
+    {}
+   ],
+   "open": [
+    [],
+    [
+     "scanned_pages"
+    ]
+   ]
+  }
+ ],
+ "documents": {
+  "baseline": [
+   {
+    "document": "compatibility_v1/development/pharm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-all",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-second-page",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-with-text-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-outlines",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/development/elec-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-narrow-gutter",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-random-drawing-order",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "stored_order": "warning"
+    },
+    "labelled": [
+     "stored_order"
+    ],
+    "correct": [
+     "stored_order"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-white-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-banner-photo",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-word-plain",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-contact-in-header",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "content_in_header": "warning"
+    },
+    "labelled": [
+     "content_in_header"
+    ],
+    "correct": [
+     "content_in_header"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-nested-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "nested_tables": "warning"
+    },
+    "labelled": [
+     "nested_tables"
+    ],
+    "correct": [
+     "nested_tables"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-skills-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-smart-art",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_graphics": "fail"
+    },
+    "labelled": [
+     "text_in_graphics"
+    ],
+    "correct": [
+     "text_in_graphics"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_graphics"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-hidden-runs",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-box-remark",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-dates-right",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-wrong-encoding",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "wrong_encoding"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "wrong_encoding"
+     ],
+     "open": []
+    },
+    "found": {
+     "wrong_encoding": "fail"
+    },
+    "labelled": [
+     "wrong_encoding"
+    ],
+    "correct": [
+     "wrong_encoding"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "wrong_encoding"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-short-years",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": [
+      96.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "date_format"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": [
+      96.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "date_format"
+     ]
+    },
+    "found": {
+     "date_format": "warning"
+    },
+    "labelled": [
+     "date_format"
+    ],
+    "correct": [
+     "date_format"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-e-mail-spelled",
+    "format": "pdf",
+    "engine": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "contact_details"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "contact_details"
+     ],
+     "open": []
+    },
+    "found": {
+     "contact_unreadable": "fail"
+    },
+    "labelled": [
+     "contact_unreadable"
+    ],
+    "correct": [
+     "contact_unreadable"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "contact_unreadable"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-double-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9714,
+     "bounds": [
+      97.143,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "duplicate_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9714,
+     "bounds": [
+      97.143,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "duplicate_text"
+     ]
+    },
+    "found": {
+     "duplicate_text": "warning"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-date-block",
+    "format": "pdf",
+    "engine": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "detached_dates"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "detached_dates"
+     ],
+     "open": []
+    },
+    "found": {
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "detached_dates"
+    ],
+    "correct": [
+     "detached_dates"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "detached_dates"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-other-seniority",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-no-employment",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-typed-spacing",
+    "format": "pdf",
+    "engine": {
+     "score": 96.639,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      82.143,
+      97.143
+     ],
+     "broken": [
+      "letter_spacing"
+     ],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "letter_spacing"
+     ],
+     "open": []
+    },
+    "found": {
+     "letter_spacing": "fail",
+     "no_headings": "warning"
+    },
+    "labelled": [
+     "letter_spacing"
+    ],
+    "correct": [
+     "letter_spacing"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "letter_spacing"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-off-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-cut-at-edge",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "page_edge"
+     ]
+    },
+    "found": {
+     "clipped_text": "warning"
+    },
+    "labelled": [
+     "clipped_text"
+    ],
+    "correct": [
+     "clipped_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-browser",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-browser-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-ruled-table",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-password",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": null,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "password_protected": "fail"
+    },
+    "labelled": [
+     "password_protected"
+    ],
+    "correct": [
+     "password_protected"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "password_protected"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/validation/fin-no-copy",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "copy_restricted": "warning"
+    },
+    "labelled": [
+     "copy_restricted"
+    ],
+    "correct": [
+     "copy_restricted"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-word-columns",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-layout-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-section-in-box",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "text_in_boxes": "warning"
+    },
+    "labelled": [
+     "text_in_boxes"
+    ],
+    "correct": [
+     "text_in_boxes"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-footnote",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_notes"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_notes"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_notes": "fail"
+    },
+    "labelled": [
+     "text_in_notes"
+    ],
+    "correct": [
+     "text_in_notes"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_notes"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-link-only",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "contact_link_only": "warning"
+    },
+    "labelled": [
+     "contact_link_only"
+    ],
+    "correct": [
+     "contact_link_only"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-lost-letters",
+    "format": "docx",
+    "engine": {
+     "score": 94.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      71.0,
+      96.0
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 96.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.0,
+      96.0
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "lost_characters": "fail"
+    },
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [
+     "lost_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/validation/social-no-headings",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.6,
+     "bounds": [
+      60.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge",
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "found": {
+     "no_headings": "warning"
+    },
+    "labelled": [
+     "no_headings"
+    ],
+    "correct": [
+     "no_headings"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-other-candidate",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-scan-first-page",
+    "format": "pdf",
+    "engine": {
+     "score": 84.483,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "contact_details"
+     ]
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-render-mode-3",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-running-header",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-narrow-gutter",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-stored-line-by-line",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "columns_mixed"
+    ],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [
+     "column_order"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-chart-picture",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-outlines",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-rows",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-pale",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "low_contrast": "warning"
+    },
+    "labelled": [
+     "low_contrast"
+    ],
+    "correct": [
+     "low_contrast"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-overlap",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {},
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "overlap"
+    ],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-no-spaces",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "missing_spaces"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "missing_spaces"
+     ],
+     "open": []
+    },
+    "found": {
+     "missing_spaces": "fail"
+    },
+    "labelled": [
+     "missing_spaces"
+    ],
+    "correct": [
+     "missing_spaces"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "missing_spaces"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-lost-ligatures",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "lost_characters"
+    ],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [
+     "unmapped_text"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-word-photo",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-header-section",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "content_in_header": "warning"
+    },
+    "labelled": [
+     "content_in_header"
+    ],
+    "correct": [
+     "content_in_header"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-footer-number",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-word-art",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_graphics": "fail"
+    },
+    "labelled": [
+     "text_in_graphics"
+    ],
+    "correct": [
+     "text_in_graphics"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_graphics"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-tiny-white",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-own-headings",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.6,
+     "bounds": [
+      60.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge",
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "found": {
+     "uncommon_heading": "warning"
+    },
+    "labelled": [
+     "uncommon_heading"
+    ],
+    "correct": [
+     "uncommon_heading"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-soft-hyphens",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "special_characters"
+    ],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-years-only",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-truncated",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": null,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "file_damaged": "fail"
+    },
+    "labelled": [
+     "file_damaged"
+    ],
+    "correct": [
+     "file_damaged"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "file_damaged"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/test/sec-broken-words",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "broken_words"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "broken_words"
+     ],
+     "open": []
+    },
+    "found": {
+     "broken_words": "fail"
+    },
+    "labelled": [
+     "broken_words"
+    ],
+    "correct": [
+     "broken_words"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "broken_words"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-doubled-text",
+    "format": "pdf",
+    "engine": {
+     "score": 96.765,
+     "status": "incomplete",
+     "coverage": 0.8833,
+     "bounds": [
+      85.476,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "duplicate_text": "fail",
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "duplicate_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-dates-reversed",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "date_order": "warning"
+    },
+    "labelled": [
+     "date_order"
+    ],
+    "correct": [
+     "date_order"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-no-contact",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "contact_missing": "warning"
+    },
+    "labelled": [
+     "contact_missing"
+    ],
+    "correct": [
+     "contact_missing"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-bar-chart-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-dots-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-scan-second-page",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-overlap",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-typography",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-chart-in-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-pie-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-line-chart-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-drawing-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "text_as_outlines"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-landscape-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-portrait-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-tilted",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-with-photo",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-text-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-text-then-scan",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-text-chart-scan",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-few-lines",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-paragraph-over-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-half-covered-line",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-large-over-small",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-fine-typography",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-slanted-stamp",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "column_order"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "warning",
+     "low_contrast": "warning"
+    },
+    "labelled": [],
+    "correct": [],
+    "false": [
+     "columns_mixed",
+     "low_contrast"
+    ],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-two-layers",
+    "format": "pdf",
+    "engine": {
+     "score": 96.765,
+     "status": "incomplete",
+     "coverage": 0.8833,
+     "bounds": [
+      85.476,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "duplicate_text": "fail",
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "duplicate_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-scan-and-mixed-columns",
+    "format": "pdf",
+    "engine": {
+     "score": 76.667,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages",
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 76.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      76.667,
+      76.667
+     ],
+     "broken": [
+      "scanned_pages",
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail",
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "correct": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-other-candidate",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-other-employer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-soft-hyphens",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "special_characters": "warning"
+    },
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [
+     "special_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-stored-line-by-line",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "columns_mixed"
+    ],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [
+     "column_order"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-lost-letters",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "lost_characters"
+    ],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [
+     "unmapped_text"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-text-on-gradient",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-skills-as-picture",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [
+     "scanned_pages"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "ORD-001",
+     "ORD-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/corrected/support-soft-hyphens-corrected-1",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "special_characters": "warning"
+    },
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [
+     "special_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   }
+  ],
+  "new": [
+   {
+    "document": "compatibility_v1/development/pharm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-all",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-second-page",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-scan-with-text-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/pharm-outlines",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/development/elec-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-narrow-gutter",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-random-drawing-order",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "stored_order": "warning"
+    },
+    "labelled": [
+     "stored_order"
+    ],
+    "correct": [
+     "stored_order"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-white-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/elec-banner-photo",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-word-plain",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-contact-in-header",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "content_in_header": "warning"
+    },
+    "labelled": [
+     "content_in_header"
+    ],
+    "correct": [
+     "content_in_header"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-nested-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "nested_tables": "warning"
+    },
+    "labelled": [
+     "nested_tables"
+    ],
+    "correct": [
+     "nested_tables"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-skills-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-smart-art",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_graphics": "fail"
+    },
+    "labelled": [
+     "text_in_graphics"
+    ],
+    "correct": [
+     "text_in_graphics"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_graphics"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-hidden-runs",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/chef-box-remark",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-dates-right",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-wrong-encoding",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "wrong_encoding"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "wrong_encoding"
+     ],
+     "open": []
+    },
+    "found": {
+     "wrong_encoding": "fail"
+    },
+    "labelled": [
+     "wrong_encoding"
+    ],
+    "correct": [
+     "wrong_encoding"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "wrong_encoding"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-short-years",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": [
+      96.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "date_format"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": [
+      96.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "date_format"
+     ]
+    },
+    "found": {
+     "date_format": "warning"
+    },
+    "labelled": [
+     "date_format"
+    ],
+    "correct": [
+     "date_format"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-e-mail-spelled",
+    "format": "pdf",
+    "engine": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "contact_details"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "contact_details"
+     ],
+     "open": []
+    },
+    "found": {
+     "contact_unreadable": "fail"
+    },
+    "labelled": [
+     "contact_unreadable"
+    ],
+    "correct": [
+     "contact_unreadable"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "contact_unreadable"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-double-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9714,
+     "bounds": [
+      97.143,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "duplicate_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9714,
+     "bounds": [
+      97.143,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "duplicate_text"
+     ]
+    },
+    "found": {
+     "duplicate_text": "warning"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/development/sales-date-block",
+    "format": "pdf",
+    "engine": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "detached_dates"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 96.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.667,
+      96.667
+     ],
+     "broken": [
+      "detached_dates"
+     ],
+     "open": []
+    },
+    "found": {
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "detached_dates"
+    ],
+    "correct": [
+     "detached_dates"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "detached_dates"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-other-seniority",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-no-employment",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-typed-spacing",
+    "format": "pdf",
+    "engine": {
+     "score": 96.639,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      82.143,
+      97.143
+     ],
+     "broken": [
+      "letter_spacing"
+     ],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "letter_spacing"
+     ],
+     "open": []
+    },
+    "found": {
+     "letter_spacing": "fail",
+     "no_headings": "warning"
+    },
+    "labelled": [
+     "letter_spacing"
+    ],
+    "correct": [
+     "letter_spacing"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "letter_spacing"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-off-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/pm-cut-at-edge",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "page_edge"
+     ]
+    },
+    "found": {
+     "clipped_text": "warning"
+    },
+    "labelled": [
+     "clipped_text"
+    ],
+    "correct": [
+     "clipped_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-browser",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-browser-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-ruled-table",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/fin-password",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": null,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "password_protected": "fail"
+    },
+    "labelled": [
+     "password_protected"
+    ],
+    "correct": [
+     "password_protected"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "password_protected"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/validation/fin-no-copy",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "copy_restricted": "warning"
+    },
+    "labelled": [
+     "copy_restricted"
+    ],
+    "correct": [
+     "copy_restricted"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-word-columns",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-layout-table",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.8333,
+     "bounds": [
+      83.333,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-section-in-box",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "text_in_boxes": "warning"
+    },
+    "labelled": [
+     "text_in_boxes"
+    ],
+    "correct": [
+     "text_in_boxes"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-footnote",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_notes"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_notes"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_notes": "fail"
+    },
+    "labelled": [
+     "text_in_notes"
+    ],
+    "correct": [
+     "text_in_notes"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_notes"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-link-only",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "contact_link_only": "warning"
+    },
+    "labelled": [
+     "contact_link_only"
+    ],
+    "correct": [
+     "contact_link_only"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/validation/social-lost-letters",
+    "format": "docx",
+    "engine": {
+     "score": 94.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      71.0,
+      96.0
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 96.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      96.0,
+      96.0
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "lost_characters": "fail"
+    },
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [
+     "lost_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/validation/social-no-headings",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.6,
+     "bounds": [
+      60.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge",
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "found": {
+     "no_headings": "warning"
+    },
+    "labelled": [
+     "no_headings"
+    ],
+    "correct": [
+     "no_headings"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-other-candidate",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-scan-first-page",
+    "format": "pdf",
+    "engine": {
+     "score": 84.483,
+     "status": "incomplete",
+     "coverage": 0.9667,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "contact_details"
+     ]
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-render-mode-3",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/arch-running-header",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-narrow-gutter",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-stored-line-by-line",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-chart-picture",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/research-outlines",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-rows",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-sidebar",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-browser-pale",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "low_contrast": "warning"
+    },
+    "labelled": [
+     "low_contrast"
+    ],
+    "correct": [
+     "low_contrast"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-overlap",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {},
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "overlap"
+    ],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-no-spaces",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "missing_spaces"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "missing_spaces"
+     ],
+     "open": []
+    },
+    "found": {
+     "missing_spaces": "fail"
+    },
+    "labelled": [
+     "missing_spaces"
+    ],
+    "correct": [
+     "missing_spaces"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "missing_spaces"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/design-lost-ligatures",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "lost_characters"
+    ],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [
+     "unmapped_text"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-word-photo",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-header-section",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "content_in_header": "warning"
+    },
+    "labelled": [
+     "content_in_header"
+    ],
+    "correct": [
+     "content_in_header"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-footer-number",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-word-art",
+    "format": "docx",
+    "engine": {
+     "score": 86.667,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      65.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 90.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      90.0,
+      90.0
+     ],
+     "broken": [
+      "text_in_graphics"
+     ],
+     "open": []
+    },
+    "found": {
+     "text_in_graphics": "fail"
+    },
+    "labelled": [
+     "text_in_graphics"
+    ],
+    "correct": [
+     "text_in_graphics"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "text_in_graphics"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-tiny-white",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "hidden_text": "warning"
+    },
+    "labelled": [
+     "hidden_text"
+    ],
+    "correct": [
+     "hidden_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-own-headings",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.6,
+     "bounds": [
+      60.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge",
+      "section_headings"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "section_headings"
+     ]
+    },
+    "found": {
+     "uncommon_heading": "warning"
+    },
+    "labelled": [
+     "uncommon_heading"
+    ],
+    "correct": [
+     "uncommon_heading"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/support-soft-hyphens",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "special_characters"
+    ],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-years-only",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-truncated",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": null,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": null,
+     "status": "unavailable",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "file_damaged": "fail"
+    },
+    "labelled": [
+     "file_damaged"
+    ],
+    "correct": [
+     "file_damaged"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "file_damaged"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v1/test/sec-broken-words",
+    "format": "pdf",
+    "engine": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "broken_words"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "broken_words"
+     ],
+     "open": []
+    },
+    "found": {
+     "broken_words": "fail"
+    },
+    "labelled": [
+     "broken_words"
+    ],
+    "correct": [
+     "broken_words"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "broken_words"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-doubled-text",
+    "format": "pdf",
+    "engine": {
+     "score": 96.765,
+     "status": "incomplete",
+     "coverage": 0.8833,
+     "bounds": [
+      85.476,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "duplicate_text": "fail",
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "duplicate_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-dates-reversed",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "date_order": "warning"
+    },
+    "labelled": [
+     "date_order"
+    ],
+    "correct": [
+     "date_order"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v1/test/sec-no-contact",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "contact_missing": "warning"
+    },
+    "labelled": [
+     "contact_missing"
+    ],
+    "correct": [
+     "contact_missing"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-bar-chart-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-dots-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-scan-second-page",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-overlap",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/development/pharm-typography",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-chart-in-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-pie-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-line-chart-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-drawing-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "text_as_outlines"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-landscape-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/arch-portrait-page",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-tilted",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-with-photo",
+    "format": "pdf",
+    "engine": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 0.3286,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": [
+      "column_order",
+      "overlapping_text",
+      "page_edge",
+      "table_text",
+      "broken_words",
+      "duplicate_text",
+      "letter_spacing",
+      "missing_spaces",
+      "unmapped_text",
+      "wrong_encoding",
+      "section_headings",
+      "contact_details",
+      "date_format",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": null,
+     "status": "insufficient_information",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "text_as_outlines"
+     ],
+     "open": []
+    },
+    "found": {
+     "no_readable_text": "fail"
+    },
+    "labelled": [
+     "no_readable_text"
+    ],
+    "correct": [
+     "no_readable_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "no_readable_text"
+    ],
+    "missed_failures": [
+     "text_as_outlines"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": []
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-text-layer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "GRA-001",
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-text-then-scan",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-text-chart-scan",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/support-scan-few-lines",
+    "format": "pdf",
+    "engine": {
+     "score": 85.0,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail"
+    },
+    "labelled": [
+     "scanned_page"
+    ],
+    "correct": [
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-paragraph-over-text",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-half-covered-line",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-large-over-small",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text"
+     ]
+    },
+    "found": {
+     "overlap": "warning"
+    },
+    "labelled": [
+     "overlap"
+    ],
+    "correct": [
+     "overlap"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-fine-typography",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-slanted-stamp",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.9167,
+     "bounds": [
+      91.667,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "column_order"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "warning",
+     "low_contrast": "warning"
+    },
+    "labelled": [],
+    "correct": [],
+    "false": [
+     "columns_mixed",
+     "low_contrast"
+    ],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-two-layers",
+    "format": "pdf",
+    "engine": {
+     "score": 96.765,
+     "status": "incomplete",
+     "coverage": 0.8833,
+     "bounds": [
+      85.476,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": [
+      "overlapping_text",
+      "detached_dates"
+     ]
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "duplicate_text"
+     ],
+     "open": []
+    },
+    "found": {
+     "duplicate_text": "fail",
+     "detached_dates": "fail"
+    },
+    "labelled": [
+     "duplicate_text"
+    ],
+    "correct": [
+     "duplicate_text"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "duplicate_text"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/design-scan-and-mixed-columns",
+    "format": "pdf",
+    "engine": {
+     "score": 76.667,
+     "status": "incomplete",
+     "coverage": 1.0,
+     "bounds": null,
+     "broken": [
+      "scanned_pages",
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 76.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      76.667,
+      76.667
+     ],
+     "broken": [
+      "scanned_pages",
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "scanned_page": "fail",
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "correct": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed",
+     "scanned_page"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-plain",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-other-candidate",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-other-employer",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-soft-hyphens",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "special_characters": "warning"
+    },
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [
+     "special_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-stored-line-by-line",
+    "format": "pdf",
+    "engine": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "by_hand": {
+     "score": 91.667,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      91.667,
+      91.667
+     ],
+     "broken": [
+      "column_order"
+     ],
+     "open": []
+    },
+    "found": {
+     "columns_mixed": "fail"
+    },
+    "labelled": [
+     "columns_mixed"
+    ],
+    "correct": [
+     "columns_mixed"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [
+     "columns_mixed"
+    ],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-lost-letters",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 97.143,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      97.143,
+      97.143
+     ],
+     "broken": [
+      "unmapped_text"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [
+     "lost_characters"
+    ],
+    "correct": [],
+    "false": [],
+    "missed": [
+     "lost_characters"
+    ],
+    "labelled_concrete": [
+     "lost_characters"
+    ],
+    "missed_failures": [
+     "unmapped_text"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-text-on-gradient",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/heldout/fin-skills-as-picture",
+    "format": "pdf",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.85,
+     "bounds": [
+      85.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "scanned_pages"
+     ]
+    },
+    "by_hand": {
+     "score": 85.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      85.0,
+      85.0
+     ],
+     "broken": [
+      "scanned_pages"
+     ],
+     "open": []
+    },
+    "found": {},
+    "labelled": [],
+    "correct": [],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [
+     "scanned_pages"
+    ],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "HID-001",
+     "LYT-002",
+     "LYT-003",
+     "TYP-001"
+    ]
+   },
+   {
+    "document": "compatibility_v2/corrected/support-soft-hyphens-corrected-1",
+    "format": "docx",
+    "engine": {
+     "score": 100.0,
+     "status": "incomplete",
+     "coverage": 0.75,
+     "bounds": [
+      75.0,
+      100.0
+     ],
+     "broken": [],
+     "open": [
+      "overlapping_text",
+      "page_edge"
+     ]
+    },
+    "by_hand": {
+     "score": 100.0,
+     "status": "computed",
+     "coverage": 1.0,
+     "bounds": [
+      100.0,
+      100.0
+     ],
+     "broken": [],
+     "open": []
+    },
+    "found": {
+     "special_characters": "warning"
+    },
+    "labelled": [
+     "special_characters"
+    ],
+    "correct": [
+     "special_characters"
+    ],
+    "false": [],
+    "missed": [],
+    "labelled_concrete": [],
+    "missed_failures": [],
+    "false_deductions": [],
+    "passed_with_open_checks": [
+     "TYP-001"
+    ]
+   }
+  ]
+ }
+}

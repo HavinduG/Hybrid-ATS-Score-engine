@@ -1,0 +1,76 @@
+## test-pair-1
+[job]
+Payroll Officer
+
+You must know Excel and payroll inside out. For our branches abroad you will also need SAP. It would please us if you had used Power BI.
+[reference]
+Excel and payroll are required => confirmed, confirmed
+SAP is required if you work for our branches abroad => not_evidenced
+Power BI is preferred => insufficient_information
+[cv]
+Tara Example
+Summary
+Payroll officer with a head for figures.
+Experience
+Payroll Officer, Hill Insurance Ltd, 2018 - present
+- Run the monthly payroll for 240 people
+- Built the overtime sheets in Excel
+- Read the Power BI figures that head office sends round
+## test-pair-2
+[job]
+Cloud Engineer
+
+Non-negotiable
+- Linux
+- Terraform
+Sweeteners
+- Docker
+[reference]
+Linux is required => confirmed
+Terraform is required => insufficient_information
+Docker is preferred => not_evidenced
+[cv]
+Emil Example
+Experience
+Systems Administrator, Cedar Networks Ltd, 2017 - present
+- Patch and monitor seventy Linux servers
+- An outside firm wrote the Terraform files we rely on
+- Containers were never on the menu; Docker is new ground for me
+## test-pair-3
+[job]
+Web Developer
+
+Requirements
+- React
+- PHP, but solely for the maintenance of older sites
+Good but not needed
+- Figma
+[reference]
+React is required => confirmed
+PHP is required if older sites are maintained => not_evidenced
+Figma is preferred => confirmed
+[cv]
+Yara Example
+Experience
+Frontend Developer, Alder Software Ltd, 2019 - present
+- Rewrote the booking pages in React
+- Drew every screen in Figma before it was built
+## test-pair-4
+[job]
+Data Analyst
+
+Requirements
+- SQL
+- Python or R
+Things we like
+- Tableau
+[reference]
+SQL is required => confirmed
+Python or R is required => not_evidenced, not_evidenced
+Tableau is preferred => partial
+[cv]
+Leon Example
+Experience
+Data Analyst, Wren Foods Ltd, 2020 - present
+- Answer questions from sales with SQL
+- Lent a colleague a hand with Tableau charts now and then

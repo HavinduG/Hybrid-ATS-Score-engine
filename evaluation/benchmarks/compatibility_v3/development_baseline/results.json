@@ -1,0 +1,2433 @@
+{
+ "split": "development",
+ "versions": {
+  "parsing": "1.1.0",
+  "compatibility": "1.1.0",
+  "scoring": "2.5.0"
+ },
+ "summary": {
+  "documents": 26,
+  "without_a_problem": 15,
+  "parsing": {
+   "documents": 19,
+   "character_accuracy": {
+    "hits": 19460,
+    "of": 19505,
+    "percent": 99.8,
+    "interval_95": [
+     99.7,
+     99.8
+    ]
+   },
+   "character_error_rate": 0.01179,
+   "word_error_rate": 0.02952,
+   "completeness_mean": 0.9952,
+   "order_pairs": {
+    "hits": 11297,
+    "of": 11297,
+    "percent": 100.0,
+    "interval_95": [
+     100.0,
+     100.0
+    ]
+   },
+   "documents_in_order": {
+    "hits": 24,
+    "of": 24,
+    "percent": 100.0,
+    "interval_95": [
+     86.2,
+     100.0
+    ]
+   },
+   "sections_recognised": {
+    "hits": 107,
+    "of": 113,
+    "percent": 94.7,
+    "interval_95": [
+     88.9,
+     97.5
+    ]
+   },
+   "worst": [
+    [
+     "chef-word-hidden",
+     0.0763
+    ],
+    [
+     "pharm-covered",
+     0.0623
+    ],
+    [
+     "chef-word-box",
+     0.0505
+    ],
+    [
+     "pharm-tracked",
+     0.0449
+    ],
+    [
+     "pharm-plain",
+     0.0
+    ]
+   ]
+  },
+  "demonstrated": {
+   "precision": 0.5,
+   "recall": 0.2857,
+   "f1": 0.3636,
+   "tp": 2,
+   "fp": 2,
+   "fn": 5,
+   "precision_interval": [
+    15.0,
+    85.0
+   ],
+   "recall_interval": [
+    8.2,
+    64.1
+   ]
+  },
+  "all_findings": {
+   "precision": 0.5714,
+   "recall": 0.3636,
+   "f1": 0.4444,
+   "tp": 4,
+   "fp": 3,
+   "fn": 7,
+   "precision_interval": [
+    25.0,
+    84.2
+   ],
+   "recall_interval": [
+    15.2,
+    64.6
+   ]
+  },
+  "critical": {
+   "hits": 0,
+   "of": 0,
+   "percent": null,
+   "interval_95": null
+  },
+  "per_problem": {
+   "broken_words": {
+    "missed": 1
+   },
+   "columns_mixed": {
+    "missed": 1
+   },
+   "hidden_text": {
+    "missed": 1,
+    "found": 1
+   },
+   "letter_spacing": {
+    "false": 2,
+    "found": 1
+   },
+   "lost_characters": {
+    "missed": 1
+   },
+   "missing_spaces": {
+    "missed": 1
+   },
+   "no_headings": {
+    "false": 1
+   },
+   "overlap": {
+    "missed": 1
+   },
+   "text_in_boxes": {
+    "found": 1
+   },
+   "text_in_notes": {
+    "found": 1
+   },
+   "wrong_encoding": {
+    "missed": 1
+   }
+  },
+  "missed_failures": [
+   "pharm-rows-narrow: columns_mixed",
+   "pharm-lost-blank: lost_characters",
+   "pharm-pieces: broken_words",
+   "pharm-glued: missing_spaces",
+   "pharm-shifted: wrong_encoding"
+  ],
+  "false_failures": [
+   "pharm-tracked: letter_spacing",
+   "pharm-grades: letter_spacing"
+  ],
+  "missed": [
+   "pharm-rows-narrow: columns_mixed",
+   "pharm-covered: hidden_text",
+   "pharm-half-covered: overlap",
+   "pharm-lost-blank: lost_characters",
+   "pharm-pieces: broken_words",
+   "pharm-glued: missing_spaces",
+   "pharm-shifted: wrong_encoding"
+  ],
+  "false_findings": [
+   "pharm-tracked: letter_spacing",
+   "pharm-tracked: no_headings",
+   "pharm-grades: letter_spacing"
+  ],
+  "side_effects": [
+   "pharm-typed-spacing: no_headings"
+  ],
+  "clean_documents_with_a_finding": [
+   "pharm-tracked",
+   "pharm-grades"
+  ],
+  "answers": {
+   "hits": 7,
+   "of": 13,
+   "percent": 53.8,
+   "interval_95": [
+    29.1,
+    76.8
+   ]
+  },
+  "answers_wrong": [
+   "pharm-covered: HID-001 pass",
+   "pharm-tracked: TYP-003 fail",
+   "pharm-tracked: STR-001 warning",
+   "pharm-work-picture: GRA-001 pass",
+   "pharm-certificate-picture: GRA-001 pass",
+   "chef-word-card: GRA-001 pass"
+  ],
+  "evidence": {
+   "hits": 16,
+   "of": 16,
+   "percent": 100.0,
+   "interval_95": [
+    80.6,
+    100.0
+   ]
+  },
+  "repeatable": {
+   "hits": 26,
+   "of": 26,
+   "percent": 100.0,
+   "interval_95": [
+    87.1,
+    100.0
+   ]
+  },
+  "one_issue_per_cause": {
+   "hits": 26,
+   "of": 26,
+   "percent": 100.0,
+   "interval_95": [
+    87.1,
+    100.0
+   ]
+  },
+  "scores": {
+   "with_a_score": 26,
+   "by_hand_with_a_score": 26,
+   "compared": 26,
+   "mean_absolute_difference": 1.147,
+   "largest_difference": 8.333,
+   "too_high": 5,
+   "too_low": 4,
+   "of_100": 22,
+   "of_100_by_hand": 19,
+   "of_100_incomplete": 7,
+   "of_100_with_a_missed_failure": [
+    "pharm-rows-narrow",
+    "pharm-lost-blank",
+    "pharm-pieces",
+    "pharm-glued",
+    "pharm-shifted"
+   ],
+   "coverage_mean": 0.9141,
+   "bounds_width_mean": 8.59,
+   "clean_below_100": [
+    "pharm-tracked: 96.639",
+    "pharm-grades: 97.143"
+   ],
+   "differences": [
+    [
+     "pharm-rows-narrow",
+     8.33
+    ],
+    [
+     "pharm-tracked",
+     -3.36
+    ],
+    [
+     "pharm-typed-spacing",
+     -0.5
+    ],
+    [
+     "pharm-grades",
+     -2.86
+    ],
+    [
+     "pharm-lost-blank",
+     2.86
+    ],
+    [
+     "pharm-pieces",
+     2.86
+    ],
+    [
+     "pharm-glued",
+     2.86
+    ],
+    [
+     "pharm-shifted",
+     2.86
+    ],
+    [
+     "chef-word-note",
+     -3.33
+    ]
+   ]
+  }
+ },
+ "documents": [
+  {
+   "doc_id": "pharm-plain",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-halves",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "two columns"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-rows-wide",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "columns stored line by line, clear space"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-rows-narrow",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "columns_mixed"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "columns_mixed"
+   ],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 5,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 91.667,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     91.667,
+     91.667
+    ],
+    "broken": [
+     "column_order"
+    ],
+    "open": []
+   },
+   "characters": 988,
+   "character_errors": 681,
+   "character_misses": 0,
+   "words": 125,
+   "word_errors": 105,
+   "completeness": 1.0,
+   "order_pairs": 325,
+   "order_right": 325,
+   "segments_found": 26,
+   "segments": 30
+  },
+  {
+   "doc_id": "pharm-period-table",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "unruled table"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 5,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 988,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 125,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 406,
+   "order_right": 406,
+   "segments_found": 29,
+   "segments": 30
+  },
+  {
+   "doc_id": "pharm-covered",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "hidden_text"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [
+    "HID-001 pass"
+   ],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-half-covered",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "overlap"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9167,
+    "bounds": [
+     91.667,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text"
+    ]
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-marker",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "marker",
+    "underline"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-tracked",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "letter spacing setting"
+   ],
+   "limit": [],
+   "found": {
+    "letter_spacing": "fail",
+    "no_headings": "warning"
+   },
+   "correct": [],
+   "false": [
+    "letter_spacing",
+    "no_headings"
+   ],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "letter_spacing"
+   ],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [
+    "TYP-003 fail",
+    "STR-001 warning"
+   ],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "certifications",
+    "education",
+    "experience",
+    "languages",
+    "skills",
+    "summary"
+   ],
+   "sections": 6,
+   "evidence": 6,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.639,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     82.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": [
+     "section_headings"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 49,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 55,
+   "completeness": 0.9556,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-typed-spacing",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "letter_spacing": "fail",
+    "no_headings": "warning"
+   },
+   "correct": [
+    "letter_spacing"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [
+    "no_headings"
+   ],
+   "concrete_correct": [
+    "letter_spacing"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "certifications",
+    "education",
+    "experience",
+    "languages",
+    "skills",
+    "summary"
+   ],
+   "sections": 6,
+   "evidence": 6,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 96.639,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     82.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": [
+     "section_headings"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": []
+   },
+   "characters": 1141,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 184,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-grades",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "single letters"
+   ],
+   "limit": [],
+   "found": {
+    "letter_spacing": "fail"
+   },
+   "correct": [],
+   "false": [
+    "letter_spacing"
+   ],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [
+    "letter_spacing"
+   ],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "letter_spacing"
+    ],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1159,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 151,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 561,
+   "order_right": 561,
+   "segments_found": 34,
+   "segments": 35
+  },
+  {
+   "doc_id": "pharm-lost-blank",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "lost_characters"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "lost_characters"
+   ],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "unmapped_text"
+    ],
+    "open": []
+   },
+   "characters": 1188,
+   "character_errors": 20,
+   "character_misses": 20,
+   "words": 149,
+   "word_errors": 15,
+   "completeness": 0.9396,
+   "order_pairs": 496,
+   "order_right": 496,
+   "segments_found": 32,
+   "segments": 35
+  },
+  {
+   "doc_id": "pharm-pieces",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "broken_words"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "broken_words"
+   ],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "broken_words"
+    ],
+    "open": []
+   },
+   "characters": 1122,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 165,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-glued",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "missing_spaces"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "missing_spaces"
+   ],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "missing_spaces"
+    ],
+    "open": []
+   },
+   "characters": 1064,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 107,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-shifted",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": true,
+   "layout": false,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [
+    "wrong_encoding"
+   ],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [
+    "wrong_encoding"
+   ],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [
+    "certifications",
+    "education",
+    "experience",
+    "languages",
+    "skills",
+    "summary"
+   ],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.8167,
+    "bounds": [
+     81.667,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "section_headings",
+     "date_format"
+    ]
+   },
+   "by_hand": {
+    "score": 97.143,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     97.143,
+     97.143
+    ],
+    "broken": [
+     "wrong_encoding"
+    ],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 873,
+   "character_misses": 846,
+   "words": 135,
+   "word_errors": 118,
+   "completeness": 0.1259,
+   "order_pairs": 1,
+   "order_right": 1,
+   "segments_found": 2,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-work-picture",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 3,
+   "answers_wrong": [
+    "GRA-001 pass"
+   ],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-certificate-picture",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 3,
+   "answers_wrong": [
+    "GRA-001 pass"
+   ],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.85,
+    "bounds": [
+     85.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-portrait",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "photo"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "pharm-chart",
+   "format": "pdf",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "chart"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "LYT-002": [
+     "covered_text"
+    ],
+    "LYT-003": [
+     "covered_text"
+    ],
+    "ORD-001": [
+     "columns_stored_as_lines"
+    ],
+    "ORD-003": [
+     "columns_stored_as_lines"
+    ],
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ],
+    "HID-001": [
+     "covered_text"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 1092,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 135,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 528,
+   "order_right": 528,
+   "segments_found": 33,
+   "segments": 34
+  },
+  {
+   "doc_id": "chef-word-plain",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-card",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 2,
+   "answers_wrong": [
+    "GRA-001 pass"
+   ],
+   "passed_with_open_checks": {
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.9,
+    "bounds": [
+     90.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "scanned_pages"
+    ]
+   },
+   "characters": 891,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-photo",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "photo"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 1,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "GRA-001": [
+     "text_in_pictures"
+    ],
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-box",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_boxes": "warning"
+   },
+   "correct": [
+    "text_in_boxes"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 45,
+   "character_misses": 45,
+   "words": 130,
+   "word_errors": 6,
+   "completeness": 0.9538,
+   "order_pairs": 351,
+   "order_right": 351,
+   "segments_found": 27,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-note",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": true,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "text_in_notes": "fail"
+   },
+   "correct": [
+    "text_in_notes"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [
+    "text_in_notes"
+   ],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 86.667,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     65.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_notes"
+    ],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 90.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     90.0,
+     90.0
+    ],
+    "broken": [
+     "text_in_notes"
+    ],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-hidden",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": false,
+   "controls": [],
+   "limit": [],
+   "found": {
+    "hidden_text": "warning"
+   },
+   "correct": [
+    "hidden_text"
+   ],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 1,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 68,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 7,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  },
+  {
+   "doc_id": "chef-word-columns",
+   "format": "docx",
+   "status": "complete",
+   "changes_text": false,
+   "layout": true,
+   "clean": true,
+   "controls": [
+    "two columns"
+   ],
+   "limit": [],
+   "found": {},
+   "correct": [],
+   "false": [],
+   "missed": [],
+   "side_effects": [],
+   "concrete_correct": [],
+   "concrete_missed": [],
+   "false_failures": [],
+   "critical": [],
+   "answers": 0,
+   "answers_wrong": [],
+   "passed_with_open_checks": {
+    "TYP-001": [
+     "lost_letters"
+    ]
+   },
+   "sections_missing": [],
+   "sections": 6,
+   "evidence": 0,
+   "evidence_errors": [],
+   "repeatable": true,
+   "causes": true,
+   "score": {
+    "score": 100.0,
+    "status": "incomplete",
+    "coverage": 0.75,
+    "bounds": [
+     75.0,
+     100.0
+    ],
+    "broken": [],
+    "open": [
+     "overlapping_text",
+     "page_edge"
+    ]
+   },
+   "by_hand": {
+    "score": 100.0,
+    "status": "computed",
+    "coverage": 1.0,
+    "bounds": [
+     100.0,
+     100.0
+    ],
+    "broken": [],
+    "open": []
+   },
+   "characters": 891,
+   "character_errors": 0,
+   "character_misses": 0,
+   "words": 130,
+   "word_errors": 0,
+   "completeness": 1.0,
+   "order_pairs": 378,
+   "order_right": 378,
+   "segments_found": 28,
+   "segments": 30
+  }
+ ],
+ "python": "3.13.1",
+ "exposed": true
+}

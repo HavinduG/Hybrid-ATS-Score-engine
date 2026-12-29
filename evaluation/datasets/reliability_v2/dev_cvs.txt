@@ -1,0 +1,130 @@
+@@ CV-A01 | civil engineering | pdf
+Ruwan Example
+Skills
+=S skills
+Python, SQL, Docker
+=K Python; SQL; Docker
+AutoCAD
+=K AutoCAD
+Project management
+=K Project Management
+Docker (since May 2021), Java (2 years), Excel
+=K Java; Microsoft Excel
+Experience
+=S experience
+Site Engineer
+=J Site Engineer | Oak Construction Ltd | 2019-01 | 2021-03
+Oak Construction Ltd
+Jan 2019 - Mar 2021
+Junior Site Engineer
+=J Junior Site Engineer | Pine Builders Ltd | 2016 | 2018
+Pine Builders Ltd
+2016 - 2018
+Education
+=S education
+Civil Engineering, Bachelor of Engineering, Southmere University, 2012 - 2015
+=E bachelor | Civil Engineering | Southmere University | completed
+@@ CV-A02 | sales | text
+Nadia Example
+
+Experience
+
+2019 - 2022
+Sales Executive
+=J Sales Executive | Orchard Foods Ltd | 2019 | 2022
+Orchard Foods Ltd
+2015 - 2019
+Sales Assistant
+=J Sales Assistant | Bright Stores Ltd | 2015 | 2019
+Bright Stores Ltd
+
+Education
+Working towards a Diploma in Marketing, Lakeside College
+=E diploma | Marketing | Lakeside College | ongoing
+
+Certifications
+Salesforce Administrator, booked for March 2027
+=C Salesforce Administrator | in_progress
+@@ CV-A03 | accounting | text
+Mei Example
+
+Summary
+Accountant who holds the ACCA qualification and passed the CIMA certificate level exams in 2018. I completed a diploma in banking at Lakeside College in 2012.
+=C ACCA | completed
+=C CIMA certificate level | exam_passed
+=E diploma | banking | Lakeside College | completed
+
+Experience
+
+Harrow Audit Partners, London
+Senior Accountant, 2019 - present
+=J Senior Accountant | Harrow Audit Partners | 2019 | now
+Accountant, 2016 - 2019
+=J Accountant | Harrow Audit Partners | 2016 | 2019
+- Prepared year-end files
+Audit Trainee, Mill & Co Ltd, until 2016
+=J Audit Trainee | Mill & Co Ltd | - | 2016
+- Tested samples
+@@ CV-A04 | healthcare | text
+Tomas Example
+
+Employment
+Greenfield Hospital
+Staff Nurse
+March 2020 to date
+Leeds
+=J Staff Nurse | Greenfield Hospital | 2020-03 | now
+Riverside Clinic
+Nursing Assistant
+June 2017 - February 2020
+York
+=J Nursing Assistant | Riverside Clinic | 2017-06 | 2020-02
+
+Education
+Nursing (BSc), Northfield University
+=E bachelor | Nursing | Northfield University | unknown
+
+Licences
+Basic Life Support - renewal overdue since 2023
+=C Basic Life Support | expired
+NMC registration (current)
+=C NMC registration | completed
+@@ CV-A05 | software engineering | text
+Lena Example
+
+Profile
+Developer with a First in Computer Science from Greystone University (2014).
+=E bachelor | Computer Science | Greystone University | completed
+
+Work history
+Lead Developer | Alder Software | 2021 - now
+=J Lead Developer | Alder Software | 2021 | now
+Promoted from Developer (2018 - 2021)
+=J Developer | Alder Software | 2018 | 2021
+Developer, Birch Systems, 2014 - 2018
+=J Developer | Birch Systems | 2014 | 2018
+
+Courses and certificates
+Docker for Beginners (online course, 2020)
+=C Docker for Beginners | training_course
+CKAD exam failed in 2022, resit planned
+=C CKAD | unknown
+@@ CV-A06 | administration | docx
+Omar Example
+Key Skills
+Word, Excel and Outlook
+=K Microsoft Word; Microsoft Excel; Microsoft Outlook
+Data entry | Records management
+=K Data Entry; Records Management
+Experience
+Office Administrator
+=J Office Administrator | Hill Insurance Ltd | 2017-09 | 2023-08
+Hill Insurance Ltd, Kandy
+September 2017 - August 2023
+Volunteer Receptionist
+=J Volunteer Receptionist | Kandy Youth Centre | 2016 | 2016
+Kandy Youth Centre
+2016
+Education
+Left a BA in English at Harrow University after the second year
+=E bachelor | English | Harrow University | incomplete

@@ -1,0 +1,35 @@
+{
+ "endpoint": "POST /api/v1/scoring/analyze on 127.0.0.1, parser in its own process, 6 alternating requests",
+ "results": {
+  "PDF, small (1 page)": {
+   "before": {
+    "median_ms": 1089,
+    "max_ms": 1099
+   },
+   "new": {
+    "median_ms": 1095,
+    "max_ms": 1305
+   }
+  },
+  "PDF, large (15 pages)": {
+   "before": {
+    "median_ms": 1903,
+    "max_ms": 1949
+   },
+   "new": {
+    "median_ms": 1854,
+    "max_ms": 2238
+   }
+  },
+  "DOCX, small": {
+   "before": {
+    "median_ms": 944,
+    "max_ms": 953
+   },
+   "new": {
+    "median_ms": 950,
+    "max_ms": 980
+   }
+  }
+ }
+}

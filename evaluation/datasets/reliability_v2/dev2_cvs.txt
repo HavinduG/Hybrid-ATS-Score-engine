@@ -1,0 +1,74 @@
+@@ CV-E01 | logistics | text
+Kasun Example
+
+Employment history
+Warehouse Supervisor, Finch Logistics PLC (since March 2022)
+=J Warehouse Supervisor | Finch Logistics PLC | 2022-03 | now
+Forklift Operator, same company (2019 - March 2022)
+=J Forklift Operator | Finch Logistics PLC | 2019 | 2022-03
+Store Assistant at Wren Foods Ltd, till August 2019
+=J Store Assistant | Wren Foods Ltd | - | 2019-08
+
+Education
+Vocational qualification: NVQ Level 3 in Logistics (awarded 2018)
+=E vocational | Logistics | - | completed
+
+Skills
+SAP | Excel | Inventory management
+=K SAP; Microsoft Excel; Inventory Management
+@@ CV-E02 | software engineering | pdf
+Dilini Example
+Skills
+Java, Spring Boot
+=K Java; Spring Boot
+Docker, Kubernetes
+=K Docker; Kubernetes
+Git
+=K Git
+Python (May 2019 to date), React, SQL
+=K React; SQL
+Work Experience
+Birch Systems
+Senior Developer
+2020 - 2024
+=J Senior Developer | Birch Systems | 2020 | 2024
+Developer
+2017 - 2020
+=J Developer | Birch Systems | 2017 | 2020
+Education
+Greystone University, Computer Science (BSc), 2013 - 2017
+=E bachelor | Computer Science | Greystone University | completed
+@@ CV-E03 | finance | text
+Farah Example
+
+Profile
+Bookkeeper with an AAT qualification who is studying for the ACCA exams. I hold a degree in Economics from Harrow University.
+=C AAT | completed
+=C ACCA | in_progress
+
+Experience
+Bookkeeper - Hill Insurance Ltd - 2018 to 2023
+=J Bookkeeper | Hill Insurance Ltd | 2018 | 2023
+Office Junior - Mill & Co Ltd - 2015
+=J Office Junior | Mill & Co Ltd | 2015 | 2015
+
+Education
+Started an MBA at Redhill University in 2024, currently paused
+=E master | - | Redhill University | unknown
+@@ CV-E04 | healthcare | docx
+Nimal Example
+Career
+2021 to present: Staff Nurse, Riverside Clinic
+=J Staff Nurse | Riverside Clinic | 2021 | now
+2018 to 2021: Care Assistant, Greenfield Hospital
+=J Care Assistant | Greenfield Hospital | 2018 | 2021
+Certifications
+Basic Life Support (valid until March 2024)
+=C Basic Life Support | expired
+Advanced Life Support, awaiting result
+=C Advanced Life Support | in_progress
+Infection control workshop, 2022
+=C Infection control workshop | workshop
+Education
+Diploma in Nursing. Bayview College. Finished 2018.
+=E diploma | Nursing | Bayview College | completed

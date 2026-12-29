@@ -1,0 +1,219 @@
+@@ JD-A01 | cloud | text
+Cloud Support Engineer
+
+Requirements
+=S requirements
+- Terraform, whenever client requirements demand it
+=> skill | Terraform | required | cond=whenever client requirements demand it
+- If working remotely, Docker knowledge is required
+=> skill | Docker | required | depth=knowledge cond=If working remotely
+- Should you work on cloud projects, experience with AWS is needed
+=> skill | AWS | required | cond=Should you work on cloud projects
+- Linux, where applicable
+=> skill | Linux | required | cond=where applicable
+- Ansible or Helm, depending on the project
+=> skill | Ansible | required | cond=depending on the project
+=> skill | Helm | required | cond=depending on the project
+=G ANY(Ansible, Helm) | required
+- PowerShell where required by the assignment
+=> skill | PowerShell | required | cond=where required by the assignment
+- Subject to customer requirements: Microsoft Azure
+=> skill | Microsoft Azure | required | cond=Subject to customer requirements
+- For certain project assignments, Python and Bash
+=> skill | Python | required | cond=For certain project assignments
+=> skill | Bash | required | cond=For certain project assignments
+=G ALL(Python, Bash) | required
+- Git
+=> skill | Git | required
+@@ JD-A02 | logistics | text
+Freight Coordinator
+
+What you need
+=S requirements
+- When international travel is involved, a valid passport and fluent French
+=> other | passport | required | cond=When international travel is involved
+=> lang | French | required | cond=When international travel is involved
+- SAP is mandatory unless you are placed at the Galle depot
+=> skill | SAP | required | cond=unless you are placed at the Galle depot
+- Import and export documentation in the event that a shipment leaves the EU
+=> skill | Import and Export Documentation | required | cond=in the event that a shipment leaves the EU
+- As long as the night shift is running, a forklift licence is compulsory
+=> cert | forklift licence | required | cond=As long as the night shift is running
+- Inventory management (only for warehouse-based staff)
+=> skill | Inventory Management | required | cond=only for warehouse-based staff
+- Excel when preparing weekly reports
+=> skill | Microsoft Excel | required
+Extras
+=S preferred
+- Power BI
+=> skill | Power BI | preferred
+- German for the Hamburg accounts
+=> lang | German | preferred | cond=for the Hamburg accounts
+@@ JD-A03 | administration | text
+Office Manager
+Essentials
+=S requirements
+- Word, Excel and Outlook
+=> skill | Microsoft Word | required
+=> skill | Microsoft Excel | required
+=> skill | Microsoft Outlook | required
+=G ALL(Microsoft Word, Microsoft Excel, Microsoft Outlook) | required
+- Calendar management and minute taking
+=> skill | Calendar Management | required
+Could-haves
+=S preferred
+- PowerPoint/Canva
+=> skill | Microsoft PowerPoint | preferred
+=> skill | Canva | preferred
+=G ANY(Microsoft PowerPoint, Canva) | preferred
+- Payroll exposure
+=> skill | Payroll | preferred | depth=familiarity
+What would set you apart
+=S preferred
+- Xero
+=> skill | Xero | preferred
+@@ JD-A04 | software engineering | text
+Backend developer for a payments start-up
+
+We are a team of eight in Colombo and our platform runs on Kafka. You must be fluent in Go or Java, and you need solid SQL. Experience with Kubernetes would be helpful. We do not expect any knowledge of React. If you join the fraud squad, you will also need Python. A computer science degree is a nice extra, not a condition. At least three years of backend work. Remote work is possible.
+=> skill | Go | required
+=> skill | Java | required
+=G ANY(Go, Java) | required
+=> skill | SQL | required
+=> skill | Kubernetes | preferred
+=> skill | React | not_required
+=> skill | Python | required | cond=If you join the fraud squad
+=> edu | - | preferred
+=> exp | role:backend work | unspecified | min=36
+@@ JD-A05 | marketing | docx
+Content Marketer
+Must-haves
+=S requirements
+- Three years of content marketing
+=> exp | Content Marketing | required | min=36
+- SEO and copywriting
+=> skill | SEO | required
+=> skill | Copywriting | required
+=G ALL(SEO, Copywriting) | required
+- At least two of: Canva, Figma, Adobe Photoshop
+=> skill | Canva | required
+=> skill | Figma | required
+=> skill | Adobe Photoshop | required
+=G ANY2(Canva, Figma, Adobe Photoshop) | required
+Additional advantages
+=S preferred
+- Google Analytics or Looker, plus WordPress
+=> skill | Google Analytics | preferred
+=> skill | Looker | preferred
+=> skill | WordPress | preferred
+=G ALL(ANY(Google Analytics, Looker), WordPress) | preferred
+- Two years of email marketing
+=> exp | Email Marketing | preferred | min=24
+Beneficial skills
+=S preferred
+- HubSpot
+=> skill | HubSpot | preferred
+@@ JD-A06 | healthcare | text
+Community Nurse
+
+Desirable experience
+=S preferred
+- Wound care
+=> skill | Wound Care | preferred
+- Phlebotomy is essential
+=> skill | Phlebotomy | required
+
+Bonus qualifications
+=S preferred
+- Diploma in Public Health
+=> edu | diploma | preferred | field=Public Health
+
+Must have
+=S requirements
+- Diploma in Nursing or equivalent
+=> edu | diploma | required | field=Nursing
+- Valid nursing licence
+=> cert | nursing licence | required
+- Patient care, triage, vital signs monitoring
+=> skill | Patient Care | required
+=> skill | Triage | required
+=> skill | Vital Signs Monitoring | required
+=G ALL(Patient Care, Triage, Vital Signs Monitoring) | required
+- Tamil if you are assigned to the northern clinics
+=> lang | Tamil | required | cond=if you are assigned to the northern clinics
+@@ JD-A07 | data analytics | text
+Data Analyst
+
+Skills
+=S skills
+Python
+=> skill | Python | unspecified
+SQL
+=> skill | SQL | unspecified
+Tableau
+=> skill | Tableau | unspecified
+
+For cloud projects:
+- BigQuery
+=> skill | BigQuery | unspecified | cond=For cloud projects
+- Snowflake
+=> skill | Snowflake | unspecified | cond=For cloud projects
+
+Would be helpful
+=S preferred
+- R (statistics)
+=> skill | R | preferred
+=> skill | Statistics | preferred
+- dbt
+=> skill | dbt | preferred
+@@ JD-A08 | sales | pdf
+Regional Sales Executive
+Requirements
+=S requirements
+- Negotiation, Salesforce, and either Excel or Power BI
+=> skill | Negotiation | required
+=> skill | Salesforce | required
+=> skill | Microsoft Excel | required
+=> skill | Power BI | required
+=G ALL(Negotiation, Salesforce, ANY(Microsoft Excel, Power BI)) | required
+- Driving licence, provided the territory is outside the city
+=> cert | driving licence | required | cond=provided the territory is outside the city
+- Sinhala; Tamil on request of the client
+=> lang | Sinhala | required
+=> lang | Tamil | required | cond=on request of the client
+Wish list
+=S preferred
+- Lead generation
+=> skill | Lead Generation | preferred
+@@ JD-A09 | accounting | text
+Accounts Payable Clerk
+
+You bring two years of bookkeeping. You have to know QuickBooks inside out; Xero would give you a head start. In months with an external audit, you will need auditing experience. Good spoken English is vital. Anyone who also handles payroll should know Excel. We offer paid leave and training in SAP.
+=> exp | Bookkeeping | unspecified | min=24
+=> skill | QuickBooks | required
+=> skill | Xero | preferred
+=> skill | Auditing | required | cond=In months with an external audit
+=> lang | English | required
+=> skill | Microsoft Excel | unspecified | cond=Anyone who also handles payroll
+@@ JD-A10 | civil engineering | docx
+Site Engineer
+Minimum requirements
+=S requirements
+- BSc in Civil Engineering, or a Higher National Diploma plus five years on site
+=> edu | bachelor | required | field=Civil Engineering
+=> edu | higher_diploma | required
+=> exp | role:on site | required | min=60
+=G ANY(edu, ALL(edu, exp:on site)) | required
+- AutoCAD (2D and 3D)
+=> skill | AutoCAD | required
+- Structural analysis in case the client asks for in-house checks
+=> skill | Structural Analysis | required | cond=in case the client asks for in-house checks
+Plus points
+=S preferred
+- SolidWorks and/or MATLAB
+=> skill | SolidWorks | preferred
+=> skill | MATLAB | preferred
+=G ANY(SolidWorks, MATLAB) | preferred
+What we offer
+=S benefits
+- Health and safety training

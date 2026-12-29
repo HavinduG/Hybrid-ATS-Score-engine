@@ -1,0 +1,73 @@
+8021 {"status": "ready", "version": "0.1.0", "scoring_config_version": "3.0.0", "scoring_algorithm_version": "3.0.0", "matching_config_version": "1.5.0", "compatibility_config_version": "1.2.0", "extraction_config_version": "1.3.0", "parsing_config_version": "1.2.0", "calibration_status": "uncalibrated", "human_reviewed": false, "experimental": true, "components": {"pdf_parsing": {"installed": true, "enabled": true, "implemented": true}, "docx_parsing": {"installed": true, "enabled": true, "implemented": true}, "ocr": {"installed": false, "enabled": false, "implemented": true}, "information_extraction": {"installed": true, "enabled": true, "implemented": true}, "fuzzy_skill_matching": {"installed": true, "enabled": true, "implemented": true}, "nlp": {"installed": true, "enabled": true, "implemented": true}, "requirement_matching": {"installed": true, "enabled": true, "implemented": true}, "se
+8022 {"status": "ready", "version": "0.1.0", "scoring_config_version": "2.7.0", "scoring_algorithm_version": "2.2.0", "matching_config_version": "1.5.0", "compatibility_config_version": "1.2.0", "extraction_config_version": "1.3.0", "parsing_config_version": "1.2.0", "calibration_status": "uncalibrated", "human_reviewed": false, "experimental": true, "components": {"pdf_parsing": {"installed": true, "enabled": true, "implemented": true}, "docx_parsing": {"installed": true, "enabled": true, "implemented": true}, "ocr": {"installed": false, "enabled": false, "implemented": true}, "information_extraction": {"installed": true, "enabled": true, "implemented": true}, "fuzzy_skill_matching": {"installed": true, "enabled": true, "implemented": true}, "nlp": {"installed": true, "enabled": true, "implemented": true}, "requirement_matching": {"installed": true, "enabled": true, "implemented": true}, "se
+8023 {"status": "ready", "version": "0.1.0", "scoring_config_version": "3.0.0", "scoring_algorithm_version": "3.0.0", "matching_config_version": "1.5.0", "compatibility_config_version": "1.2.0", "extraction_config_version": "1.3.0", "parsing_config_version": "1.2.0", "calibration_status": "uncalibrated", "human_reviewed": false, "experimental": true, "components": {"pdf_parsing": {"installed": true, "enabled": true, "implemented": true}, "docx_parsing": {"installed": true, "enabled": true, "implemented": true}, "ocr": {"installed": false, "enabled": false, "implemented": true}, "information_extraction": {"installed": true, "enabled": true, "implemented": true}, "fuzzy_skill_matching": {"installed": true, "enabled": true, "implemented": true}, "nlp": {"installed": true, "enabled": true, "implemented": true}, "requirement_matching": {"installed": true, "enabled": true, "implemented": true}, "se
+8021 example {"status": "insufficient_information", "value": null, "value_meaning": "withheld", "evaluated_only_value": 42.85714285714286, "bounds": [12.5, 83.33], "cov": 0.292, "inv": true}
+8021 condition {"status": "incomplete", "value": 33.33333333333333, "value_meaning": "documented_minimum", "evaluated_only_value": 50.0, "bounds": [33.33, 66.67], "cov": 0.667, "inv": true}
+8021 exposed condition {"status": "insufficient_information", "value": null, "value_meaning": "withheld", "evaluated_only_value": 100.0, "bounds": null, "cov": 0.5, "inv": false}
+8021 unreadable line {"status": "insufficient_information", "value": null, "value_meaning": "withheld", "evaluated_only_value": 100.0, "bounds": null, "cov": 0.8, "inv": false}
+8021 cv.pdf {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 cv.docx {"status": "incomplete", "value": 75.0, "value_meaning": "documented_minimum", "evaluated_only_value": 100.0, "bounds": [75.0, 100.0], "cov": 0.75, "inv": true}
+8021 graduate-plain {"status": "incomplete", "value": 97.14285714285714, "value_meaning": "documented_minimum", "evaluated_only_value": 100.0, "bounds": [97.14, 100.0], "cov": 0.971, "inv": true}
+8021 graduate-glued {"status": "insufficient_information", "value": null, "value_meaning": "withheld", "evaluated_only_value": null, "bounds": null, "cov": 0.971, "inv": true}
+8021 logistics-dates-right {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 logistics-two-pages {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 changer-portrait {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 software-browser-columns {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 software-word-box {"status": "incomplete", "value": 75.0, "value_meaning": "documented_minimum", "evaluated_only_value": 100.0, "bounds": [75.0, 100.0], "cov": 0.75, "inv": true}
+8021 devops-part-covered {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 finance-justified {"status": "computed", "value": 100.0, "value_meaning": "complete_score", "evaluated_only_value": 100.0, "bounds": [100.0, 100.0], "cov": 1.0, "inv": true}
+8021 finance-word-header {"status": "incomplete", "value": 75.0, "value_meaning": "documented_minimum", "evaluated_only_value": 100.0, "bounds": [75.0, 100.0], "cov": 0.75, "inv": true}
+8021 office-glued-bullets {"status": "incomplete", "value": 94.28571428571428, "value_meaning": "documented_minimum", "evaluated_only_value": 97.05882352941177, "bounds": [94.29, 97.14], "cov": 0.971, "inv": true}
+8021 seller-narrow-right {"status": "computed", "value": 91.66666666666666, "value_meaning": "complete_score", "evaluated_only_value": 91.66666666666666, "bounds": [91.67, 91.67], "cov": 1.0, "inv": true}
+8021 seller-word-art {"status": "incomplete", "value": 65.0, "value_meaning": "documented_minimum", "evaluated_only_value": 86.66666666666667, "bounds": [65.0, 90.0], "cov": 0.75, "inv": true}
+8021 nurse-typed-name {"status": "incomplete", "value": 82.14285714285714, "value_meaning": "documented_minimum", "evaluated_only_value": 96.63865546218487, "bounds": [82.14, 97.14], "cov": 0.85, "inv": true}
+8021 site-mirrored {"status": "incomplete", "value": 78.80952380952381, "value_meaning": "documented_minimum", "evaluated_only_value": 96.50145772594753, "bounds": [78.81, 97.14], "cov": 0.817, "inv": true}
+8021 site-word-smart-art {"status": "incomplete", "value": 65.0, "value_meaning": "documented_minimum", "evaluated_only_value": 86.66666666666667, "bounds": [65.0, 90.0], "cov": 0.75, "inv": true}
+8022 example {"status": "insufficient_information", "value": null, "value_meaning": null, "evaluated_only_value": null, "bounds": [12.5, 83.33], "cov": 0.292, "inv": null}
+8022 condition {"status": "incomplete", "value": 50.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [33.33, 66.67], "cov": 0.667, "inv": null}
+8022 exposed condition {"status": "incomplete", "value": 50.0, "value_meaning": null, "evaluated_only_value": null, "bounds": null, "cov": 1.0, "inv": null}
+8022 unreadable line {"status": "incomplete", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": null, "cov": 0.8, "inv": null}
+8022 cv.pdf {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 cv.docx {"status": "incomplete", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [75.0, 100.0], "cov": 0.75, "inv": null}
+8022 graduate-plain {"status": "incomplete", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [97.14, 100.0], "cov": 0.971, "inv": null}
+8022 graduate-glued {"status": "insufficient_information", "value": null, "value_meaning": null, "evaluated_only_value": null, "bounds": null, "cov": 0.971, "inv": null}
+8022 logistics-dates-right {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 logistics-two-pages {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 changer-portrait {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 software-browser-columns {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 software-word-box {"status": "incomplete", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [75.0, 100.0], "cov": 0.75, "inv": null}
+8022 devops-part-covered {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 finance-justified {"status": "computed", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [100.0, 100.0], "cov": 1.0, "inv": null}
+8022 finance-word-header {"status": "incomplete", "value": 100.0, "value_meaning": null, "evaluated_only_value": null, "bounds": [75.0, 100.0], "cov": 0.75, "inv": null}
+8022 office-glued-bullets {"status": "incomplete", "value": 97.05882352941177, "value_meaning": null, "evaluated_only_value": null, "bounds": [94.29, 97.14], "cov": 0.971, "inv": null}
+8022 seller-narrow-right {"status": "computed", "value": 91.66666666666666, "value_meaning": null, "evaluated_only_value": null, "bounds": [91.67, 91.67], "cov": 1.0, "inv": null}
+8022 seller-word-art {"status": "incomplete", "value": 86.66666666666667, "value_meaning": null, "evaluated_only_value": null, "bounds": [65.0, 90.0], "cov": 0.75, "inv": null}
+8022 nurse-typed-name {"status": "incomplete", "value": 96.63865546218487, "value_meaning": null, "evaluated_only_value": null, "bounds": [82.14, 97.14], "cov": 0.85, "inv": null}
+8022 site-mirrored {"status": "incomplete", "value": 96.50145772594753, "value_meaning": null, "evaluated_only_value": null, "bounds": [78.81, 97.14], "cov": 0.817, "inv": null}
+8022 site-word-smart-art {"status": "incomplete", "value": 86.66666666666667, "value_meaning": null, "evaluated_only_value": null, "bounds": [65.0, 90.0], "cov": 0.75, "inv": null}
+scores recomputed 96 wrong 0 separate!=combined 0 compat depends on JD 0 []
+8021 200 semantic completed same scores True [] 34256
+8023 200 semantic unavailable same scores True ['API-001'] 4857
+(8021, 'compatibility') median ms 4747 max 5247
+(8021, 'job-match') median ms 4807 max 5191
+(8021, 'analyze') median ms 4813 max 5891
+(8022, 'compatibility') median ms 4751 max 5193
+(8022, 'job-match') median ms 4792 max 4866
+(8022, 'analyze') median ms 4778 max 5071
+bad policy: exit 1 0, in load_versioned
+    raise ConfigurationError(
+    ...<2 lines>...
+    )
+ats_engine.core.errors.ConfigurationError: Scoring config version 9.9.9 not found.
+
+exit 1 , line 86, in load_api_policy
+    raise ConfigurationError(
+    ...<2 lines>...
+    )
+ats_engine.core.errors.ConfigurationError: Scoring policy 2.5.0 does not cover compatibility configuration 1.2.0.
+
+
+scoring alone and committed code (8031) against new code (8032), laptop on battery:
+score only 2.7.0 median 7.46 ms p95 10.48; 3.0.0 median 7.68 p95 10.58 (n 900)
+10000 criteria 2.7.0 330 ms, 6.5 MB; 3.0.0 348 ms, 6.4 MB
+cv.pdf 8031 5661 ms, 8032 5600 ms; cv.docx 8031 5110 ms, 8032 4853 ms (median of 8)

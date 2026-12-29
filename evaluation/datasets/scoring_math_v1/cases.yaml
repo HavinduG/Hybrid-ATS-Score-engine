@@ -1,0 +1,162 @@
+# Expected results, calculated by hand. See README.md. F = fraction written out in the comment.
+job_match:
+  - id: J01 all confirmed                      # 5/5
+    criteria: ["skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20"]
+    expect: {status: computed, meaning: complete_score, value: 100, coverage: 1, bounds: [100, 100], evaluated_only: 100}
+  - id: J02 all unmet                          # 0/5
+    criteria: ["skills | 1 | unmet | 0", "skills | 1 | unmet | 0", "skills | 1 | unmet | 0", "skills | 1 | unmet | 0", "skills | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 0, coverage: 1, bounds: [0, 0], evaluated_only: 0}
+  - id: J03 all unknown                        # nothing evaluated: no number, not 0 and not 100
+    criteria: ["skills | 1 | open | -", "skills | 1 | open | -", "experience | 1 | open | -"]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 0, bounds: [0, 100], evaluated_only: none}
+  - id: J04 three confirmed two unknown        # 3/5; upper 5/5
+    criteria: ["skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | open | 0", "skills | 1 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 60, coverage: 0.6, bounds: [60, 100], evaluated_only: 100}
+  - id: J05 three confirmed two unmet          # 3/5, the same number as J04 with another meaning
+    criteria: ["skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | unmet | 0", "skills | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 60, coverage: 1, bounds: [60, 60], evaluated_only: 60}
+  - id: J06 confirmed unmet and unknown        # 2/5; upper 4/5; 2/3 of the evaluated
+    criteria: ["skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | unmet | 0", "skills | 1 | open | 0", "skills | 1 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 40, coverage: 0.6, bounds: [40, 80], evaluated_only: 66.6666666667}
+  - id: J07 unequal category weights           # (0.4 + 0.1) / 0.8
+    criteria: ["skills | 1 | met | 50", "experience | 1 | unmet | 0", "education | 1 | met | 12.5"]
+    expect: {status: computed, meaning: complete_score, value: 62.5, coverage: 1, bounds: [62.5, 62.5], evaluated_only: 62.5}
+  - id: J08 a heavy category unknown           # 0.4 / 0.8; upper 0.7 / 0.8; coverage 0.5 / 0.8; 0.4 / 0.5
+    criteria: ["skills | 1 | met | 50", "experience | 1 | open | 0", "education | 1 | unmet | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 50, coverage: 0.625, bounds: [50, 87.5], evaluated_only: 80}
+  - id: J09 only one applicable category       # 1/2 of the only category, whatever its weight
+    criteria: ["certifications | 1 | met | 50", "certifications | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 50, coverage: 1, bounds: [50, 50], evaluated_only: 50}
+  - id: J10 missing categories                 # 0.4 / 0.5
+    criteria: ["skills | 1 | met | 80", "other_requirements | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 80, coverage: 1, bounds: [80, 80], evaluated_only: 80}
+  - id: J11 required met preferred unmet       # 1 / 1.5
+    criteria: ["skills | 1 | met | 66.6666666667", "skills | 0.5 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 66.6666666667, coverage: 1, bounds: [66.6666666667, 66.6666666667], evaluated_only: 66.6666666667}
+  - id: J12 required met preferred unknown     # 1 / 1.5; upper 1.5 / 1.5
+    criteria: ["skills | 1 | met | 66.6666666667", "skills | 0.5 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 66.6666666667, coverage: 0.6666666667, bounds: [66.6666666667, 100], evaluated_only: 100}
+  - id: J13 coverage of exactly one half       # 1/2
+    criteria: ["skills | 1 | met | 50", "skills | 1 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 50, coverage: 0.5, bounds: [50, 100], evaluated_only: 100}
+  - id: J14 coverage just below one half       # 4/9: no headline, but the interval stays valid
+    criteria: ["skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | open | -", "skills | 1 | open | -", "skills | 1 | open | -", "skills | 1 | open | -", "skills | 1 | open | -"]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 0.4444444444, bounds: [44.4444444444, 100], evaluated_only: 100}
+  - id: J15 unresolved condition two unmet     # applies and met 1/3, applies and unmet 0/3, does not apply 0/2
+    criteria: ["skills | 1 | unmet | 0", "skills | 1 | conditional | 0", "skills | 1 | unmet | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 0, coverage: 0.6666666667, bounds: [0, 33.3333333333], evaluated_only: 0}
+  - id: J16 unresolved condition two met       # applies and unmet 2/3, applies and met 3/3, does not apply 2/2
+    criteria: ["skills | 1 | met | 33.3333333333", "skills | 1 | conditional | 0", "skills | 1 | met | 33.3333333333"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 66.6666666667, coverage: 0.6666666667, bounds: [66.6666666667, 100], evaluated_only: 100}
+  - id: J17 every requirement conditional      # if none applies there is no score at all: no bound holds
+    criteria: ["skills | 1 | conditional | -", "certifications | 1 | conditional | -"]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 0, bounds: none, evaluated_only: none}
+  - id: J18 a category that may not apply      # applies: 0.4 / 0.5 to 0.5 / 0.5; does not apply: 0.4 / 0.4
+    criteria: ["skills | 1 | met | 80", "certifications | 1 | conditional | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 80, coverage: 0.8, bounds: [80, 100], evaluated_only: 100}
+  - id: J19 a condition that does not hold     # leaves everything
+    criteria: ["skills | 1 | met | 100", "certifications | 1 | na | 0"]
+    expect: {status: computed, meaning: complete_score, value: 100, coverage: 1, bounds: [100, 100], evaluated_only: 100}
+  - id: J20 all known met but text was not read   # a missed requirement could be unmet
+    criteria: ["skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | met | -"]
+    gaps: ["2 statement(s) of the job description were not fully read."]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 1, bounds: none, known: [100, 100], evaluated_only: 100}
+  - id: J21 mixed and text was not read        # known part 3/5 to 4/5; 3/4 of the evaluated
+    criteria: ["skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | met | -", "skills | 1 | unmet | -", "skills | 1 | open | -"]
+    gaps: ["The job description has no headings. Requirements may have been missed."]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 0.8, bounds: none, known: [60, 80], evaluated_only: 75}
+  - id: J22 job description cut off            # every category may hold more: 0.4 of 1.0 evaluated
+    criteria: ["skills | 1 | met | -"]
+    uncertain: [skills, experience, education, certifications, other_requirements]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 0.4, bounds: none, known: [100, 100], evaluated_only: 100}
+  - id: J23 no criterion
+    criteria: []
+    expect: {status: not_applicable, meaning: withheld, value: none, coverage: none, bounds: none, evaluated_only: none}
+  - id: J24 only a requirement without weight
+    criteria: ["skills | 0 | met | -"]
+    expect: {status: unavailable, meaning: withheld, value: none, coverage: none, bounds: none, evaluated_only: none}
+  - id: J25 a narrower range of credit         # (1 + 0.25) / 2 to (1 + 0.75) / 2
+    criteria: ["skills | 1 | met | 50", "skills | 1 | open 0.25-0.75 | 12.5"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 62.5, coverage: 0.5, bounds: [62.5, 87.5], evaluated_only: 100}
+  - id: J26 half credit                        # (0.4 x 0.5 + 0.3) / 0.7
+    criteria: ["skills | 1 | 0.5 | 28.5714285714", "experience | 1 | met | 42.8571428571"]
+    expect: {status: computed, meaning: complete_score, value: 71.4285714286, coverage: 1, bounds: [71.4285714286, 71.4285714286], evaluated_only: 71.4285714286}
+  - id: J27 unknown in every category          # skills 1 of 2, the other four met: 0.2 + 0.6; upper 1
+    criteria: ["skills | 1 | met | 20", "skills | 1 | open | 0", "experience | 1 | met | 30", "education | 1 | met | 10", "certifications | 1 | met | 10", "other_requirements | 1 | met | 10"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 80, coverage: 0.8, bounds: [80, 100], evaluated_only: 100}
+  - id: J28 one unmet and one confirmed        # J13 is this case with the failure unknown: 50 as well
+    criteria: ["skills | 1 | met | 50", "skills | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 50, coverage: 1, bounds: [50, 50], evaluated_only: 50}
+  - id: J29 a long list does not make a category heavier   # 0.4 / 0.7
+    criteria: ["skills | 1 | met | 14.2857142857", "skills | 1 | met | 14.2857142857", "skills | 1 | met | 14.2857142857", "skills | 1 | met | 14.2857142857", "experience | 1 | unmet | 0"]
+    expect: {status: computed, meaning: complete_score, value: 57.1428571429, coverage: 1, bounds: [57.1428571429, 57.1428571429], evaluated_only: 57.1428571429}
+  - id: J30 confirmed became unknown           # J01 with one requirement open: 80, never 100
+    criteria: ["skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | met | 20", "skills | 1 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 80, coverage: 0.8, bounds: [80, 100], evaluated_only: 100}
+
+compatibility:
+  - id: C01 nothing broken
+    criteria: ["text_accessibility | 1 | met | 30", "layout_reading_order | 1 | met | 25", "document_integrity | 1 | met | 20", "section_structure | 1 | met | 15", "information_accessibility | 1 | met | 10"]
+    expect: {status: computed, meaning: complete_score, value: 100, coverage: 1, bounds: [100, 100], evaluated_only: 100}
+  - id: C02 Word file with a lost footnote     # text 2/3 of 0.30; layout cannot be checked: 0.65 to 0.90; 0.65 / 0.75
+    criteria: ["text_accessibility | 1 | unmet | 0", "text_accessibility | 1 | met | 10", "text_accessibility | 1 | met | 10", "layout_reading_order | 1 | unsupported | 0", "layout_reading_order | 1 | unsupported | 0", "document_integrity | 1 | met | 20", "section_structure | 1 | met | 15", "information_accessibility | 1 | met | 10"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 65, coverage: 0.75, bounds: [65, 90], evaluated_only: 86.6666666667}
+  - id: C03 the same footnote and layout checked   # 1 - 0.10
+    criteria: ["text_accessibility | 1 | unmet | 0", "text_accessibility | 1 | met | 10", "text_accessibility | 1 | met | 10", "layout_reading_order | 1 | met | 12.5", "layout_reading_order | 1 | met | 12.5", "document_integrity | 1 | met | 20", "section_structure | 1 | met | 15", "information_accessibility | 1 | met | 10"]
+    expect: {status: computed, meaning: complete_score, value: 90, coverage: 1, bounds: [90, 90], evaluated_only: 90}
+  - id: C04 two of three layout checks unsupported   # 1 - 0.25 x 2/3
+    criteria: ["text_accessibility | 1 | met | 30", "layout_reading_order | 1 | met | 8.3333333333", "layout_reading_order | 1 | unsupported | 0", "layout_reading_order | 1 | unsupported | 0", "document_integrity | 1 | met | 20", "section_structure | 1 | met | 15", "information_accessibility | 1 | met | 10"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 83.3333333333, coverage: 0.8333333333, bounds: [83.3333333333, 100], evaluated_only: 100}
+  - id: C05 a check that did not run           # 1 - 0.10
+    criteria: ["text_accessibility | 1 | met | 30", "layout_reading_order | 1 | met | 25", "document_integrity | 1 | met | 20", "section_structure | 1 | met | 15", "information_accessibility | 1 | not_evaluated | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 90, coverage: 0.9, bounds: [90, 100], evaluated_only: 100}
+  - id: C06 a page was not read                # the passes hold for the rest of the document only
+    criteria: ["text_accessibility | 1 | unmet | -", "layout_reading_order | 1 | met | -", "document_integrity | 1 | met | -", "section_structure | 1 | met | -", "information_accessibility | 1 | met | -"]
+    gaps: ["1 page(s) with text were not read."]
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 1, bounds: none, known: [70, 70], evaluated_only: 70}
+  - id: C07 a category that does not apply     # (0.30 + 0.25 + 0.20) / 0.90
+    criteria: ["text_accessibility | 1 | met | 33.3333333333", "layout_reading_order | 1 | met | 27.7777777778", "document_integrity | 1 | met | 22.2222222222", "section_structure | 1 | unmet | 0", "information_accessibility | 1 | na | 0"]
+    expect: {status: computed, meaning: complete_score, value: 83.3333333333, coverage: 1, bounds: [83.3333333333, 83.3333333333], evaluated_only: 83.3333333333}
+  - id: C08 too few words                      # a missing prerequisite: no number of any kind
+    criteria: ["text_accessibility | 1 | met | -", "layout_reading_order | 1 | met | -", "document_integrity | 1 | met | -", "section_structure | 1 | met | -", "information_accessibility | 1 | met | -"]
+    withheld: "47 words were read; at least 60 are needed for an assessment."
+    expect: {status: insufficient_information, meaning: withheld, value: none, coverage: 1, bounds: none, evaluated_only: none}
+  - id: C09 one of seven integrity checks broken   # 1 - 0.20 / 7
+    criteria: ["text_accessibility | 1 | met | 30", "layout_reading_order | 1 | met | 25", "document_integrity | 1 | unmet | 0", "document_integrity | 1 | met | 2.8571428571", "document_integrity | 1 | met | 2.8571428571", "document_integrity | 1 | met | 2.8571428571", "document_integrity | 1 | met | 2.8571428571", "document_integrity | 1 | met | 2.8571428571", "document_integrity | 1 | met | 2.8571428571", "section_structure | 1 | met | 15", "information_accessibility | 1 | met | 10"]
+    expect: {status: computed, meaning: complete_score, value: 97.1428571429, coverage: 1, bounds: [97.1428571429, 97.1428571429], evaluated_only: 97.1428571429}
+  - id: C10 warnings in two categories         # 1 - 0.15 - 0.10 / 3
+    criteria: ["text_accessibility | 1 | met | 30", "layout_reading_order | 1 | met | 25", "document_integrity | 1 | met | 20", "section_structure | 1 | open | 0", "information_accessibility | 1 | met | 3.3333333333", "information_accessibility | 1 | met | 3.3333333333", "information_accessibility | 1 | open | 0"]
+    expect: {status: incomplete, meaning: documented_minimum, value: 81.6666666667, coverage: 0.8166666667, bounds: [81.6666666667, 100], evaluated_only: 100}
+
+# required: [satisfied, unsatisfied, unresolved]
+texts:
+  - id: T01 mandatory gap                      # 1/2, and the gap is listed beside the number
+    lines: ["Python is required", "Java is required"]
+    expect: {value: 50, meaning: complete_score, coverage: 1, bounds: [50, 50], required: [1, 1, 0]}
+  - id: T02 unknown mandatory requirement      # Docker: "currently learning" is open
+    lines: ["Python is required", "Docker is required"]
+    expect: {value: 50, meaning: documented_minimum, coverage: 0.5, bounds: [50, 100], required: [1, 0, 1]}
+  - id: T03 AND group unmet                    # the pair is one unit: 1/2 and not 2/3
+    lines: ["Python and Java are required", "PostgreSQL is required"]
+    expect: {value: 50, meaning: complete_score, coverage: 1, bounds: [50, 50], required: [1, 1, 0]}
+  - id: T04 AND group with an unknown member   # the pair may be satisfied: 1/2 to 2/2
+    lines: ["Python and Docker are required", "PostgreSQL is required"]
+    expect: {value: 50, meaning: documented_minimum, coverage: 0.5, bounds: [50, 100], required: [1, 0, 1]}
+  - id: T05 OR group                           # React is enough
+    lines: ["React or Angular is required", "Java is required"]
+    expect: {value: 50, meaning: complete_score, coverage: 1, bounds: [50, 50], required: [1, 1, 0]}
+  - id: T06 minimum count reached              # Python and React of three
+    lines: ["At least two of Python, React and Java", "Kubernetes is required"]
+    expect: {value: 50, meaning: complete_score, coverage: 1, bounds: [50, 50], required: [1, 1, 0]}
+  - id: T07 repeated requirement               # Python once: 1/2 and not 2/3
+    lines: ["Python is required", "Java is required", "Python is required"]
+    expect: {value: 50, meaning: complete_score, coverage: 1, bounds: [50, 50], required: [1, 1, 0]}
+  - id: T08 skill and its duration             # one unit in experience: 0.3 / 0.7
+    lines: ["2 years of Python experience is required", "Java is required"]
+    expect: {value: 42.8571428571, meaning: complete_score, coverage: 1, bounds: [42.8571428571, 42.8571428571], required: [1, 1, 0]}
+  - id: T09 unknown duration                   # 0.4 / 0.7
+    lines: ["PostgreSQL is required", "3 years of React experience is required"]
+    expect: {value: 57.1428571429, meaning: documented_minimum, coverage: 0.5714285714, bounds: [57.1428571429, 100], required: [1, 0, 1]}
+  - id: T10 unresolved condition               # Kubernetes only counts if the job is remote
+    lines: ["Python is required", "Kubernetes is required if working remotely"]
+    expect: {value: 50, meaning: documented_minimum, coverage: 0.5, bounds: [50, 100], required: [1, 0, 1]}

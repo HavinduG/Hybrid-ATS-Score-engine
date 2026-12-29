@@ -1,0 +1,141 @@
+@@ JD-B01 | hospitality | text
+Front Desk Supervisor
+
+The must-haves
+=S requirements
+- Opera PMS
+=> skill | Opera PMS | required
+- Guest relations and complaint handling
+=> skill | Guest Relations | required
+=> skill | Complaint Handling | required
+=G ALL(Guest Relations, Complaint Handling) | required
+- On cruise-ship days, Italian or Spanish is required
+=> lang | Italian | required | cond=On cruise-ship days
+=> lang | Spanish | required | cond=On cruise-ship days
+=G ANY(lang:Italian, lang:Spanish) | required
+- Revenue management, assuming the pilot is extended
+=> skill | Revenue Management | required | cond=assuming the pilot is extended
+What would make you shine
+=S preferred
+- Event planning
+=> skill | Event Planning | preferred
+@@ JD-B02 | devops/cloud | text
+Platform Engineer (contract)
+
+We need someone who can run Kubernetes in production. Were you to be placed with a bank, you would also have to know Oracle Database. Terraform is a must; Ansible is not. It helps if you have used Prometheus. Knowledge of Grafana is appreciated but no deal-breaker.
+=> skill | Kubernetes | required
+=> skill | Oracle Database | required | cond=Were you to be placed with a bank
+=> skill | Terraform | required
+=> skill | Ansible | not_required
+=> skill | Prometheus | preferred
+=> skill | Grafana | preferred
+@@ JD-B03 | education | docx
+Primary School Teacher
+Essential criteria
+=S requirements
+- Bachelor's degree in Education
+=> edu | bachelor | required | field=Education
+- Lesson planning, classroom management
+=> skill | Lesson Planning | required
+=> skill | Classroom Management | required
+=G ALL(Lesson Planning, Classroom Management) | required
+- Moodle (as soon as lessons move online)
+=> skill | Moodle | required | cond=as soon as lessons move online
+- Two years' teaching experience
+=> exp | role:teaching | required | min=24
+Welcome additions
+=S preferred
+- Special educational needs training
+=> skill | Special Educational Needs | preferred
+@@ JD-B04 | full-stack | text
+Full Stack Developer
+
+Your toolbox
+=S skills
+React, TypeScript, Node.js
+=> skill | React | unspecified
+=> skill | TypeScript | unspecified
+=> skill | Node.js | unspecified
+=G ALL(React, TypeScript, Node.js) | unspecified
+PostgreSQL / MySQL
+=> skill | PostgreSQL | unspecified
+=> skill | MySQL | unspecified
+=G ANY(PostgreSQL, MySQL) | unspecified
+Redis for high-traffic projects only
+=> skill | Redis | unspecified | cond=for high-traffic projects only
+
+Not essential, but we would love to see
+=S preferred
+- GraphQL
+=> skill | GraphQL | preferred
+- Once assigned to the mobile team: Flutter or React Native
+=> skill | Flutter | preferred | cond=Once assigned to the mobile team
+=> skill | React Native | preferred | cond=Once assigned to the mobile team
+=G ANY(Flutter, React Native) | preferred
+@@ JD-B05 | human resources | text
+HR Executive
+
+Requirements:
+=S requirements
+1. Recruitment; employment law; HRIS
+=> skill | Recruitment | required
+=> skill | Employment Law | required
+=> skill | HRIS | required
+2. Workday, should the client use it
+=> skill | Workday | required | cond=should the client use it
+3. CIPD Level 5 or a degree in Human Resources
+=> cert | CIPD Level 5 | required
+=> edu | - | required | field=Human Resources
+=G ANY(cert:CIPD Level 5, edu) | required
+4. Payroll knowledge is preferred
+=> skill | Payroll | preferred | depth=knowledge
+Brownie points
+=S preferred
+- Conflict resolution
+=> skill | Conflict Resolution | preferred
+@@ JD-B06 | quality assurance | pdf
+QA Engineer
+Technical requirements
+=S requirements
+- Selenium with Java or Python
+=> skill | Selenium | required
+=> skill | Java | required
+=> skill | Python | required
+=G ANY(Java, Python) | required
+- Jira and Confluence
+=> skill | Jira | required
+=> skill | Confluence | required
+=G ALL(Jira, Confluence) | required
+- Unit testing with JUnit, contingent on the team you join
+=> skill | Unit Testing | required | cond=contingent on the team you join
+=> skill | JUnit | required | cond=contingent on the team you join
+Handy to know
+=S preferred
+- Jest
+=> skill | Jest | preferred
+@@ JD-B07 | procurement | text
+Buyer
+
+Our ideal colleague has worked in procurement for at least four years and is comfortable with SAP. While covering for the import desk, you must handle import and export documentation. Negotiation skills cannot be missing. A CIPS certificate would strengthen your application. Travel to suppliers happens twice a year.
+=> exp | Procurement | unspecified | min=48
+=> skill | SAP | unspecified
+=> skill | Import and Export Documentation | required | cond=While covering for the import desk
+=> skill | Negotiation | required
+=> cert | CIPS | preferred
+@@ JD-B08 | mechanical engineering | text
+Maintenance Engineer
+
+Required
+=S requirements
+- NVQ Level 4 in Mechanical Engineering
+=> edu | vocational | required | field=Mechanical Engineering
+- Preventive maintenance
+=> skill | Preventive Maintenance | required
+- PLC programming on lines that run automatically
+=> skill | PLC Programming | required
+- HVAC to the extent that the site has its own plant
+=> skill | HVAC | required | cond=to the extent that the site has its own plant
+Optional
+=S preferred
+- AutoCAD
+=> skill | AutoCAD | optional

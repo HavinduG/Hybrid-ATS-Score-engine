@@ -1,0 +1,108 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\havin\Projects\ATS engine\evaluation\tools\run_reliability_v2.py", line 400, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\havin\Projects\ATS engine\evaluation\tools\run_reliability_v2.py", line 380, in main
+    out = run(engine, cases, errors)  # type: ignore[operator]
+  File "C:\Users\havin\Projects\ATS engine\evaluation\tools\run_reliability_v2.py", line 291, in pairs
+    want = JobMatchScorer().score(reference, truth.model_copy(update={"requirement_matches": fixed}), engine.policy)  # fmt: skip
+  File "C:\Users\havin\Projects\ATS engine\src\ats_engine\scoring\job_match.py", line 149, in score
+    units = evaluate_units(job, report, part, applicability=applicability)
+  File "C:\Users\havin\Projects\ATS engine\src\ats_engine\scoring\job_match.py", line 192, in evaluate_units
+    return _Evaluator(job, scoring_report(report), policy, applicability or {}).units()
+                           ~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\havin\Projects\ATS engine\src\ats_engine\domain\semantic.py", line 157, in scoring_report
+    return CandidateJobMatchReport(
+        **{name: getattr(report, name) for name in CandidateJobMatchReport.model_fields}
+    )
+  File "C:\Users\havin\Projects\ATS engine\.venv\Lib\site-packages\pydantic\main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 1 validation error for CandidateJobMatchReport
+requirement_matches.2
+  Value error, a not_evidenced requirement cannot carry supporting evidence [type=value_error, input_value=RequirementMatch(requirem...ion=None, language=None), input_type=RequirementMatch]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+== extraction 1.2.0
+  requirements                               P 0.9623 R 0.6711 F1 0.7907 (51/2/25)
+  groups                                     P 0.5 R 0.4 F1 0.4444 (6/6/9)
+  sections                                   P 0.4 R 0.25 F1 0.3077 (4/6/12)
+  conditionals                               P 1.0 R 0.2353 F1 0.381 (4/0/13)
+  requirements_exactly_complete              21/76 0.2763
+  missed_requirements_reported_as_unresolved 25/25 1.0
+  evidence_spans_valid                       70/70 1.0
+  skill_normalisation                        46/46 1.0
+  cv_levels_not_in_the_text                  0
+  priority                                   24/51 0.4706 macro-F1 0.4186
+  compound_lists_complete                    6/15 0.4
+  cv_education                               P 0.3333 R 0.2857 F1 0.3077 (2/4/5)
+  cv_certifications                          P 1.0 R 1.0 F1 1.0 (5/0/0)
+  evidence_spans_valid                       63/63 1.0
+  cv_levels_not_in_the_text                  0
+  employment_records                         P 0.8889 R 0.7273 F1 0.8 (8/1/3)
+  skills_of_skill_lines                      13/13 1.0
+  repeatability                              18/18 1.0
+== extraction 1.3.0
+  requirements                               P 0.9697 R 0.8421 F1 0.9014 (64/2/12)
+  groups                                     P 0.6429 R 0.6 F1 0.6207 (9/5/6)
+  sections                                   P 0.5385 R 0.4375 F1 0.4828 (7/6/9)
+  conditionals                               P 0.875 R 0.4118 F1 0.56 (7/1/10)
+  requirements_exactly_complete              40/76 0.5263
+  stated_lengths                             1/1 1.0
+  missed_requirements_reported_as_unresolved 12/12 1.0
+  evidence_spans_valid                       89/89 1.0
+  skill_normalisation                        56/56 1.0
+  cv_levels_not_in_the_text                  0
+  priority                                   45/64 0.7031 macro-F1 0.5792
+  compound_lists_complete                    9/15 0.6
+  cv_education                               P 0.3333 R 0.2857 F1 0.3077 (2/4/5)
+  cv_certifications                          P 1.0 R 1.0 F1 1.0 (5/0/0)
+  evidence_spans_valid                       63/63 1.0
+  cv_levels_not_in_the_text                  0
+  employment_records                         P 1.0 R 0.8182 F1 0.9 (9/0/2)
+  skills_of_skill_lines                      13/13 1.0
+  repeatability                              18/18 1.0
+== evidence A {'extraction': '1.2.0', 'matching': '1.4.0', 'scoring': '2.6.0'}
+  n                                          96
+  accuracy                                   47/96 0.4896
+  confirmed                                  P 0.5319 R 0.6579 F1 0.5882 (25/22/13)
+  denial                                     P 0.8462 R 0.6471 F1 0.7333 (11/2/6)
+  false_confirmations                        22
+  false_downgrades                           13
+  left_open                                  26/96 0.2708
+  expected_open                              24
+  evidence_spans_valid                       94/94 1.0
+  repeatability                              96/96 1.0
+== evidence B {'extraction': '1.3.0', 'matching': '1.4.0', 'scoring': '2.6.0'}
+  n                                          96
+  accuracy                                   47/96 0.4896
+  confirmed                                  P 0.5319 R 0.6579 F1 0.5882 (25/22/13)
+  denial                                     P 0.8462 R 0.6471 F1 0.7333 (11/2/6)
+  false_confirmations                        22
+  false_downgrades                           13
+  left_open                                  26/96 0.2708
+  expected_open                              24
+  evidence_spans_valid                       94/94 1.0
+  repeatability                              96/96 1.0
+== evidence C {'extraction': '1.3.0', 'matching': '1.5.0', 'scoring': '2.7.0'}
+  n                                          96
+  accuracy                                   71/96 0.7396
+  confirmed                                  P 0.8056 R 0.7632 F1 0.7838 (29/7/9)
+  denial                                     P 0.9375 R 0.8824 F1 0.9091 (15/1/2)
+  false_confirmations                        7
+  false_downgrades                           9
+  left_open                                  32/96 0.3333
+  expected_open                              24
+  evidence_spans_valid                       94/94 1.0
+  repeatability                              96/96 1.0
+== evidence D {'extraction': '1.3.0', 'matching': '1.5.0', 'scoring': '2.7.0'}
+  n                                          96
+  accuracy                                   71/96 0.7396
+  confirmed                                  P 0.8056 R 0.7632 F1 0.7838 (29/7/9)
+  denial                                     P 0.9375 R 0.8824 F1 0.9091 (15/1/2)
+  false_confirmations                        7
+  false_downgrades                           9
+  left_open                                  32/96 0.3333
+  expected_open                              24
+  evidence_spans_valid                       94/94 1.0
+  repeatability                              96/96 1.0

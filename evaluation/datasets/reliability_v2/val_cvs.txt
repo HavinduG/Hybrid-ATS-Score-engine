@@ -1,0 +1,91 @@
+@@ CV-B01 | devops/cloud | pdf
+Priya Example
+Technical Skills
+Kubernetes, Helm, Terraform
+=K Kubernetes; Helm; Terraform
+Linux
+=K Linux
+Grafana (from June 2020 onwards), Prometheus, Ansible
+=K Grafana; Prometheus; Ansible
+Employment
+Cloud Engineer
+=J Cloud Engineer | Maple Systems Ltd | 2020-06 | now
+Maple Systems Ltd
+June 2020 - present
+Systems Administrator
+=J Systems Administrator | Cedar Networks Ltd | 2015 | 2020
+Cedar Networks Ltd
+2015 - 2020
+Education
+Information Technology (BSc Hons), Redhill University, 2011 - 2015
+=E bachelor | Information Technology | Redhill University | completed
+@@ CV-B02 | hospitality | text
+Jonas Example
+
+Experience
+Apr 2018 - Oct 2022
+Hotel Receptionist
+=J Hotel Receptionist | Harbour Hotels Ltd | 2018-04 | 2022-10
+Harbour Hotels Ltd
+Feb 2016 - Mar 2018
+Waiter
+=J Waiter | Corner Cafe | 2016-02 | 2018-03
+Corner Cafe
+
+Education
+Currently halfway through a Diploma in Hospitality Management at Bayview College
+=E diploma | Hospitality Management | Bayview College | ongoing
+@@ CV-B03 | human resources | text
+Aisha Example
+
+Profile
+HR professional. I obtained my CIPD Level 5 diploma in 2019 and am working towards the SHRM certificate.
+=C CIPD Level 5 | completed
+=C SHRM | in_progress
+
+Career history
+Finch Logistics PLC
+HR Manager (2020 - present)
+=J HR Manager | Finch Logistics PLC | 2020 | now
+HR Executive (2017 - 2020)
+=J HR Executive | Finch Logistics PLC | 2017 | 2020
+Wren Foods Ltd
+Recruiter, up to 2017
+=J Recruiter | Wren Foods Ltd | - | 2017
+
+Education
+I hold a BA in Psychology from Westbrook University, awarded in 2013.
+=E bachelor | Psychology | Westbrook University | completed
+@@ CV-B04 | teaching | docx
+Peter Example
+Experience
+Teacher
+=J Teacher | Lakeside School | 2012 | 2024
+Lakeside School
+2012 - 2024
+- Planned lessons for years 3 to 6
+Tutor
+=J Tutor | Lakeside School | 2010 | 2012
+Lakeside School
+2010 - 2012
+Certifications
+First Aid at Work, expired in 2021
+=C First Aid at Work | expired
+Safeguarding Level 2 certificate, valid until 2030
+=C Safeguarding Level 2 | completed
+TEFL: module 1 of 3 completed
+=C TEFL | in_progress
+@@ CV-B05 | quality assurance | text
+Ravi Example
+
+Skills
+Selenium; Jira; Git
+=K Selenium; Jira; Git
+Excel, Word, PowerPoint
+=K Microsoft Excel; Microsoft Word; Microsoft PowerPoint
+
+Education
+2016-2019 BSc Software Engineering, Greystone University
+=E bachelor | Software Engineering | Greystone University | completed
+Dropped out of an MSc in Data Science, Redhill University
+=E master | Data Science | Redhill University | incomplete

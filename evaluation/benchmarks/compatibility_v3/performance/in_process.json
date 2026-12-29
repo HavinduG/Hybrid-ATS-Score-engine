@@ -1,0 +1,137 @@
+{
+ "note": "both versions alternately in one process, without starting the parser process; medians in ms of 9 runs (5 for the large files)",
+ "documents": {
+  "PDF, small (1 page)": {
+   "before": {
+    "parsing": 39.4,
+    "probe": 9.6,
+    "total": 55.1
+   },
+   "new": {
+    "parsing": 41.0,
+    "probe": 9.9,
+    "total": 58.4
+   }
+  },
+  "PDF, medium (3 pages)": {
+   "before": {
+    "parsing": 123.1,
+    "probe": 22.4,
+    "total": 160.7
+   },
+   "new": {
+    "parsing": 111.7,
+    "probe": 22.5,
+    "total": 152.1
+   }
+  },
+  "PDF, large (15 pages)": {
+   "before": {
+    "parsing": 681.5,
+    "probe": 119.7,
+    "total": 890.4
+   },
+   "new": {
+    "parsing": 702.6,
+    "probe": 119.5,
+    "total": 915.9
+   }
+  },
+  "PDF, two columns": {
+   "before": {
+    "parsing": 51.9,
+    "probe": 11.2,
+    "total": 69.5
+   },
+   "new": {
+    "parsing": 52.5,
+    "probe": 10.5,
+    "total": 72.2
+   }
+  },
+  "PDF, text as outlines": {
+   "before": {
+    "parsing": 57.7,
+    "probe": 89.1,
+    "total": 146.5
+   },
+   "new": {
+    "parsing": 61.7,
+    "probe": 90.3,
+    "total": 153.5
+   }
+  },
+  "PDF, scan without OCR": {
+   "before": {
+    "parsing": 5.7,
+    "probe": 153.6,
+    "total": 162.1
+   },
+   "new": {
+    "parsing": 5.9,
+    "probe": 154.3,
+    "total": 160.9
+   }
+  },
+  "DOCX, small": {
+   "before": {
+    "parsing": 32.5,
+    "probe": 11.1,
+    "total": 48.9
+   },
+   "new": {
+    "parsing": 33.1,
+    "probe": 10.9,
+    "total": 51.4
+   }
+  },
+  "DOCX, medium": {
+   "before": {
+    "parsing": 38.6,
+    "probe": 13.0,
+    "total": 72.6
+   },
+   "new": {
+    "parsing": 34.9,
+    "probe": 12.8,
+    "total": 71.5
+   }
+  },
+  "DOCX, large": {
+   "before": {
+    "parsing": 51.4,
+    "probe": 29.4,
+    "total": 203.0
+   },
+   "new": {
+    "parsing": 54.0,
+    "probe": 29.3,
+    "total": 233.6
+   }
+  },
+  "DOCX, tables and text boxes": {
+   "before": {
+    "parsing": 56.9,
+    "probe": 26.5,
+    "total": 117.2
+   },
+   "new": {
+    "parsing": 53.9,
+    "probe": 27.2,
+    "total": 127.1
+   }
+  },
+  "PDF, columns stored line by line": {
+   "before": {
+    "parsing": 158.5,
+    "probe": 20.9,
+    "total": 189.8
+   },
+   "new": {
+    "parsing": 177.3,
+    "probe": 21.9,
+    "total": 216.5
+   }
+  }
+ }
+}

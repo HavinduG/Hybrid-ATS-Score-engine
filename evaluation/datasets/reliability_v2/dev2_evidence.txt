@@ -1,0 +1,52 @@
+# family | place | requirement | expected status | statement
+# third batch, written after batches one and two were worked through; its first result is in the report
+own | bullet | Experience with Python | confirmed | Cut the nightly run from six hours to one by rewriting it in Python
+own | bullet | Experience with Excel | confirmed | Answerable for the Excel model behind the yearly budget
+own | bullet | Experience with Docker | confirmed | Moved nineteen services into Docker containers over two winters
+own | summary | Experience with SQL | confirmed | Ten years of SQL behind me, most of it for retail banks
+own | bullet | Experience with AutoCAD | confirmed | Floor plans for all three clinics: my AutoCAD drawings
+own | bullet | Experience with React | confirmed | Chose React for the new shop and built it with one other person
+own | bullet | Experience with SAP | confirmed | Goods receipts, stock counts and returns, all entered in SAP
+own | bullet | Experience with Terraform | confirmed | Since I introduced Terraform, nobody clicks servers together by hand
+own | bullet | Experience with Jenkins | confirmed | When Jenkins broke at night, I was the one called
+own | bullet | Experience with Power BI | confirmed | Sales managers open my Power BI report every Monday
+team | bullet | Experience with Kubernetes | confirmed | With two others, moved the shop onto Kubernetes
+team | bullet | Experience with Java | confirmed | As a team of five we shipped a Java release each fortnight
+third_party | bullet | Experience with Java | insufficient_information | Tested by hand what the Java team had finished
+third_party | bullet | Experience with Kubernetes | insufficient_information | Our hosting partner moved everything to Kubernetes while I was there
+third_party | bullet | Experience with SQL | insufficient_information | Asked the database team for SQL extracts whenever figures were missing
+third_party | bullet | Experience with AutoCAD | insufficient_information | Checked quantities against the architect's AutoCAD drawings
+third_party | bullet | Experience with Python | insufficient_information | Sat between two Python developers and organised their diaries
+third_party | bullet | Experience with Salesforce | insufficient_information | The sales people lived in Salesforce; I took their calls
+third_party | bullet | Experience with Docker | insufficient_information | Wrote the press release for our new Docker product
+third_party | bullet | Experience with React | insufficient_information | Translated the handbook of a React library into Tamil
+third_party | bullet | Experience with SAP | insufficient_information | Booked travel for the SAP roll-out team
+passive | bullet | Experience with Tableau | insufficient_information | Every Friday a Tableau chart landed in my inbox
+passive | bullet | Experience with Terraform | insufficient_information | Watched our administrator rebuild a server with Terraform
+passive | bullet | Experience with Power BI | insufficient_information | Used the figures from the Power BI report in my own slides
+assisted | bullet | Experience with SAP | partial | Stood in for the SAP clerk when she was on leave, with help from her deputy
+assisted | bullet | Experience with AutoCAD | partial | Under supervision, made small corrections to AutoCAD files
+learning | summary | Experience with React | partial | Spending my evenings on React tutorials
+learning | bullet | Experience with SQL | partial | Took a short SQL course last spring
+learning | summary | Experience with Terraform | partial | Still at the very beginning with Terraform
+plan | summary | Experience with Kubernetes | not_evidenced | Kubernetes will be the next thing I take on
+plan | summary | Experience with Power BI | not_evidenced | I would jump at the chance to work with Power BI
+denial | summary | Experience with SAP | not_evidenced | SAP? Not so far.
+denial | summary | Experience with Python | not_evidenced | I cannot program in Python
+denial | bullet | Experience with Docker | not_evidenced | Everything was deployed by hand; Docker played no part in it
+denial | summary | Experience with Excel | not_evidenced | I am strong in SQL but have nothing to show in Excel
+denial | summary | Experience with Java | not_evidenced | Apart from Java, I have used every language on your list
+denial | bullet | Experience with Terraform | not_evidenced | We managed our servers by script instead of Terraform
+denial | summary | Experience with Tableau | not_evidenced | Nobody has ever taught me Tableau and I have not tried it alone
+double_negative | summary | Experience with Excel | confirmed | I cannot remember a working day without Excel
+double_negative | bullet | Experience with SQL | confirmed | No report left the office before I had checked its SQL
+mixed | summary | Experience with Docker | confirmed | I know nothing about Kubernetes, but Docker I use every day
+mixed | summary | Experience with Kubernetes | not_evidenced | I know nothing about Kubernetes, but Docker I use every day
+mixed | bullet | Experience with Java | insufficient_information | My colleagues wrote the Java part, I wrote the SQL
+mixed | bullet | Experience with SQL | confirmed | My colleagues wrote the Java part, I wrote the SQL
+past | bullet | Experience with Java | confirmed | Last wrote Java in 2016, before I moved to support
+nonnative | summary | Experience with Excel | confirmed | I am working since five years every day in Excel
+nonnative | bullet | Experience with SAP | confirmed | I made the booking of the invoices in SAP
+nonnative | summary | Experience with Python | not_evidenced | With Python I did not have contact until now
+nonnative | bullet | Experience with AutoCAD | confirmed | The drawings I have made with AutoCAD for the company
+claim | summary | Experience with Linux | confirmed | You can leave me alone with any Linux server

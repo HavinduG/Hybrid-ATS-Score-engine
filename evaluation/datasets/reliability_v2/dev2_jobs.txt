@@ -1,0 +1,101 @@
+@@ JD-E01 | infrastructure | text
+Network Engineer
+
+Our network keeps eleven hospitals online. To do this job you have to be at home in Linux and Cisco routers. Hospitals with their own data centre additionally call for VMware. A colleague of yours already takes care of Ansible, so you don't need it. We'd be delighted by some Python. Four years or more in network support are expected.
+=> skill | Linux | required
+=> other | VMware | required | cond=Hospitals with their own data centre
+=> skill | Ansible | not_required
+=> skill | Python | preferred
+=> exp | role:network support | required | min=48
+@@ JD-E02 | retail | text
+Store Manager
+
+Must have
+=S requirements
+* Stock control plus cash handling
+=> skill | Inventory Management | required
+=> other | cash handling | required
+* Staff scheduling, if and when a deputy is missing
+=> other | staff scheduling | required | cond=if and when a deputy is missing
+* Excel (essential in flagship stores, otherwise optional)
+=> skill | Microsoft Excel | required | cond=essential in flagship stores, otherwise optional
+Good to have
+=S preferred
+* Visual merchandising
+=> other | visual merchandising | preferred
+* SAP. This one is a must for the Colombo store.
+=> skill | SAP | required | cond=for the Colombo store
+@@ JD-E03 | finance | docx
+Payroll Officer
+What the role calls for
+=S requirements
+- Payroll for at least 200 employees
+=> skill | Payroll | required
+- Two of the following: Sage, Xero, QuickBooks
+=> other | Sage | required
+=> skill | Xero | required
+=> skill | QuickBooks | required
+- Tax returns during the closing months
+=> other | tax returns | required | cond=during the closing months
+Not required, but welcome
+=S preferred
+- Power BI
+=> skill | Power BI | preferred
+@@ JD-E04 | web development | text
+Frontend Developer
+
+About you
+=S skills
+You write clean JavaScript or TypeScript and know HTML5/CSS3 well. When a client insists on it, we work in Angular; otherwise in React. Accessibility testing is something we cannot compromise on. Figma skills are a nice touch. Previous agency work is not needed.
+=> skill | JavaScript | unspecified
+=> skill | TypeScript | unspecified
+=G ANY(JavaScript, TypeScript) | unspecified
+=> skill | HTML | unspecified
+=> skill | CSS | unspecified
+=> skill | Angular | unspecified | cond=When a client insists on it
+=> skill | React | unspecified | cond=otherwise
+=> other | accessibility testing | required
+=> skill | Figma | preferred
+@@ JD-E05 | healthcare | pdf
+Ward Nurse
+Requirements
+=S requirements
+- Bachelor's degree in Nursing or a nursing diploma plus three years on a ward
+=> edu | bachelor | required | field=Nursing
+=> edu | diploma | required | field=Nursing
+=> exp | role:ward | required | min=36
+=G ANY(edu, ALL(edu, exp:ward)) | required
+- Wound care and medication administration
+=> skill | Wound Care | required
+=> skill | Medication Administration | required
+=G ALL(Wound Care, Medication Administration) | required
+- Night work may require Basic Life Support
+=> cert | Basic Life Support | required | cond=Night work may require
+Pluses
+=S preferred
+- Tamil or Sinhala, ideally both
+=> lang | Tamil | preferred
+=> lang | Sinhala | preferred
+=G ANY(lang:Tamil, lang:Sinhala) | preferred
+@@ JD-E06 | data | text
+Data Engineer
+
+Requirements
+=S requirements
+- SQL and (Python or Scala)
+=> skill | SQL | required
+=> skill | Python | required
+=> skill | Scala | required
+=G ALL(SQL, ANY(Python, Scala)) | required
+- Airflow - only relevant if you join the batch team
+=> skill | Apache Airflow | required | cond=only relevant if you join the batch team
+- In case of an audit: data governance
+=> other | data governance | required | cond=In case of an audit
+- Kafka, but just for streaming work
+=> skill | Apache Kafka | required | cond=just for streaming work
+- Snowflake, provided your team uses it
+=> skill | Snowflake | required | cond=provided your team uses it
+You would stand out with
+=S preferred
+- Docker
+=> skill | Docker | preferred

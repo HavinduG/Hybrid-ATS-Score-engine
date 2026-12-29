@@ -1,0 +1,37 @@
+## val-pair-1
+[job]
+Data Analyst
+
+Must-haves
+- SQL
+- Python (only for the forecasting team)
+Beneficial skills
+- Tableau
+[reference]
+SQL is required => confirmed
+Python is required if you join the forecasting team => not_evidenced
+Tableau is preferred => insufficient_information
+[cv]
+Aisha Example
+Experience
+Data Analyst, Wren Foods Ltd, 2020 - present
+- Answer questions from sales by querying the warehouse with SQL
+- Presented Tableau charts that our agency had made
+## val-pair-2
+[job]
+Site Engineer
+
+We need someone who knows AutoCAD. Should you work on bridge projects, SolidWorks is required. A bachelor's degree in civil engineering is essential.
+[reference]
+AutoCAD is required => confirmed
+SolidWorks is required if you work on bridge projects => not_evidenced
+Bachelor's degree in civil engineering is required => confirmed
+[cv]
+Ruwan Example
+Experience
+Site Engineer
+Oak Construction Ltd
+2016 - 2021
+- Drafted site plans in AutoCAD
+Education
+Civil Engineering, Bachelor of Engineering, Southmere University, 2012 - 2015
